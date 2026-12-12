@@ -1,18 +1,22 @@
-# Translator 0.1.4
+# Translator 0.1.5
 
 O Translator fornece catálogos de tradução para o Gravewright VTT. Inglês é o idioma
-de origem; a versão 0.1.4 inclui português do Brasil (`pt-BR`) e espanhol (`es`), com
-3.689 entradas por idioma. Os idiomas disponíveis podem ser
+de origem; a versão 0.1.5 inclui português do Brasil (`pt-BR`) e espanhol (`es`), com
+5.821 entradas por idioma. Os idiomas disponíveis podem ser
 ampliados por pacotes de idioma compatíveis com o host.
 
-Esta versão adiciona **105 entradas por idioma** para mapas vazios, ativação de
-cenas por jogador, títulos de medições, áreas circulares de Objetos Inteligentes,
-ponteiros compartilhados, atalhos configuráveis, aparência de tokens, ferramentas
-do Map Builder, ensaio como jogador e controle de shaders por Objetos Inteligentes.
-Preserva os marcadores nomeados e numéricos e corrige o acento no rótulo de célula
-em português. Os novos controles exigem as funcionalidades correspondentes do
-Gravewright VTT 0.3.3; instalar o pacote de idioma não adiciona essas funções a
-versões anteriores do host.
+Esta versão sincroniza os textos revisados do host até o Gravewright VTT 0.4.1:
+**2.132 novas entradas por idioma**, além de correções de traduções anteriores.
+Inclui mapas procedurais e erros contextuais, formas de salas, spray de objetos,
+pacotes de imagens e créditos, coleções e famílias, favoritos, imagens recentes,
+miniaturas, tamanho inicial de imagens e painéis recolhíveis do editor.
+Também incorpora textos revisados de recursos anteriores ausentes na versão 0.1.4.
+Preserva parâmetros nomeados e numéricos e chaves históricas.
+
+Os novos controles exigem os recursos correspondentes do VTT 0.4.1; instalar
+traduções não atualiza o host. A primeira transição do VTT 0.4.0 ou anterior para
+0.4.1 usa o pacote nativo completo da plataforma e as instruções de backup e
+migração do host. O Translator continua sendo instalado pelo Marketplace.
 Veja [o histórico](CHANGELOG.md).
 
 ## Documentação
@@ -46,7 +50,7 @@ Para a nova integração de outros módulos, também precisa oferecer
 `context.i18n` / `context.api.i18n`.
 
 **A API é implementada pelo host.** Instalar
-somente o ZIP 0.1.3 em um VTT antigo não adiciona a API JavaScript. Autores devem
+somente o ZIP do Translator em um VTT antigo não adiciona a API JavaScript. Autores devem
 verificar a presença de `context.i18n` antes de usá-la; consulte [API.md](API.md).
 
 O pacote de Marketplace contém manifesto, entrada JavaScript sem efeitos de mesa,

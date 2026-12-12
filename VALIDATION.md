@@ -1,5 +1,24 @@
 # Validation
 
+## 0.1.5 — local release candidate validation, 2026-12-12
+
+- All six authoring tests passed, including two byte-identical builds, matching
+  versions, complete catalog keys, valid parameters and packaged documentation.
+- All three catalogs contain 5,821 keys: 2,132 additions over 0.1.4. The reviewed
+  host overrides and authoring overrides agree, including corrections to existing
+  translations. Historical source keys remain available.
+- The host translation audit returned no errors and no untranslated explicit
+  calls against the prepared VTT 0.4.1 source. Three additional permission and
+  assistant labels identified by that audit were translated in both languages.
+- All six host JavaScript i18n and native-localization tests passed.
+- Local ZIP SHA-256:
+  `357c2501ab755a6aa0d073210d7e6fb05c272f1f0684cd67bddd0732de40cc4d`.
+
+This validates the local candidate. It does not claim signing, publication or
+installation of the final Marketplace artifact. Official signing uses the protected
+Marketplace workflow and records its exact source commit and archive digest.
+Translator supplies catalogs; the corresponding features require VTT 0.4.1.
+
 ## 0.1.4 — release candidate validation, 2026-10-25
 
 - All four authoring tests passed, including byte-identical deterministic builds,

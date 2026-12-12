@@ -1,5 +1,19 @@
 # Histórico
 
+## 0.1.5
+
+- Sincronização dos textos revisados do host até o VTT 0.4.1: 2.132 novas chaves,
+  totalizando 5.821 entradas por idioma, além de correções de traduções anteriores.
+- Mapas procedurais, salas, spray de objetos, bibliotecas e pacotes de imagens,
+  coleções, famílias, favoritos, recentes, miniaturas e painéis recolhíveis.
+- Inclusão das traduções revisadas de recursos anteriores que ainda não estavam
+  nos catálogos publicados, preservando chaves históricas e parâmetros.
+- Fontes de inventário e overrides de autoria sincronizados para manter as
+  correções nas próximas reconstruções dos catálogos.
+
+O SDK continua `>=1.0.0 <2.0.0`. Os novos recursos pertencem ao VTT 0.4.1;
+este pacote só fornece traduções e documentação, sem atualizar o host.
+
 ## 0.1.4
 
 - 105 novas chaves por idioma, totalizando 3.689 entradas em inglês, português e espanhol.

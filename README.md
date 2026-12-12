@@ -1,7 +1,7 @@
-# Translator 0.1.4
+# Translator 0.1.5
 
 Translator supplies installation-wide language catalogs for Gravewright VTT.
-English is the source language; version 0.1.4 contains 3,689 catalog
+English is the source language; version 0.1.5 contains 5,821 catalog
 entries for Brazilian Portuguese and Spanish. Users choose their personal interface language
 inside a table's **Settings → Preferences**. The choice is saved to their account;
 switching language reloads the page while preserving the table URL.
@@ -10,6 +10,21 @@ Install the signed Translator package through the Gravewright Marketplace and
 activate its languages in Installed modules. Reload open pages after activation
 or deactivation. No external translation service, API key or model download is
 required at runtime.
+
+## Changes in 0.1.5
+
+The catalogs synchronize the host's reviewed translations through Gravewright VTT
+0.4.1: 2,132 new source keys per language, plus reviewed corrections to existing
+entries. Coverage includes procedural maps and their contextual errors, room shapes,
+object spray, asset packs and credits, collections and families, library favorites,
+recent images, thumbnail previews, initial image sizes and collapsible editor panels.
+Earlier host controls also receive the reviewed translations missing from 0.1.4.
+Named and numbered parameters and historical source keys remain available.
+
+The new controls require the corresponding host features in VTT 0.4.1. This package
+does not install or upgrade the VTT. Install the complete native platform package
+for the first transition from VTT 0.4.0 or earlier to 0.4.1; follow the host's backup
+and migration instructions. Translator itself still installs through Marketplace.
 
 ## Changes in 0.1.4
 
