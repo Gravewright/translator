@@ -15,6 +15,10 @@
     " disponíveis",
     " disponibles"
   ],
+  "(optional)": [
+    "(opcional)",
+    "(optativo)"
+  ],
   ") and select it using the PDF button above.": [
     ") e selecione-a usando o botão de PDF acima.",
     ") y selecciónala con el botón de PDF de arriba."
@@ -30,6 +34,10 @@
   "0 turns the warning off.": [
     "0 desliga o aviso.",
     "0 desactiva el aviso."
+  ],
+  "0: automatic": [
+    "0: automático",
+    "0: automático"
   ],
   "1. Mark the first cell at the top-left corner (0,0).": [
     "1. Marque a primeira célula no canto superior esquerdo (0,0).",
@@ -74,6 +82,10 @@
   "4d6, drop lowest": [
     "4d6, descartar o menor",
     "4d6, descartar el menor"
+  ],
+  "4d6dl1 + 2 or 4dF": [
+    "4d6dl1 + 2 ou 4dF",
+    "4d6dl1 + 2 o 4dF"
   ],
   "4dF roll": [
     "Rolagem de 4dF",
@@ -326,6 +338,10 @@
   "A torch component lies outside the map.": [
     "Um componente da tocha está fora do mapa.",
     "Un componente de la antorcha está fuera del mapa."
+  ],
+  "A training map changed. Remove its old samples before detecting again.": [
+    "Um mapa de treino mudou. Remova suas amostras antigas antes de detectar novamente.",
+    "Un mapa de entrenamiento cambió. Elimina sus muestras antiguas antes de detectar de nuevo."
   ],
   "A trap has been triggered!": [
     "Uma armadilha foi acionada!",
@@ -703,6 +719,10 @@
     "Adicionar dF",
     "Añadir dF"
   ],
+  "Add die": [
+    "Adicionar dado",
+    "Añadir dado"
+  ],
   "Add document": [
     "Adicionar documento",
     "Añadir documento"
@@ -747,6 +767,10 @@
     "Adicionar objetivo",
     "Añadir objetivo"
   ],
+  "Add one d{faces}": [
+    "Adicionar um d{faces}",
+    "Añadir un d{faces}"
+  ],
   "Add quest": [
     "Adicionar missão",
     "Añadir misión"
@@ -762,6 +786,10 @@
   "Add root topic": [
     "Adicionar tópico raiz",
     "Añadir tema raíz"
+  ],
+  "Add samples, then train the classifier.": [
+    "Adicione amostras e treine o classificador.",
+    "Añade muestras y entrena el clasificador."
   ],
   "Add scenes, encounters, quests, documents and audio in the order you plan to use them.": [
     "Adicione cenas, encontros, missões, documentos e áudio na ordem em que pretende usá-los.",
@@ -871,6 +899,10 @@
     "Ajustar recurso",
     "Ajustar recurso"
   ],
+  "Adjust spread": [
+    "Ajustar abertura",
+    "Ajustar apertura"
+  ],
   "Adjust the dimensions to prepare your map workspace.": [
     "Ajuste as dimensões para preparar sua área de criação.",
     "Ajusta las dimensiones para preparar tu área de creación."
@@ -878,6 +910,10 @@
   "Adjust this table's experience.": [
     "Ajuste a experiência desta mesa.",
     "Ajustar la experiencia de esta tabla."
+  ],
+  "Adjust width": [
+    "Ajustar largura",
+    "Ajustar ancho"
   ],
   "Administration": [
     "Administração",
@@ -942,6 +978,10 @@
   "Align top": [
     "Alinhar acima",
     "Alinear arriba"
+  ],
+  "Alignment": [
+    "Alinhamento",
+    "Alineación"
   ],
   "All": [
     "Todos",
@@ -1275,6 +1315,10 @@
     "Aplicar estilo à seleção (",
     "Aplicar estilo a la selección ("
   ],
+  "Apply text": [
+    "Aplicar texto",
+    "Aplicar texto"
+  ],
   "Apply to selected characters": [
     "Aplicar aos personagens selecionados",
     "Aplicar a los personajes seleccionados"
@@ -1330,6 +1374,10 @@
   "Archipelago": [
     "Arquipélago",
     "Archipiélago"
+  ],
+  "Architecture": [
+    "Arquitetura",
+    "Arquitectura"
   ],
   "Archive files are required to preserve deleted journal attachments.": [
     "Os arquivos físicos são necessários para preservar os anexos dos diários excluídos.",
@@ -1515,6 +1563,10 @@
     "Arquivo de áudio",
     "Activo de audio"
   ],
+  "Audio on this device": [
+    "Áudio neste dispositivo",
+    "Audio en este dispositivo"
+  ],
   "Audio source": [
     "Fonte de áudio",
     "Fuente de audio"
@@ -1651,6 +1703,10 @@
     "Cor de fundo",
     "Color de fondo"
   ],
+  "Background opacity": [
+    "Opacidade do fundo",
+    "Opacidad del fondo"
+  ],
   "Backup": [
     "Backup",
     "Copia de seguridad"
@@ -1658,6 +1714,10 @@
   "Bakery": [
     "Padaria",
     "Panadería"
+  ],
+  "Balanced": [
+    "Equilibrada",
+    "Equilibrada"
   ],
   "Ballistic trails with incandescent heads and short tails.": [
     "Rastros balísticos com pontas incandescentes e caudas curtas.",
@@ -2000,8 +2060,12 @@
     "Forma del pincel"
   ],
   "Brush size": [
-    "Tamanho do pincel",
-    "Tamaño del pincel"
+    "Espessura do pincel",
+    "Grosor del pincel"
+  ],
+  "Brush size ([ / ])": [
+    "Espessura do pincel ([ / ])",
+    "Grosor del pincel ([ / ])"
   ],
   "Brush size (cells)": [
     "Tamanho do pincel (células)",
@@ -2219,6 +2283,10 @@
     "Cancelar polígono (Esc)",
     "Cancelar polígono (Esc)"
   ],
+  "Cancel text edit": [
+    "Cancelar edição do texto",
+    "Cancelar edición del texto"
+  ],
   "Cancel wait": [
     "Cancelar espera",
     "Cancelar espera"
@@ -2354,6 +2422,10 @@
   "Cellular toxic gas with bubbles and internal veins.": [
     "Gás tóxico com padrões celulares, bolhas e veios internos.",
     "Gas tóxico de estructura celular con burbujas y venas internas."
+  ],
+  "Center": [
+    "Centro",
+    "Centro"
   ],
   "Center horizontally": [
     "Centralizar horizontalmente",
@@ -2533,7 +2605,7 @@
   ],
   "Chat commands": [
     "Comandos do chat",
-    "Comandos de chat"
+    "Comandos del chat"
   ],
   "Chat messages": [
     "Mensagens de chat",
@@ -2790,6 +2862,10 @@
   "Choose a painted floor to fill without grid snapping.": [
     "Escolha um chão pintado para preencher sem encaixe na grade.",
     "Elige un suelo pintado para rellenar sin ajuste a la cuadrícula."
+  ],
+  "Choose a panel": [
+    "Escolha um painel",
+    "Elige un panel"
   ],
   "Choose a participant: /w Name message.": [
     "Escolha um participante: /w Nome mensagem.",
@@ -3099,6 +3175,14 @@
     "Escolher outra porta deste mapa para o Alvo de uma ação ou propriedade.",
     "Elegir otra puerta de este mapa para el Objetivo de una acción o propiedad."
   ],
+  "Choose at least one die from the available types.": [
+    "Escolha pelo menos um dos tipos de dado disponíveis.",
+    "Elige al menos uno de los tipos de dado disponibles."
+  ],
+  "Choose between 1 and 1,000 faces.": [
+    "Escolha entre 1 e 1.000 faces.",
+    "Elija entre 1 y 1.000 caras."
+  ],
   "Choose between 1 and 100 characters for this mapping.": [
     "Escolha entre 1 e 100 personagens para este mapeamento.",
     "Elige entre 1 y 100 personajes para este mapeo."
@@ -3170,6 +3254,10 @@
   "Choose the Prim or Kruskal maze algorithm.": [
     "Escolha o algoritmo de labirinto Prim ou Kruskal.",
     "Elige el algoritmo de laberinto Prim o Kruskal."
+  ],
+  "Choose the dice shown to everyone at this table. Other faces and typed formulas remain available.": [
+    "Escolha os dados exibidos para todos nesta mesa. Outras faces e fórmulas digitadas continuam disponíveis.",
+    "Elige los dados que se muestran a todos en esta mesa. Otras caras y las fórmulas escritas siguen disponibles."
   ],
   "Choose the input of the next node.": [
     "Escolha a entrada do próximo nó.",
@@ -3251,6 +3339,10 @@
     "Clássica",
     "Clásica"
   ],
+  "Classic Mode": [
+    "Classic Mode",
+    "Classic Mode"
+  ],
   "Classify this asset before painting with it.": [
     "Classifique este asset antes de pintar com ele.",
     "Clasifica este recurso antes de pintar con él."
@@ -3293,11 +3385,15 @@
   ],
   "Clear chat history": [
     "Limpar histórico do chat",
-    "Limpiar el historial de chat"
+    "Borrar historial del chat"
   ],
   "Clear defeated": [
     "Remover derrotados",
     "Borrar derrotado"
+  ],
+  "Clear drawings": [
+    "Limpar desenhos",
+    "Borrar dibujos"
   ],
   "Clear filters": [
     "Limpar filtros",
@@ -3314,6 +3410,10 @@
   "Clear my drawings": [
     "Limpar meus desenhos",
     "Borrar mis dibujos"
+  ],
+  "Clear roll": [
+    "Limpar rolagem",
+    "Limpiar tirada"
   ],
   "Clear scene lights": [
     "Limpar luzes da cena",
@@ -3375,6 +3475,10 @@
     "Clique em um objeto, porta ou região no mapa. Esc cancela.",
     "Haz clic en un objeto, puerta o región del mapa. Esc cancela."
   ],
+  "Click a region to label it. Keyboard: arrows to move, Enter to label, Delete to remove.": [
+    "Clique em um trecho para classificá-lo. Teclado: setas para mover, Enter para classificar, Delete para remover.",
+    "Haz clic en una región para clasificarla. Teclado: flechas para mover, Enter para clasificar, Delete para eliminar."
+  ],
   "Click a shader on the map. Esc cancels.": [
     "Clique em um shader no mapa. Esc cancela.",
     "Haz clic en un shader del mapa. Esc cancela."
@@ -3419,6 +3523,10 @@
     "Clique no mapa para posicionar a fonte. Esc cancela.",
     "Haz clic en el mapa para colocar la fuente. Esc cancela."
   ],
+  "Click the map to write. Double-click text to edit.": [
+    "Clique no mapa para escrever. Dê dois cliques no texto para editar.",
+    "Haz clic en el mapa para escribir. Haz doble clic en el texto para editar."
+  ],
   "Click the scene to place the origin.": [
     "Clique na cena para posicionar a origem.",
     "Haz clic en la escena para colocar el origen."
@@ -3434,6 +3542,14 @@
   "Click to extend the wall. Esc cancels.": [
     "Clique para prolongar a parede. Esc cancela.",
     "Haz clic para prolongar la pared. Esc cancela."
+  ],
+  "Click to open/close": [
+    "Clique para abrir/fechar",
+    "Haz clic para abrir/cerrar"
+  ],
+  "Click to open/close; right-click to lock/unlock": [
+    "Clique para abrir/fechar; clique com o botão direito para trancar/destrancar",
+    "Haz clic para abrir/cerrar; clic derecho para bloquear/desbloquear"
   ],
   "Click to place a light.": [
     "Clique para posicionar uma luz.",
@@ -3657,7 +3773,7 @@
   ],
   "Collapse tools": [
     "Recolher ferramentas",
-    "Herramientas de colapso"
+    "Contraer herramientas"
   ],
   "Collapsed": [
     "Recolhido",
@@ -3815,6 +3931,10 @@
     "Anéis concêntricos, barras radiais e glifos pulsantes.",
     "Anillos concéntricos, barras radiales y glifos pulsantes."
   ],
+  "Condition style": [
+    "Estilo de condições",
+    "Estilo de condiciones"
+  ],
   "Conditions": [
     "Condições",
     "Condiciones"
@@ -3932,8 +4052,8 @@
     "Conectar antes de guardar."
   ],
   "Connect to the table before deleting messages.": [
-    "Conecte-se à mesa antes de excluir mensagens.",
-    "Conéctese a la tabla antes de eliminar mensajes."
+    "Conecte-se à mesa antes de remover mensagens.",
+    "Conéctate a la mesa antes de eliminar mensajes."
   ],
   "Connect to the table before rolling.": [
     "Conecte-se à mesa antes de rolar.",
@@ -4095,6 +4215,10 @@
     "Canal do Gravewright Core",
     "Canal básico"
   ],
+  "Correct walls: {0}/{1}. Correct non-walls: {2}/{3}. Maps awaiting both classes: {4}.": [
+    "Paredes corretas: {0}/{1}. Não paredes corretas: {2}/{3}. Mapas aguardando ambas as classes: {4}.",
+    "Paredes correctas: {0}/{1}. No paredes correctas: {2}/{3}. Mapas pendientes de ambas clases: {4}."
+  ],
   "Corrosive film with cellular bubbles and glowing veins.": [
     "Película corrosiva com bolhas celulares e veios luminosos.",
     "Película corrosiva con burbujas celulares y venas luminosas."
@@ -4126,6 +4250,10 @@
   "Could not change the card. Refreshing the scene…": [
     "Não foi possível alterar a carta. Atualizando a cena…",
     "No se pudo cambiar la carta. Actualizando la escena…"
+  ],
+  "Could not change the language. Please try again.": [
+    "Não foi possível alterar o idioma. Tente novamente.",
+    "No se pudo cambiar el idioma. Inténtalo de nuevo."
   ],
   "Could not change the scene visibility.": [
     "Não foi possível mudar a visibilidade da cena.",
@@ -4227,9 +4355,17 @@
     "Não foi possível carregar composições.",
     "No se pudieron cargar las composiciones."
   ],
+  "Could not load dice tray preferences.": [
+    "Não foi possível carregar as preferências da bandeja de dados.",
+    "No se pudieron cargar las preferencias de la bandeja de dados."
+  ],
   "Could not load entries.": [
     "Não foi possível carregar entradas.",
     "No se pudieron cargar las entradas."
+  ],
+  "Could not load entry settings. Please try again.": [
+    "Não foi possível carregar os ajustes de entrada. Tente novamente.",
+    "No se pudieron cargar los ajustes de entrada. Inténtalo de nuevo."
   ],
   "Could not load mind maps.": [
     "Não foi possível carregar os mapas mentais.",
@@ -4242,6 +4378,10 @@
   "Could not load or save dock preferences on this device.": [
     "Não foi possível carregar ou salvar as preferências da dock neste dispositivo.",
     "No se pudieron cargar o guardar las preferencias del dock en este dispositivo."
+  ],
+  "Could not load or save interface preferences on this device.": [
+    "Não foi possível carregar ou salvar as preferências de interface neste dispositivo.",
+    "No se pudieron cargar o guardar las preferencias de interfaz en este dispositivo."
   ],
   "Could not load packages.": [
     "Não foi possível carregar pacotes.",
@@ -4299,6 +4439,10 @@
     "Não foi possível carregar a imagem da parede: {name}.",
     "No se pudo cargar la imagen de la pared: {name}."
   ],
+  "Could not load wall training.": [
+    "Não foi possível carregar o treinamento de paredes.",
+    "No se pudo cargar el entrenamiento de paredes."
+  ],
   "Could not load your cards.": [
     "Não foi possível carregar suas cartas.",
     "No se pudo cargar sus tarjetas."
@@ -4343,6 +4487,10 @@
     "Não foi possível ler a duração do arquivo.",
     "No se pudo leer la duración del archivo."
   ],
+  "Could not read the map image.": [
+    "Não foi possível ler a imagem do mapa.",
+    "No se pudo leer la imagen del mapa."
+  ],
   "Could not read the scene raster.": [
     "Não foi possível ler a imagem base da cena.",
     "No se pudo leer la imagen base de la escena."
@@ -4383,6 +4531,14 @@
     "Não foi possível salvar as alterações. Suas edições estão preservadas aqui.",
     "No se pudieron guardar los cambios. Tus ediciones se conservan aquí."
   ],
+  "Could not save dice tray preferences. Try again.": [
+    "Não foi possível salvar as preferências da bandeja de dados. Tente novamente.",
+    "No se pudieron guardar las preferencias de la bandeja de dados. Inténtalo de nuevo."
+  ],
+  "Could not save entry settings. Please try again.": [
+    "Não foi possível salvar os ajustes de entrada. Tente novamente.",
+    "No se pudieron guardar los ajustes de entrada. Inténtalo de nuevo."
+  ],
   "Could not save library preferences in this browser.": [
     "Não foi possível salvar as preferências da biblioteca neste navegador.",
     "No se pudieron guardar las preferencias de la biblioteca en este navegador."
@@ -4418,6 +4574,10 @@
   "Could not save this field action. Check the formula and try again.": [
     "Não foi possível salvar a ação deste campo. Confira a fórmula e tente novamente.",
     "No se pudo guardar la acción de este campo. Revisa la fórmula e inténtalo de nuevo."
+  ],
+  "Could not save wall training.": [
+    "Não foi possível salvar o treinamento de paredes.",
+    "No se pudo guardar el entrenamiento de paredes."
   ],
   "Could not save. The scene will refresh; try again.": [
     "Não foi possível salvar. A cena será atualizada; tente novamente.",
@@ -4755,6 +4915,10 @@
     "Cristais",
     "Cristales"
   ],
+  "Cube / rectangle": [
+    "Cubo / retângulo",
+    "Cubo / rectángulo"
+  ],
   "Current password": [
     "Senha atual",
     "Contraseña actual"
@@ -4786,6 +4950,10 @@
   "Custom shader": [
     "Shader personalizado",
     "Sombreador personalizado"
+  ],
+  "Customize": [
+    "Personalizar",
+    "Personalizar"
   ],
   "Customize dashboard": [
     "Personalizar painel",
@@ -5031,6 +5199,14 @@
     "Excluir personagem",
     "Eliminar actor"
   ],
+  "Delete all messages": [
+    "Remover todas as mensagens",
+    "Eliminar todos los mensajes"
+  ],
+  "Delete all messages from this campaign, including other scenes? This cannot be undone.": [
+    "Remover todas as mensagens desta campanha, incluindo as de outras cenas? Esta ação não pode ser desfeita.",
+    "¿Eliminar todos los mensajes de esta campaña, incluidos los de otras escenas? Esta acción no se puede deshacer."
+  ],
   "Delete all messages in this chat?": [
     "Excluir todas as mensagens neste chat?",
     "¿Borrar todos los mensajes en este chat?"
@@ -5112,7 +5288,7 @@
     "Eliminar mapas"
   ],
   "Delete message": [
-    "Excluir mensagem",
+    "Remover mensagem",
     "Eliminar mensaje"
   ],
   "Delete mind map": [
@@ -5138,6 +5314,10 @@
   "Delete permanently": [
     "Excluir permanentemente",
     "Eliminar permanentemente"
+  ],
+  "Delete preset {name}": [
+    "Excluir predefinição {name}",
+    "Eliminar preajuste {name}"
   ],
   "Delete scenes": [
     "Excluir cenas",
@@ -5198,6 +5378,10 @@
   "Delete this item?": [
     "Excluir este item?",
     "¿Eliminar este elemento?"
+  ],
+  "Delete this message for everyone? This cannot be undone.": [
+    "Remover esta mensagem para todos? Esta ação não pode ser desfeita.",
+    "¿Eliminar este mensaje para todos? Esta acción no se puede deshacer."
   ],
   "Delete this mind map and all its topics?": [
     "Excluir este mapa mental e todos os seus tópicos?",
@@ -5283,6 +5467,22 @@
     "Destacar janela",
     "Desconectar ventana"
   ],
+  "Detailed action logging": [
+    "Registro detalhado de ações",
+    "Registro detallado de acciones"
+  ],
+  "Detect walls": [
+    "Detectar paredes",
+    "Detectar paredes"
+  ],
+  "Detecting…": [
+    "Detectando…",
+    "Detectando…"
+  ],
+  "Detection is too complex. Add more samples.": [
+    "A detecção está muito fragmentada. Adicione mais amostras.",
+    "La detección está muy fragmentada. Añade más muestras."
+  ],
   "Dev releases can break packages, campaigns, or startup. Keep a verified backup and a stable recovery version.": [
     "Versões de desenvolvimento podem causar falhas em pacotes, campanhas ou na inicialização. Mantenha um backup verificado e uma versão estável para recuperação.",
     "Las versiones Dev pueden romper paquetes, campañas o iniciar. Mantenga una copia de seguridad verificada y una versión de recuperación estable."
@@ -5319,6 +5519,10 @@
     "Solicitação de rolagem de dados",
     "Solicitud de tirada de dados"
   ],
+  "Dice selection saved.": [
+    "Seleção de dados salva.",
+    "Selección de dados guardada."
+  ],
   "Dice sum": [
     "Soma de dados",
     "Suma de dados"
@@ -5326,6 +5530,14 @@
   "Dice tray": [
     "Bandeja de dados",
     "Bandeja de dados"
+  ],
+  "Dice tray preferences changed. Review the current selection and try again.": [
+    "As preferências da bandeja de dados mudaram. Revise a seleção atual e tente novamente.",
+    "Las preferencias de la bandeja de dados cambiaron. Revisa la selección actual e inténtalo de nuevo."
+  ],
+  "DiceFive": [
+    "DiceFive",
+    "DiceCinco"
   ],
   "Difference": [
     "Diferença",
@@ -5451,6 +5663,10 @@
     "Dispensar lista de preparação",
     "Lista de verificación de retirada"
   ],
+  "Display": [
+    "Visualização",
+    "Visualización"
+  ],
   "Display name": [
     "Nome de exibição",
     "Nombre para mostrar"
@@ -5486,6 +5702,10 @@
   "Django · Server": [
     "Django · Servidor",
     "Django · Servidor"
+  ],
+  "Do not show again when entering this table": [
+    "Não mostrar novamente ao entrar na mesa",
+    "No volver a mostrar al entrar en esta mesa"
   ],
   "Dock": [
     "Dock",
@@ -5558,6 +5778,10 @@
   "Double-click a field to link a token value or configure a roll. You can also focus a field and press F2.": [
     "Dê dois cliques em um campo para vincular um valor do token ou configurar uma rolagem. Você também pode focar um campo e pressionar F2.",
     "Haz doble clic en un campo para vincular un valor del token o configurar una tirada. También puedes enfocar un campo y pulsar F2."
+  ],
+  "Double-click or Enter to finish": [
+    "Duplo clique ou Enter para concluir",
+    "Doble clic o Enter para terminar"
   ],
   "Double-click the lever to edit its states and actions.": [
     "Dê dois cliques na alavanca para editar seus estados e ações.",
@@ -5635,6 +5859,10 @@
     "Arraste de um conector para adicionar um nó. Arraste o espaço vazio para mover a vista e use a roda para o zoom.",
     "Arrastra desde un conector para añadir un nodo. Arrastra el espacio vacío para mover la vista y usa la rueda para el zoom."
   ],
+  "Drag on the map to measure.": [
+    "Arraste no mapa para medir.",
+    "Arrastra en el mapa para medir."
+  ],
   "Drag on the map to measure. Shift constrains the angle or creates a square.": [
     "Arraste no mapa para medir. Shift restringe o ângulo ou cria um quadrado.",
     "Arrastra sobre el mapa para medir. Mayús restringe el ángulo o crea un cuadrado."
@@ -5646,6 +5874,10 @@
   "Drag the circle handle to resize the area. Connect On area enter or On area exit in the Smart Object to run effects without clicking.": [
     "Arraste a alça do círculo para ajustar a área. Conecte Ao entrar na área ou Ao sair da área no Objeto Inteligente para executar efeitos sem clicar.",
     "Arrastra el control del círculo para ajustar el área. Conecta Al entrar en el área o Al salir del área en el objeto inteligente para ejecutar efectos sin hacer clic."
+  ],
+  "Drag the handles to resize. Wheel over a handle to rotate.": [
+    "Arraste as alças para redimensionar. Use a roda do mouse sobre uma alça para girar.",
+    "Arrastra los controles para redimensionar. Usa la rueda sobre un control para girar."
   ],
   "Drag the origin to move. Shift + wheel at the origin rotates.": [
     "Arraste a origem para mover. Shift + roda do mouse na origem gira a medição.",
@@ -5667,6 +5899,10 @@
     "Arraste para apagar traços inteiros.",
     "Arrastra para borrar trazos completos."
   ],
+  "Drag to move or select. Double-click text to edit.": [
+    "Arraste para mover ou selecionar. Dê dois cliques no texto para editar.",
+    "Arrastra para mover o seleccionar. Haz doble clic en el texto para editar."
+  ],
   "Drag to move or select. Shift adds to the selection.": [
     "Arraste para mover ou selecionar. Shift adiciona à seleção.",
     "Arrastra para mover o seleccionar. Mayús añade a la selección."
@@ -5682,6 +5918,10 @@
   "Drag to outline a whole cell. Wheel: zoom · Right button: pan map.": [
     "Arraste para contornar uma célula inteira. Roda do mouse: zoom · Botão direito: mover o mapa.",
     "Arrastre para trazar una celda entera. Rueda: zoom · Botón derecho: mapa pan."
+  ],
+  "Drag to paint on the map. Right-drag to pan; scroll to zoom.": [
+    "Arraste para pintar no mapa. Arraste com o botão direito para mover; use a roda para dar zoom.",
+    "Arrastra para pintar en el mapa. Arrastra con el botón derecho para mover; usa la rueda para ampliar."
   ],
   "Drag to paint the floor.": [
     "Arraste para pintar o chão.",
@@ -6027,6 +6267,10 @@
     "Editar modelo",
     "Editar plantilla"
   ],
+  "Edit text on map": [
+    "Editar texto no mapa",
+    "Editar texto en el mapa"
+  ],
   "Edit with MapBuilder": [
     "Editar com MapBuilder",
     "Editar con MapBuilder"
@@ -6347,6 +6591,10 @@
     "Digite seu e-mail para receber instruções de redefinição de senha.",
     "Introduzca su correo electrónico para recibir instrucciones de restablecimiento de contraseña."
   ],
+  "Enter: new line · Ctrl+Enter: apply · Esc: cancel": [
+    "Enter: nova linha · Ctrl+Enter: aplicar · Esc: cancelar",
+    "Enter: nueva línea · Ctrl+Enter: aplicar · Esc: cancelar"
+  ],
   "Entered area": [
     "Entrou",
     "Entró"
@@ -6378,6 +6626,10 @@
   "Entry code rotated.": [
     "Código de entrada renovado.",
     "Código de entrada rotado."
+  ],
+  "Entry settings": [
+    "Ajustes de entrada",
+    "Ajustes de entrada"
   ],
   "Equals": [
     "Igual a",
@@ -6411,6 +6663,14 @@
     "Borracha",
     "Borrador"
   ],
+  "Eraser (3)": [
+    "Borracha (3)",
+    "Borrador (3)"
+  ],
+  "Eraser (E)": [
+    "Borracha (E)",
+    "Borrador (E)"
+  ],
   "Error": [
     "Erro",
     "Error"
@@ -6418,6 +6678,14 @@
   "Esc": [
     "Esc",
     "Esc"
+  ],
+  "Escape": [
+    "Escape",
+    "Escapar"
+  ],
+  "Evaluation": [
+    "Avaliação",
+    "Evaluación"
   ],
   "Event": [
     "Evento",
@@ -6467,6 +6735,10 @@
     "Todos",
     "Todos"
   ],
+  "Exact dimensions": [
+    "Dimensões exatas",
+    "Dimensiones exactas"
+  ],
   "Example below: 1-cell opening × 0.2-cell thickness (5:1). The final shape depends on the door you draw.": [
     "Exemplo abaixo: abertura de 1 célula × espessura de 0,2 célula (5:1). O formato final depende da porta que você desenhar.",
     "Ejemplo: abertura de 1 celda × grosor de 0,2 celdas (5:1). La forma final depende de la puerta que dibujes."
@@ -6482,6 +6754,10 @@
   "Example: slow violet mist with a few glowing sparks.": [
     "Exemplo: névoa violeta lenta com algumas faíscas brilhantes.",
     "Ejemplo: niebla violeta lenta con unas pocas chispas brillantes."
+  ],
+  "Expand tools": [
+    "Expandir ferramentas",
+    "Expandir herramientas"
   ],
   "Expired": [
     "Expirado",
@@ -6619,6 +6895,10 @@
     "Carta virada para baixo",
     "Carta boca abajo"
   ],
+  "Faces": [
+    "Faces",
+    "Caras"
+  ],
   "Failed": [
     "Fracassada",
     "Fallida"
@@ -6755,6 +7035,10 @@
     "Os filtros alteram as prévias. A instalação de um pacote inclui todas as suas imagens.",
     "Los filtros cambian las vistas previas. La instalación de un paquete incluye todas sus imágenes."
   ],
+  "Final expression": [
+    "Expressão final",
+    "Expresión final"
+  ],
   "Finish": [
     "Concluir",
     "Terminar"
@@ -6762,6 +7046,10 @@
   "Finish mapping": [
     "Concluir mapeamento",
     "Finalizar mapeo"
+  ],
+  "Finish painting": [
+    "Concluir pintura",
+    "Terminar pintura"
   ],
   "Finish polygon (Enter)": [
     "Concluir polígono (Enter)",
@@ -6927,6 +7215,10 @@
     "Pastas",
     "Carpetas"
   ],
+  "Font": [
+    "Fonte",
+    "Fuente"
+  ],
   "Forest": [
     "Floresta",
     "Bosque"
@@ -7057,7 +7349,7 @@
   ],
   "GM roll": [
     "Rolagem do mestre",
-    "Rollo GM"
+    "Tirada del GM"
   ],
   "GM rules only": [
     "Só as regras do mestre",
@@ -7066,6 +7358,10 @@
   "GM secrets": [
     "Segredos do mestre",
     "Secretos GM"
+  ],
+  "GM tokens respect walls": [
+    "Tokens do GM respeitam paredes",
+    "Los tokens del GM respetan las paredes"
   ],
   "GM workspace": [
     "Área do mestre",
@@ -7275,6 +7571,10 @@
     "Gravewright Core",
     "Gravewright Core"
   ],
+  "Gravewright Mode": [
+    "Gravewright Mode",
+    "Gravewright Mode"
+  ],
   "Gravewright PDF System": [
     "Gravewright PDF System",
     "Gravewright PDF System"
@@ -7388,8 +7688,12 @@
     "Gruta"
   ],
   "Ground": [
-    "Terreno",
-    "Terreno"
+    "Chão",
+    "Suelo"
+  ],
+  "Ground (G)": [
+    "Chão (G)",
+    "Suelo (G)"
   ],
   "Ground cover": [
     "Cobertura do solo",
@@ -7410,6 +7714,10 @@
   "Group type": [
     "Tipo do grupo",
     "Tipo de grupo"
+  ],
+  "Grouped (Gravewright)": [
+    "Agrupadas (Gravewright)",
+    "Agrupadas (Gravewright)"
   ],
   "Groups": [
     "Grupos",
@@ -7627,6 +7935,10 @@
     "Hostil",
     "Hostil"
   ],
+  "How to write formulas": [
+    "Como escrever fórmulas",
+    "Cómo escribir fórmulas"
+  ],
   "How would you like to create this scene?": [
     "Como você quer criar esta cena?",
     "¿Cómo quieres crear esta escena?"
@@ -7659,6 +7971,10 @@
     "Labirinto de gelo",
     "Laberinto de hielo"
   ],
+  "Icon credits": [
+    "Créditos dos ícones",
+    "Créditos de los iconos"
+  ],
   "Icons over tokens on the map.": [
     "Ícones sobre os tokens no mapa.",
     "Iconos sobre las fichas del mapa."
@@ -7667,6 +7983,10 @@
     "Cor de identificação",
     "Color de identificación"
   ],
+  "Identifier": [
+    "Identificador",
+    "Identificador"
+  ],
   "Identity and language": [
     "Identidade e idioma",
     "Identidad e idioma"
@@ -7674,6 +7994,14 @@
   "Identity, language, and release preferences for this installation.": [
     "Identidade, idioma e preferências de atualização desta instalação.",
     "Identidad, idioma y preferencias de liberación para esta instalación."
+  ],
+  "Ignore": [
+    "Ignorar",
+    "Ignorar"
+  ],
+  "Ignore (I)": [
+    "Ignorar (I)",
+    "Ignorar (I)"
   ],
   "Image": [
     "Imagem",
@@ -7791,6 +8119,10 @@
     "Em andamento",
     "En curso"
   ],
+  "In the upper right corner, grouped by token.": [
+    "No canto superior direito, agrupadas por token.",
+    "En la esquina superior derecha, agrupadas por token."
+  ],
   "In use": [
     "Em uso",
     "En uso"
@@ -7823,9 +8155,17 @@
     "Aumentar quantidade",
     "Aumentar cantidad"
   ],
+  "Increase volume near the source": [
+    "Aumentar volume ao se aproximar da origem",
+    "Aumentar el volumen al acercarse al origen"
+  ],
   "Independent rolls": [
     "Rolagens independentes",
     "Rollos independientes"
+  ],
+  "Individual mixer": [
+    "Mixer individual",
+    "Mezclador individual"
   ],
   "Individual volume": [
     "Volume individual",
@@ -7951,6 +8291,10 @@
     "O arquivo do módulo instalado foi alterado",
     "El archivo del módulo instalado ha cambiado"
   ],
+  "Installed extensions": [
+    "Extensões instaladas",
+    "Extensiones instaladas"
+  ],
   "Installed images remain in this campaign if their module is removed.": [
     "As imagens instaladas permanecem nesta campanha se o módulo for removido.",
     "Las imágenes instaladas permanecen en esta campaña si se elimina su módulo."
@@ -8007,6 +8351,10 @@
     "Interagir com objeto",
     "Interactuar con objeto"
   ],
+  "Interaction": [
+    "Interação",
+    "Interacción"
+  ],
   "Interactions": [
     "Interações",
     "Interacciones"
@@ -8028,7 +8376,7 @@
     "Idioma de la interfaz"
   ],
   "Interface mode": [
-    "Modo da interface",
+    "Modo de interface",
     "Modo de interfaz"
   ],
   "Invalid Empty Object.": [
@@ -8475,6 +8823,10 @@
     "Expressão de dados inválida.",
     "Expresión de dados no válida."
   ],
+  "Invalid dice tray preferences.": [
+    "Preferências da bandeja de dados inválidas.",
+    "Preferencias de la bandeja de dados no válidas."
+  ],
   "Invalid document identifier.": [
     "Identificador de documento inválido.",
     "Identificador de documento no válido."
@@ -8783,6 +9135,10 @@
     "Valor inválido.",
     "Valor no válido."
   ],
+  "Invalid wall architecture.": [
+    "Tipo de arquitetura inválido.",
+    "Tipo de arquitectura no válido."
+  ],
   "Invalid wall artwork setting.": [
     "Configuração de imagem da parede inválida.",
     "Configuración de imagen de pared no válida."
@@ -8798,6 +9154,10 @@
   "Invalid wall thickness.": [
     "Espessura da parede inválida.",
     "Grosor de pared no válido."
+  ],
+  "Invalid wall training sample.": [
+    "Amostra de treinamento de paredes inválida.",
+    "Muestra de entrenamiento de paredes no válida."
   ],
   "Invalid water terrain setting.": [
     "Configuração de terreno com água inválida.",
@@ -9039,6 +9399,10 @@
     "Mantenha os objetos dentro do mapa. As portas devem medir de 0,25 a 20 células e não podem se sobrepor a outra porta.",
     "Mantén los objetos dentro del mapa. Las puertas deben medir entre 0,25 y 20 celdas y no pueden solaparse con otra puerta."
   ],
+  "Keep open": [
+    "Manter aberta",
+    "Mantener abierta"
+  ],
   "Keep the dimensions and cell size when updating a scene with manually placed content.": [
     "Mantenha as dimensões e o tamanho da célula ao atualizar uma cena com conteúdo inserido manualmente.",
     "Mantén las dimensiones y el tamaño de celda al actualizar una escena con contenido colocado manualmente."
@@ -9050,6 +9414,10 @@
   "Keyboard shortcuts": [
     "Atalhos do teclado",
     "Atajos de teclado"
+  ],
+  "Keyboard: arrows move the brush, Enter paints, Delete erases, Escape finishes.": [
+    "Teclado: setas movem o pincel, Enter pinta, Delete apaga, Escape conclui.",
+    "Teclado: las flechas mueven el pincel, Enter pinta, Supr borra, Escape termina."
   ],
   "Kind": [
     "Tipo",
@@ -9179,6 +9547,10 @@
     "Folhas",
     "Hojas"
   ],
+  "Left": [
+    "Esquerda",
+    "Izquierda"
+  ],
   "Left (%)": [
     "Esquerda (%)",
     "Izquierda (%)"
@@ -9233,7 +9605,7 @@
   ],
   "Library · Assets and cards": [
     "Biblioteca · Arquivos e cartas",
-    "Biblioteca · Activos y tarjetas"
+    "Biblioteca · Recursos y cartas"
   ],
   "Light": [
     "Luz",
@@ -9259,9 +9631,21 @@
     "Interação com a luz",
     "Interacción con la luz"
   ],
+  "Light off": [
+    "Apagada",
+    "Apagada"
+  ],
+  "Light on": [
+    "Acesa",
+    "Encendida"
+  ],
   "Light or extinguish a torch without moving its mechanism.": [
     "Acenda ou apague uma tocha sem mover seu mecanismo.",
     "Enciende o apaga una antorcha sin mover su mecanismo."
+  ],
+  "Light radius": [
+    "Raio da luz",
+    "Radio de la luz"
   ],
   "Light reference": [
     "Referência de luz",
@@ -9298,6 +9682,10 @@
   "Limit by elevation": [
     "Limitar por elevação",
     "Limitar por elevación"
+  ],
+  "Line": [
+    "Linha",
+    "Línea"
   ],
   "Lines marked − exist only in the earlier version; lines marked + exist only in the current document.": [
     "Linhas marcadas com − existem só na versão anterior; linhas marcadas com + existem só no documento atual.",
@@ -9783,6 +10171,10 @@
     "Projeto de mapa não encontrado.",
     "Proyecto de mapa no encontrado."
   ],
+  "Map samples": [
+    "Amostras do mapa",
+    "Muestras del mapa"
+  ],
   "Map settings": [
     "Configuração do mapa",
     "Configuración del mapa"
@@ -9847,6 +10239,18 @@
     "Marcar como derrotado",
     "Marcar como derrotado"
   ],
+  "Mark at least 15 different walls and examples of non-wall areas so we can try to detect walls. Optionally, mark areas to ignore.": [
+    "Marque pelo menos 15 paredes diferentes e exemplos do que não é parede para tentarmos detectar as paredes. Se quiser, marque também áreas para ignorar.",
+    "Marca al menos 15 paredes diferentes y ejemplos de zonas que no sean paredes para intentar detectar las paredes. Si quieres, marca también zonas para ignorar."
+  ],
+  "Mark at least 15 separate wall regions.": [
+    "Marque pelo menos 15 regiões separadas de parede.",
+    "Marca al menos 15 regiones separadas de pared."
+  ],
+  "Mark at least five training samples for each class.": [
+    "Marque pelo menos cinco amostras de treinamento para cada classe.",
+    "Marca al menos cinco muestras de entrenamiento para cada clase."
+  ],
   "Mark defeated": [
     "Marcar como derrotado",
     "Marcar como derrotado"
@@ -9862,6 +10266,10 @@
   "Mark printed map cells to calculate their size and alignment.": [
     "Marque as células impressas no mapa para calcular o tamanho e o alinhamento da grade.",
     "Marque las celdas de mapa impresas para calcular su tamaño y alineación."
+  ],
+  "Mark small regions containing only wall or only non-wall. Use another map image for evaluation.": [
+    "Marque pequenos trechos que contenham apenas parede ou apenas outros elementos. Use outra imagem de mapa para avaliar.",
+    "Marca regiones pequeñas que contengan solo pared o solo otros elementos. Usa otra imagen de mapa para evaluar."
   ],
   "Mark the last cell below and to the right of the first.": [
     "Marque a última célula abaixo e à direita da primeira.",
@@ -9934,6 +10342,10 @@
   "Maze with open plazas": [
     "Labirinto com praças abertas",
     "Laberinto con plazas abiertas"
+  ],
+  "Mean balanced accuracy: {0}%. Evaluated maps: {1}.": [
+    "Acurácia balanceada média: {0}%. Mapas avaliados: {1}.",
+    "Exactitud equilibrada media: {0}%. Mapas evaluados: {1}."
   ],
   "Measure": [
     "Medir",
@@ -10143,6 +10555,10 @@
     "Modo",
     "Modo"
   ],
+  "Modifier": [
+    "Modificador",
+    "Modificador"
+  ],
   "Module cleanup timed out": [
     "O tempo limite para encerrar o módulo foi excedido",
     "Tiempo de limpieza del módulo"
@@ -10167,21 +10583,33 @@
     "Os módulos executam JavaScript no navegador. Instale apenas versões revisadas pelo marketplace configurado. Desativar um módulo interrompe sua execução, mas não recupera dados já compartilhados ou baixados.",
     "Los módulos ejecutan JavaScript en el navegador. Instale sólo versiones revisadas por su mercado configurado. La desactivación detiene el módulo, pero no puede recordar datos ya compartidos o descargados."
   ],
+  "Monospace": [
+    "Monoespaçada",
+    "Monoespaciada"
+  ],
   "Monster lair": [
     "Covil de monstros",
     "Guarida de monstruos"
+  ],
+  "More": [
+    "Mais",
+    "Más"
   ],
   "More elements": [
     "Mais elementos",
     "Más elementos"
   ],
   "More options": [
-    "Opções",
-    "Opciones"
+    "Mais opções",
+    "Más opciones"
   ],
   "More resources match. Refine your search.": [
     "Há mais recursos correspondentes. Refine sua busca.",
     "Hay más recursos coincidentes. Afina la búsqueda."
+  ],
+  "More samples": [
+    "Mais amostras",
+    "Más muestras"
   ],
   "Moss": [
     "Musgo",
@@ -10214,6 +10642,10 @@
   "Move": [
     "Mover",
     "Mover"
+  ],
+  "Move a token you control within one cell of the door.": [
+    "Aproxime um token que você controla a até uma célula da porta.",
+    "Acerca un token que controles hasta una casilla de la puerta."
   ],
   "Move chapter down": [
     "Mover capítulo para baixo",
@@ -10302,6 +10734,10 @@
   "Move selection to layer": [
     "Mover seleção para a camada",
     "Mover selección a la capa"
+  ],
+  "Move text": [
+    "Mover texto",
+    "Mover texto"
   ],
   "Move to GM image layer": [
     "Mover para a camada de imagens do mestre",
@@ -10819,6 +11255,10 @@
     "Nenhuma extensão instalada ainda. Os módulos adicionados ao projeto aparecem aqui.",
     "No hay extensión instalada todavía. Los módulos caídos en el proyecto aparecen aquí."
   ],
+  "No extensions installed.": [
+    "Nenhuma extensão instalada.",
+    "No hay extensiones instaladas."
+  ],
   "No exterior entrance fits on this side. Choose Automatic or another seed.": [
     "Não há espaço para uma entrada externa neste lado. Escolha Automática ou outra semente.",
     "No cabe una entrada exterior en este lado. Elige Automática u otra semilla."
@@ -11079,6 +11519,10 @@
     "Nenhuma variável armazenada nesta cena.",
     "No hay variables guardadas en esta escena."
   ],
+  "No system selected": [
+    "Nenhum sistema selecionado",
+    "Ningún sistema seleccionado"
+  ],
   "No tables available": [
     "Nenhuma mesa disponível",
     "No hay cuadros disponibles"
@@ -11111,6 +11555,10 @@
     "Nenhum evento futuro.",
     "Ningún evento próximo."
   ],
+  "No walls detected. Add more samples.": [
+    "Nenhuma parede detectada. Adicione mais amostras.",
+    "No se detectaron paredes. Añade más muestras."
+  ],
   "Node memory": [
     "Memória dos nós",
     "Memoria de nodos"
@@ -11127,6 +11575,10 @@
     "Norte",
     "Norte"
   ],
+  "Not evaluated. Reserve another map and mark at least two samples of each class.": [
+    "Ainda não avaliado. Reserve outro mapa e marque pelo menos duas amostras de cada classe.",
+    "Sin evaluar. Reserva otro mapa y marca al menos dos muestras de cada clase."
+  ],
   "Not ready": [
     "Ainda não estou pronto",
     "No está listo"
@@ -11134,6 +11586,18 @@
   "Not saved": [
     "Não salvo",
     "Sin guardar"
+  ],
+  "Not wall": [
+    "Não parede",
+    "No es pared"
+  ],
+  "Not wall (2)": [
+    "Não parede (2)",
+    "No es pared (2)"
+  ],
+  "Not wall (G)": [
+    "Não parede (G)",
+    "No pared (G)"
   ],
   "Note": [
     "Nota",
@@ -11210,6 +11674,10 @@
   "Numbered list": [
     "Lista numerada",
     "Lista numerada"
+  ],
+  "Numeric result of 2d6 with a modifier.": [
+    "Resultado numérico do 2d6 com um modificador.",
+    "Resultado numérico de 2d6 con un modificador."
   ],
   "O": [
     "O",
@@ -11371,9 +11839,17 @@
     "Ao sair um token",
     "Al salir un token"
   ],
+  "On tokens (Classic)": [
+    "Nos tokens (Classic)",
+    "En los tokens (Classic)"
+  ],
   "Once": [
     "Uma vez",
     "Una vez"
+  ],
+  "One d20 with a modifier.": [
+    "Um d20 com um modificador.",
+    "Un d20 con un modificador."
   ],
   "One image per card, with an optional shared back for the deck.": [
     "Uma imagem por carta, com um verso compartilhado opcional para o baralho.",
@@ -11401,7 +11877,7 @@
   ],
   "One roll": [
     "Uma rolagem",
-    "Un rollo"
+    "Una tirada"
   ],
   "One shot": [
     "Uma vez",
@@ -11506,6 +11982,10 @@
   "Only the GM can configure progress clues.": [
     "Somente o mestre pode configurar pistas de progresso.",
     "Solo el director puede configurar pistas de progreso."
+  ],
+  "Only the GM can configure the dice tray.": [
+    "Somente o mestre pode configurar a bandeja de dados.",
+    "Solo el director de juego puede configurar la bandeja de dados."
   ],
   "Only the GM can do that.": [
     "Somente o mestre pode fazer isso.",
@@ -11655,6 +12135,10 @@
     "Abra uma porta vinculada ao pressionar o botão.",
     "Abre una puerta vinculada al pulsar el botón."
   ],
+  "Open a map before marking wall samples.": [
+    "Abra um mapa antes de marcar amostras de paredes.",
+    "Abre un mapa antes de marcar muestras de paredes."
+  ],
   "Open a mind map for authorized readers without changing its permissions.": [
     "Abra um mapa mental para leitores autorizados sem alterar suas permissões.",
     "Abre un mapa mental para lectores autorizados sin cambiar sus permisos."
@@ -11795,6 +12279,10 @@
     "Ordem",
     "Orden"
   ],
+  "Organic": [
+    "Orgânica",
+    "Orgánica"
+  ],
   "Organic chambers and tunnels": [
     "Câmaras orgânicas e túneis",
     "Cámaras orgánicas y túneles"
@@ -11831,6 +12319,10 @@
     "Ossuário",
     "Osario"
   ],
+  "Other faces": [
+    "Outras faces",
+    "Otras caras"
+  ],
   "Other library images": [
     "Outras imagens da biblioteca",
     "Otras imágenes de la biblioteca"
@@ -11854,6 +12346,18 @@
   "Outline a cell near the top-left corner.": [
     "Contorne uma célula próxima ao canto superior esquerdo.",
     "Delinear una celda cerca de la esquina superior izquierda."
+  ],
+  "Outline and background": [
+    "Contorno e fundo",
+    "Contorno y fondo"
+  ],
+  "Outline color": [
+    "Cor do contorno",
+    "Color del contorno"
+  ],
+  "Outline width": [
+    "Espessura do contorno",
+    "Grosor del contorno"
   ],
   "Overgrown": [
     "Tomadas pelo mato",
@@ -11983,6 +12487,10 @@
     "Pintar (F)",
     "Pintar (F)"
   ],
+  "Paint both classes across several areas, then train the classifier.": [
+    "Pinte as duas classes em várias áreas e depois treine o classificador.",
+    "Pinta las dos clases en varias zonas y después entrena el clasificador."
+  ],
   "Paint freely with color or texture. Strokes blend on the active layer.": [
     "Pinte livremente com cor ou textura. Os traços se misturam na camada ativa.",
     "Pinta libremente con color o textura. Los trazos se mezclan en la capa activa."
@@ -12018,6 +12526,14 @@
   "Paint tool": [
     "Ferramenta de pintura",
     "Herramienta de pintura"
+  ],
+  "Paint wall and non-wall samples first.": [
+    "Pinte amostras de parede e de não parede primeiro.",
+    "Primero pinta muestras de pared y de no pared."
+  ],
+  "Paint wall samples on the map": [
+    "Pintar amostras de paredes no mapa",
+    "Pintar muestras de paredes en el mapa"
   ],
   "Painting": [
     "Pintura",
@@ -12359,6 +12875,10 @@
     "Tocar um som da campanha no volume escolhido.",
     "Reproducir un sonido de la campaña con el volumen elegido."
   ],
+  "Play audio on this device": [
+    "Reproduzir áudio neste dispositivo",
+    "Reproducir audio en este dispositivo"
+  ],
   "Play composition": [
     "Reproduzir composição",
     "Reproducir composición"
@@ -12551,6 +13071,10 @@
     "Geometria ritual precisa com anéis, glifos e raios simétricos.",
     "Geometría ritual precisa con anillos, glifos y rayos simétricos."
   ],
+  "Predicted wall regions: {0}.": [
+    "Regiões previstas como parede: {0}.",
+    "Regiones previstas como pared: {0}."
+  ],
   "Preferences": [
     "Preferências",
     "Preferencias"
@@ -12699,9 +13223,17 @@
     "Ouvir prévia do áudio",
     "Escuchar vista previa del audio"
   ],
+  "Preview changed. Detect walls again.": [
+    "O mapa ou as amostras mudaram. Detecte novamente.",
+    "El mapa o las muestras cambiaron. Detecta de nuevo."
+  ],
   "Preview channels may introduce incompatible changes. Keep a full installation backup before updating.": [
     "Canais de teste podem introduzir alterações incompatíveis. Mantenha um backup completo da instalação antes de atualizar.",
     "Los canales de vista previa pueden introducir cambios incompatibles. Mantenga una copia de seguridad de la instalación completa antes de actualizar."
+  ],
+  "Preview classification": [
+    "Prévia da classificação",
+    "Vista previa de clasificación"
   ],
   "Preview clone": [
     "Prévia da clonagem",
@@ -12710,6 +13242,10 @@
   "Preview copy": [
     "Prévia da cópia",
     "Vista previa de la copia"
+  ],
+  "Preview expired. Detect walls again.": [
+    "A prévia expirou. Detecte as paredes novamente.",
+    "La vista previa caducó. Detecta las paredes de nuevo."
   ],
   "Preview values only. In the game, the server supplies the original trigger context.": [
     "Valores apenas para a prévia. No jogo, o servidor fornece o contexto do disparo original.",
@@ -12802,6 +13338,10 @@
   "Procedural maps": [
     "Mapas Procedurais",
     "Mapas procedurales"
+  ],
+  "Processing…": [
+    "Processando…",
+    "Procesando…"
   ],
   "Profile": [
     "Perfil",
@@ -13023,6 +13563,10 @@
     "R",
     "R"
   ],
+  "RPG presets": [
+    "Predefinições de RPG",
+    "Presets de RPG"
+  ],
   "Radiant disk with a turbulent corona, long rays, and sparks.": [
     "Disco radiante com coroa turbulenta, raios longos e faíscas.",
     "Disco radiante con una corona turbulenta, rayos largos y chispas."
@@ -13131,6 +13675,10 @@
     "Leia quem disparou o evento, seu token ou o estado atual do evento.",
     "Lee quién activó el evento, su ficha o el estado actual del evento."
   ],
+  "Read-only": [
+    "Somente leitura",
+    "Solo lectura"
+  ],
   "Read-only access. This link expires in 24 hours. Revoking it also disconnects current viewers.": [
     "Acesso somente de leitura. O link expira em 24 horas. Revogá-lo também desconecta os espectadores atuais.",
     "Acceso de sólo lectura. Este enlace expira en 24 horas. Revocarlo también desconecta a los espectadores actuales."
@@ -13207,6 +13755,10 @@
     "Os destinatários precisam ter acesso. Solicitações de câmera também respeitam a preferência de cada pessoa.",
     "Los destinatarios deben tener acceso. Las solicitudes de cámara también respetan la preferencia de cada persona."
   ],
+  "Records server actions and timings, including dice counts, without chat text or roll results. Enable only while diagnosing a problem.": [
+    "Registra ações do servidor e seus tempos, incluindo quantidades de dados, sem textos do chat nem resultados das rolagens. Ative apenas ao investigar um problema.",
+    "Registra acciones del servidor y sus tiempos, incluidas las cantidades de dados, sin textos del chat ni resultados de las tiradas. Actívalo solo al investigar un problema."
+  ],
   "Recover password": [
     "Recuperar senha",
     "Recuperar contraseña"
@@ -13279,6 +13831,14 @@
     "Referências inseridas em diários, responsáveis por missões, pré-requisitos, quadros, marcadores de cena, tokens, planos de sessão e vínculos da cronologia.",
     "Referencias insertadas en diarios, asignaciones de misiones, requisitos previos, tableros, marcadores de escena, fichas, planes de sesión y vínculos de la cronología."
   ],
+  "Refine": [
+    "Refinar",
+    "Refinar"
+  ],
+  "Refining…": [
+    "Refinando…",
+    "Refinando…"
+  ],
   "Refresh": [
     "Atualizar",
     "Actualizar"
@@ -13343,6 +13903,10 @@
     "Solte o token para concluir este trecho do movimento.",
     "Libera el token para terminar este segmento de movimiento."
   ],
+  "Reload": [
+    "Recarregar",
+    "Recargar"
+  ],
   "Reload saved map": [
     "Recarregar mapa salvo",
     "Recargar mapa guardado"
@@ -13354,6 +13918,10 @@
   "Reload saved project": [
     "Recarregar projeto salvo",
     "Recargar proyecto guardado"
+  ],
+  "Remember explored areas": [
+    "Manter áreas exploradas",
+    "Mantener áreas exploradas"
   ],
   "Remove": [
     "Remover",
@@ -13455,6 +14023,10 @@
     "Remover objetivo",
     "Eliminar el objetivo"
   ],
+  "Remove one d{faces}": [
+    "Remover um d{faces}",
+    "Quitar un d{faces}"
+  ],
   "Remove page": [
     "Remover página",
     "Eliminar página"
@@ -13470,6 +14042,10 @@
   "Remove ruleset": [
     "Remover sistema de regras",
     "Eliminar conjunto de reglas"
+  ],
+  "Remove sample": [
+    "Remover amostra",
+    "Eliminar muestra"
   ],
   "Remove scene": [
     "Remover cena",
@@ -13509,7 +14085,7 @@
   ],
   "Remove term": [
     "Remover termo",
-    "Eliminar plazo"
+    "Eliminar grupo de dados"
   ],
   "Remove this add-on and delete its files from data/? This cannot be undone.": [
     "Remover este complemento e excluir seus arquivos de data/? Esta ação não pode ser desfeita.",
@@ -13539,9 +14115,17 @@
     "Remover faixa",
     "Quitar pista"
   ],
+  "Remove your {0} drawings from this layer? Other players’ drawings will stay. You can undo this action.": [
+    "Limpar seus desenhos desta camada ({0})? Os desenhos dos outros jogadores serão mantidos. Você pode desfazer esta ação.",
+    "¿Borrar tus dibujos de esta capa ({0})? Se conservarán los dibujos de los demás jugadores. Puedes deshacer esta acción."
+  ],
   "Remove {0}": [
     "Remover {0}",
     "Quitar {0}"
+  ],
+  "Remove {0} drawings from this layer? You can undo this action.": [
+    "Limpar os desenhos desta camada ({0})? Você pode desfazer esta ação.",
+    "¿Borrar los dibujos de esta capa ({0})? Puedes deshacer esta acción."
   ],
   "Remove {deck}? All its cards in hands, discard and table will be deleted.": [
     "Remover {deck}? Todas as suas cartas nas mãos, no descarte e na mesa serão excluídas.",
@@ -13682,6 +14266,14 @@
   "Reset, reveal and hide ignore Amount.": [
     "Reiniciar, revelar e ocultar ignoram a quantidade.",
     "Reiniciar, revelar y ocultar ignoran la cantidad."
+  ],
+  "Resize measurement": [
+    "Redimensionar medição",
+    "Redimensionar medición"
+  ],
+  "Resize text width": [
+    "Redimensionar largura do texto",
+    "Cambiar ancho del texto"
   ],
   "Resolve every blueprint template binding.": [
     "Escolha um recurso para cada vínculo do modelo de Blueprint.",
@@ -13827,6 +14419,10 @@
     "Revelar ignora a quantidade, completa a pista e a torna visível aos jogadores.",
     "Revelar ignora la cantidad, completa la pista y la hace visible para los jugadores."
   ],
+  "Reveal vision": [
+    "Revelar visão",
+    "Revelar visión"
+  ],
   "Reveal when discovered": [
     "Revelar ao descobrir",
     "Revelar al descubrir"
@@ -13858,6 +14454,10 @@
   "Revoked": [
     "Revogado",
     "Revocado"
+  ],
+  "Right": [
+    "Direita",
+    "Derecha"
   ],
   "Ring a bell and notify the chosen players, with a short cooldown.": [
     "Toque um sino e avise os jogadores escolhidos, com um intervalo curto entre ativações.",
@@ -13901,7 +14501,7 @@
   ],
   "Roll details": [
     "Detalhes da rolagem",
-    "Detalles de la rueda"
+    "Detalles de la tirada"
   ],
   "Roll dice (e.g. 2d6+3)": [
     "Rolar dados (ex.: 2d6+3)",
@@ -13914,6 +14514,14 @@
   "Roll for NPCs": [
     "Rolar para NPCs",
     "Rollo para NPCs"
+  ],
+  "Roll for the campaign · /roll 2d6+1": [
+    "Rolar para toda a campanha · /roll 2d6+1",
+    "Tirar para toda la campaña · /roll 2d6+1"
+  ],
+  "Roll for the current scene · /rs 2d6+1": [
+    "Rolar para o mapa atual · /rs 2d6+1",
+    "Tirar para el mapa actual · /rs 2d6+1"
   ],
   "Roll for this combatant": [
     "Rolar para este combatente",
@@ -13937,7 +14545,7 @@
   ],
   "Roll name": [
     "Nome da rolagem",
-    "Nombre de la rueda"
+    "Nombre de la tirada"
   ],
   "Roll presets": [
     "Modelos de rolagem",
@@ -13965,7 +14573,7 @@
   ],
   "Roll to GM · /gmroll 2d6": [
     "Rolar para o mestre · /gmroll 2d6",
-    "Rollo a GM · /gmroll 2d6"
+    "Tirar para el director · /gmroll 2d6"
   ],
   "Roll visibility": [
     "Visibilidade da rolagem",
@@ -14082,6 +14690,10 @@
   "Rotate selection": [
     "Girar seleção",
     "Girar selección"
+  ],
+  "Rotate text": [
+    "Girar texto",
+    "Girar texto"
   ],
   "Rotate this code? The previous code will stop working immediately.": [
     "Renovar este código? O anterior deixará de funcionar imediatamente.",
@@ -14271,9 +14883,25 @@
     "Conta-gotas",
     "Cuentagotas"
   ],
+  "Sample class": [
+    "Classe da amostra",
+    "Clase de muestra"
+  ],
   "Sample material (I)": [
     "Capturar material (I)",
     "Tomar material (I)"
+  ],
+  "Sample position: {0}, {1}.": [
+    "Posição da amostra: {0}, {1}.",
+    "Posición de muestra: {0}, {1}."
+  ],
+  "Sample size": [
+    "Tamanho da amostra",
+    "Tamaño de muestra"
+  ],
+  "Samples for": [
+    "Amostras para",
+    "Muestras para"
   ],
   "Sanctum": [
     "Santuário",
@@ -14294,6 +14922,10 @@
   "Sandstone houses with flat roofs and palms.": [
     "Casas de arenito com telhados planos e palmeiras.",
     "Casas de arenisca con tejados planos y palmeras."
+  ],
+  "Sans serif": [
+    "Sem serifa",
+    "Sin serifa"
   ],
   "Save": [
     "Salvar",
@@ -14323,9 +14955,17 @@
     "Salvar comportamento atual como modelo",
     "Guardar el comportamiento actual como plantilla"
   ],
+  "Save current expression": [
+    "Salvar a expressão atual",
+    "Guardar la expresión actual"
+  ],
   "Save current mapping": [
     "Salvar mapeamento atual",
     "Guardar el mapeo actual"
+  ],
+  "Save dice selection": [
+    "Salvar seleção de dados",
+    "Guardar selección de dados"
   ],
   "Save folder": [
     "Salvar pasta",
@@ -14759,6 +15399,10 @@
     "Selecionar tudo (Ctrl+A)",
     "Seleccionar todo (Ctrl+A)"
   ],
+  "Select all dice": [
+    "Selecionar todos os dados",
+    "Seleccionar todos los dados"
+  ],
   "Select an object to edit its properties.": [
     "Selecione um objeto para editar suas propriedades.",
     "Selecciona un objeto para editar sus propiedades."
@@ -14827,6 +15471,10 @@
     "Selecionada",
     "Seleccionada"
   ],
+  "Selected dice options": [
+    "Opções dos dados selecionados",
+    "Opciones de los dados seleccionados"
+  ],
   "Selected material": [
     "Material selecionado",
     "Material seleccionado"
@@ -14857,7 +15505,7 @@
   ],
   "Send a message to the GM": [
     "Enviar mensagem ao mestre",
-    "Enviar un mensaje al MM"
+    "Enviar un mensaje al director"
   ],
   "Send instructions": [
     "Enviar instruções",
@@ -14902,6 +15550,10 @@
   "Sequential playlist": [
     "Lista sequencial",
     "Lista secuencial"
+  ],
+  "Serif": [
+    "Com serifa",
+    "Con serifa"
   ],
   "Server diagnostics": [
     "Diagnóstico do servidor",
@@ -15591,6 +16243,10 @@
     "Grupo de sons",
     "Grupo de sonidos"
   ],
+  "Sound radius": [
+    "Raio do som",
+    "Radio del sonido"
+  ],
   "Sound reference": [
     "Referência de som",
     "Referencia de sonido"
@@ -15784,7 +16440,7 @@
     "Estatuas"
   ],
   "Status": [
-    "Estado",
+    "Status",
     "Estado"
   ],
   "Steady": [
@@ -15842,6 +16498,10 @@
   "Storm": [
     "Tempestade",
     "Tormenta"
+  ],
+  "Straight": [
+    "Reta",
+    "Recta"
   ],
   "Streamer": [
     "Transmissor",
@@ -16079,6 +16739,10 @@
     "Alvo",
     "Objetivo"
   ],
+  "Target (%)": [
+    "Alvo (%)",
+    "Meta (%)"
+  ],
   "Target interactions are listed here. Use Test behavior to rehearse their full graphs without changing the game.": [
     "As interações com alvos são listadas aqui. Use Testar comportamento para ensaiar os grafos completos sem alterar o jogo.",
     "Aquí se muestran las interacciones con los destinos. Usa Probar comportamiento para ensayar sus grafos completos sin cambiar el juego."
@@ -16090,6 +16754,10 @@
   "Target topic": [
     "Tópico de destino",
     "Tema de destino"
+  ],
+  "Target: 70% mean balanced accuracy on reserved maps. Classification preview does not create scene walls.": [
+    "Meta: 70% de acurácia balanceada média nos mapas reservados. A prévia da classificação não cria paredes na cena.",
+    "Meta: 70% de exactitud equilibrada media en mapas reservados. La vista previa no crea paredes en la escena."
   ],
   "Target: this door.": [
     "Alvo: esta porta.",
@@ -16203,6 +16871,10 @@
     "Texto",
     "Texto"
   ],
+  "Text background": [
+    "Fundo do texto",
+    "Fondo del texto"
+  ],
   "Text color": [
     "Cor do texto",
     "Color del texto"
@@ -16211,13 +16883,29 @@
     "Campo de texto",
     "Campo de texto"
   ],
+  "Text formatting": [
+    "Formatação do texto",
+    "Formato del texto"
+  ],
   "Text is too long (32000 character limit).": [
     "O texto é muito longo (limite de 32.000 caracteres).",
     "El texto es demasiado largo (límite de 32000 caracteres)."
   ],
+  "Text on map": [
+    "Texto no mapa",
+    "Texto en el mapa"
+  ],
+  "Text opacity": [
+    "Opacidade do texto",
+    "Opacidad del texto"
+  ],
   "Text size": [
     "Tamanho do texto",
     "Tamaño del texto"
+  ],
+  "Text width": [
+    "Largura do texto",
+    "Ancho del texto"
   ],
   "Texture": [
     "Textura",
@@ -16350,6 +17038,10 @@
   "The board is empty": [
     "O quadro está vazio",
     "El tablero está vacío"
+  ],
+  "The browser could not save these presets.": [
+    "O navegador não conseguiu salvar essas predefinições.",
+    "El navegador no pudo guardar estos presets."
   ],
   "The chest is open.": [
     "O baú está aberto.",
@@ -16538,6 +17230,10 @@
   "The map has too many terrain brush dabs.": [
     "O mapa tem pontos de pincel de terreno demais.",
     "El mapa tiene demasiados puntos de pincel de terreno."
+  ],
+  "The map image changed. Reload and mark the sample again.": [
+    "A imagem do mapa mudou. Recarregue e marque a amostra novamente.",
+    "La imagen del mapa cambió. Recarga y marca la muestra de nuevo."
   ],
   "The map object limit was reached. Placed {count} objects.": [
     "O limite de objetos do mapa foi atingido. Objetos posicionados: {count}.",
@@ -16807,6 +17503,10 @@
     "Os dados foram alterados. Atualize antes de tentar novamente.",
     "El estado cambió, refresca antes de intentarlo de nuevo."
   ],
+  "The system defines this campaign’s character sheets and rules. It cannot be changed here.": [
+    "O sistema define as fichas e regras desta campanha. Ele não pode ser alterado aqui.",
+    "El sistema define las fichas y reglas de esta campaña. No se puede cambiar aquí."
+  ],
   "The table is quiet": [
     "A mesa está em silêncio",
     "La mesa está tranquila."
@@ -16851,6 +17551,10 @@
     "Não foi possível ler a imagem de mapa enviada.",
     "La imagen de mapa cargada no se pudo leer."
   ],
+  "The wall training sample limit has been reached.": [
+    "O limite de amostras de treinamento de paredes foi atingido.",
+    "Se alcanzó el límite de muestras de entrenamiento de paredes."
+  ],
   "The whole map is visible to everyone. Nothing is hidden.": [
     "Todo o mapa é visível para todos. Nada fica oculto.",
     "Todo el mapa es visible para todos. Nada está oculto."
@@ -16886,6 +17590,10 @@
   "Thickness": [
     "Espessura",
     "Grosor"
+  ],
+  "Thickness (A / −, D / +)": [
+    "Espessura (A / −, D / +)",
+    "Grosor (A / −, D / +)"
   ],
   "Thickness (cells)": [
     "Espessura (células)",
@@ -17031,6 +17739,10 @@
     "Esta porta não existe mais; as ações que a usam são puladas.",
     "Esta puerta ya no existe; las acciones que la usan se omiten."
   ],
+  "This drawing changed elsewhere. Open it again to edit.": [
+    "Este desenho foi alterado em outro lugar. Abra-o novamente para editar.",
+    "Este dibujo cambió en otro lugar. Ábrelo de nuevo para editar."
+  ],
   "This drop zone does not accept that item.": [
     "Esta área não aceita este item.",
     "Esta zona de caída no acepta ese elemento."
@@ -17102,6 +17814,10 @@
   "This map exceeds the Pillow pixel limit of 64 million pixels. Install libvips (the vips extra) to prepare larger maps.": [
     "Este mapa passa do limite de 64 milhões de pixels do Pillow. Instale a libvips (o extra vips) para preparar mapas maiores.",
     "Este mapa supera el límite de 64 millones de píxeles de Pillow. Instala libvips (el extra vips) para preparar mapas más grandes."
+  ],
+  "This map has no usable training image.": [
+    "Este mapa não possui uma imagem utilizável para treinamento.",
+    "Este mapa no tiene una imagen utilizable para entrenamiento."
   ],
   "This map has reached the object limit.": [
     "Este mapa atingiu o limite de objetos.",
@@ -17179,6 +17895,10 @@
     "Este projeto atingiu o limite de camadas.",
     "Este proyecto ha alcanzado el límite de capas."
   ],
+  "This region already has a sample. Remove it before relabelling.": [
+    "Este trecho já possui uma amostra. Remova-a antes de reclassificar.",
+    "Esta región ya tiene una muestra. Elimínala antes de reclasificar."
+  ],
   "This release is no longer in the catalog. Refresh to see available releases.": [
     "Esta versão não está mais no catálogo. Atualize para ver as versões disponíveis.",
     "Esta versión ya no está en el catálogo. Actualizar para ver versiones disponibles."
@@ -17246,6 +17966,10 @@
   "This state has no interaction graph.": [
     "Este estado não tem grafo de interação.",
     "Este estado no tiene grafo de interacción."
+  ],
+  "This stroke is too long. Paint shorter strokes.": [
+    "Este traço é muito longo. Pinte com traços mais curtos.",
+    "Este trazo es demasiado largo. Pinta con trazos más cortos."
   ],
   "This system does not roll initiative.": [
     "Este sistema não usa rolagens de iniciativa.",
@@ -17483,6 +18207,10 @@
     "Há esperas pendentes demais no Blueprint.",
     "Hay demasiadas esperas pendientes en el Blueprint."
   ],
+  "Too many polygon points. Finish or cancel the shape.": [
+    "Muitos pontos. Conclua ou cancele a forma.",
+    "Demasiados puntos. Termina o cancela la forma."
+  ],
   "Tool options": [
     "Opções da ferramenta",
     "Opciones de la herramienta"
@@ -17566,6 +18294,30 @@
   "Trails": [
     "Trilhas",
     "Senderos"
+  ],
+  "Train and evaluate": [
+    "Treinar e avaliar",
+    "Entrenar y evaluar"
+  ],
+  "Train the classifier again before previewing.": [
+    "Treine o classificador novamente antes de visualizar.",
+    "Vuelve a entrenar el clasificador antes de visualizar."
+  ],
+  "Training": [
+    "Treinamento",
+    "Entrenamiento"
+  ],
+  "Training and detecting…": [
+    "Treinando e detectando…",
+    "Entrenando y detectando…"
+  ],
+  "Training and evaluation": [
+    "Treinamento e avaliação",
+    "Entrenamiento y evaluación"
+  ],
+  "Training: {0} wall / {1} not wall. Evaluation: {2} wall / {3} not wall.": [
+    "Treinamento: {0} parede / {1} não parede. Avaliação: {2} parede / {3} não parede.",
+    "Entrenamiento: {0} pared / {1} no pared. Evaluación: {2} pared / {3} no pared."
   ],
   "Transition (seconds)": [
     "Transição (segundos)",
@@ -17731,6 +18483,10 @@
     "Digite e clique no mapa",
     "Escribe y haz clic en el mapa"
   ],
+  "Type on the map…": [
+    "Escreva no mapa…",
+    "Escribe en el mapa…"
+  ],
   "Type text and click to place it.": [
     "Digite o texto e clique para posicioná-lo.",
     "Escribe el texto y haz clic para colocarlo."
@@ -17826,6 +18582,10 @@
   "Unassigned": [
     "Sem atalho",
     "Sin atajo"
+  ],
+  "Unavailable": [
+    "Indisponível",
+    "No disponible"
   ],
   "Unavailable resource": [
     "Recurso indisponível",
@@ -18251,6 +19011,10 @@
     "Use um nome de rolagem de campo do PDF com no máximo 48 caracteres.",
     "Usa un nombre de tirada de campo del PDF de como máximo 48 caracteres."
   ],
+  "Use a different map image for evaluation.": [
+    "Use uma imagem de mapa diferente para avaliação.",
+    "Usa una imagen de mapa diferente para evaluar."
+  ],
   "Use a finished map as the background, then add walls, objects, lights and behaviors over it.": [
     "Use um mapa pronto como fundo e acrescente paredes, objetos, luzes e comportamentos sobre ele.",
     "Usa un mapa terminado como fondo y añade paredes, objetos, luces y comportamientos sobre él."
@@ -18535,6 +19299,10 @@
     "Cofre",
     "Cámara acorazada"
   ],
+  "Version": [
+    "Versão",
+    "Versión"
+  ],
   "Version {0}": [
     "Versão {0}",
     "Versión {0}"
@@ -18610,6 +19378,10 @@
   "Visible artwork": [
     "Arte visível",
     "Ilustración visible"
+  ],
+  "Visible dice": [
+    "Dados visíveis",
+    "Dados visibles"
   ],
   "Visible to players": [
     "Visível para jogadores",
@@ -18699,6 +19471,10 @@
     "Parede",
     "Pared"
   ],
+  "Wall (1)": [
+    "Parede (1)",
+    "Pared (1)"
+  ],
   "Wall actions": [
     "Ações da parede",
     "Acciones de muro"
@@ -18727,6 +19503,22 @@
     "Nós de paredes",
     "Nodos de paredes"
   ],
+  "Wall samples: {0} (minimum)": [
+    "Amostras de parede: {0} (mínimo)",
+    "Muestras de pared: {0} (mínimo)"
+  ],
+  "Wall samples: {0}/{1} (minimum)": [
+    "Amostras de parede: {0}/{1} (mínimo)",
+    "Muestras de pared: {0}/{1} (mínimo)"
+  ],
+  "Wall training": [
+    "Treinamento de paredes",
+    "Entrenamiento de paredes"
+  ],
+  "Wall training changed. Reload and try again.": [
+    "O treinamento de paredes mudou. Recarregue e tente novamente.",
+    "El entrenamiento de paredes cambió. Recarga e inténtalo de nuevo."
+  ],
   "Wall, door, or scene not found.": [
     "Parede, porta ou cena não encontrada.",
     "Muralla, puerta o escena no encontrada."
@@ -18734,6 +19526,10 @@
   "Walls": [
     "Paredes",
     "Paredes"
+  ],
+  "Walls (W)": [
+    "Paredes (W)",
+    "Paredes (W)"
   ],
   "Walls and doors": [
     "Paredes e portas",
@@ -18845,7 +19641,7 @@
   ],
   "Whisper · /w Name message": [
     "Mensagem privada · /w Nome mensagem",
-    "Susurro · /w Mensaje de nombre"
+    "Susurrar · /w Nombre mensaje"
   ],
   "Whole mind map": [
     "Mapa mental inteiro",
@@ -19379,6 +20175,10 @@
     "largura",
     "anchura"
   ],
+  "{0} drawings": [
+    "Desenhos: {0}",
+    "Dibujos: {0}"
+  ],
   "{0} elements": [
     "{0} elementos",
     "{0} elementos"
@@ -19410,6 +20210,10 @@
   "{0} pages": [
     "{0} páginas",
     "{0} páginas"
+  ],
+  "{0} px": [
+    "{0} px",
+    "{0} px"
   ],
   "{0}% chance": [
     "{0}% de chance",
@@ -19490,6 +20294,10 @@
   "{count} remaining": [
     "{count} restantes",
     "{count} restantes"
+  ],
+  "{count} rolls": [
+    "{count} rolagens",
+    "{count} tiradas"
   ],
   "{count} selected": [
     "{count} selecionados",

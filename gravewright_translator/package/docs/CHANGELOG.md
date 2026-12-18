@@ -1,5 +1,13 @@
 # Histórico
 
+## 0.1.6
+
+Os catálogos passam a conter 5.996 entradas por idioma, com 175 novas
+frases-fonte do host. Incluem amostras de paredes, treino, refino, progresso,
+erros, arquitetura, memória das áreas exploradas, restrição de movimento do
+mestre e controles recentes da mesa. O inventário e as revisões de autoria
+acompanham os catálogos. Os controles novos pertencem ao VTT 0.4.3; o pacote de idiomas não atualiza o host.
+
 ## 0.1.5
 
 - Sincronização dos textos revisados do host até o VTT 0.4.1: 2.132 novas chaves,

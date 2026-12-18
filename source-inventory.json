@@ -14,7 +14,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "(optional)": [
-    "gravewright/dice/jinja2/gravewright_dice/tray.html"
+    "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   ") and select it using the PDF button above.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -35,6 +37,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "0 turns the warning off.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "0: automatic": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -79,7 +85,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "4d6dl1 + 2 or 4dF": [
-    "gravewright/dice/jinja2/gravewright_dice/tray.html"
+    "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "4dF roll": [
     "gravewright/modules/locale_overrides/es.json",
@@ -261,6 +269,8 @@
     "gravewright/modules/static/gravewright_modules/modal-api.js"
   ],
   "A module could not load correctly. Refresh to retry.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/workspace.js"
   ],
   "A new version of Gravewright is available.": [
@@ -363,6 +373,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "A torch component lies outside the map.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "A training map changed. Remove its old samples before detecting again.": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -729,6 +744,7 @@
   ],
   "Add all dice and apply the modifier.": [
     "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Add an image to this project first.": [
@@ -794,6 +810,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
   ],
+  "Add die": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Add document": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -846,6 +866,10 @@
   "Add objective": [
     "gravewright/table/tool_messages.json"
   ],
+  "Add one d{faces}": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Add quest": [
     "gravewright/table/tool_messages.json"
   ],
@@ -859,6 +883,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
+  ],
+  "Add samples, then train the classifier.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Add scenes, encounters, quests, documents and audio in the order you plan to use them.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -985,6 +1014,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/combat-panel.js"
   ],
+  "Adjust spread": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Adjust the dimensions to prepare your map workspace.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -995,6 +1028,10 @@
   ],
   "Adjust visual quality and effects running on your device.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Adjust width": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Administration": [
     "gravewright/table/tool_messages.json",
@@ -1083,10 +1120,16 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/manual-editor.js"
   ],
+  "Alignment": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "All": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
     "gravewright/maps/frontend/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/command-palette.js",
     "gravewright/table/tool_messages.json",
     "gravewright/tokens/jinja2/gravewright_tokens/workspace.html",
@@ -1608,6 +1651,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Apply text": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Apply to selected characters": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -1688,6 +1735,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Archipelago": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Architecture": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -1994,6 +2046,7 @@
   ],
   "Attack, damage, check…": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Attenuate": [
@@ -2024,6 +2077,8 @@
     "gravewright/table/tool_messages.json"
   ],
   "Audio on this device": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/menubar.html",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
@@ -2207,6 +2262,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Background opacity": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Backing up database and files": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -2260,6 +2319,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Balanced": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
   ],
   "Ballistic trails with incandescent heads and short tails.": [
@@ -2678,6 +2739,7 @@
   "Brush": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -2714,6 +2776,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Brush size": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Brush size ([ / ])": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -3040,6 +3108,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Cancel text edit": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Cancel wait": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -3233,6 +3305,10 @@
   "Cenas": [
     "gravewright/table/static/gravewright_table/command-palette.js",
     "gravewright/table/static/gravewright_table/compendiums.js"
+  ],
+  "Center": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Center horizontally": [
     "gravewright/modules/locale_overrides/es.json",
@@ -3466,6 +3542,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "Chat commands": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
@@ -3797,6 +3874,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Choose a painted floor to fill without grid snapping.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose a panel": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -4165,11 +4246,17 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose at least one die from the available types.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Choose at least one player.": [
     "gravewright/journals/static/gravewright_journals/presentation.js"
   ],
   "Choose between 1 and 1,000 faces.": [
-    "gravewright/dice/static/gravewright_dice/tray.js"
+    "gravewright/dice/static/gravewright_dice/tray.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Choose between 1 and 100 characters for this mapping.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4254,6 +4341,10 @@
   ],
   "Choose the default access and exceptions for each player.": [
     "gravewright/table/static/gravewright_table/permissions.js"
+  ],
+  "Choose the dice shown to everyone at this table. Other faces and typed formulas remain available.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Choose the input of the next node.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -4360,6 +4451,8 @@
     "gravewright/table/tool_messages.json"
   ],
   "Classic Mode": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Classification": [
@@ -4400,12 +4493,17 @@
   ],
   "Clear chat history": [
     "gravewright/chat/jinja2/gravewright_chat/panel.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Clear defeated": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/combat-panel.js",
     "gravewright/table/tool_messages.json"
+  ],
+  "Clear drawings": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Clear filters": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4423,6 +4521,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Clear my drawings": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Clear roll": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -4489,6 +4591,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Click a region to label it. Keyboard: arrows to move, Enter to label, Delete to remove.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Click a shader on the map. Esc cancels.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -4543,6 +4650,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Click the map to write. Double-click text to edit.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Click the scene to place the origin.": [
     "gravewright/maps/frontend/features/effects/ui/EffectEditor.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/ui/EffectEditor.native.js",
@@ -4565,7 +4676,13 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Click to open/close": [
-    "gravewright/maps/static/gravewright_maps/layers.js"
+    "gravewright/maps/static/gravewright_maps/layers.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Click to open/close; right-click to lock/unlock": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Click to place a light.": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
@@ -4683,6 +4800,7 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/lighting/ui/LightEditor.native.js",
     "gravewright/maps/static/gravewright_maps/universal-vtt.js",
     "gravewright/maps/static/gravewright_maps/visibility-panel.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/diagnostics.js",
@@ -4875,6 +4993,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Collapse tools": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -5110,6 +5229,10 @@
   "Condition name": [
     "gravewright/tokens/jinja2/gravewright_tokens/workspace.html"
   ],
+  "Condition style": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Conditions": [
     "gravewright/table/jinja2/gravewright_table/house.html",
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js",
@@ -5177,6 +5300,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Confirm": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/table/tool_messages.json"
   ],
   "Confirm change": [
@@ -5260,6 +5384,7 @@
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
   "Connect to the table before deleting messages.": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
@@ -5524,6 +5649,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Correct walls: {0}/{1}. Correct non-walls: {2}/{3}. Maps awaiting both classes: {4}.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Corrosive film with cellular bubbles and glowing veins.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -5569,6 +5699,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Could not change the language. Please try again.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Could not change the scene visibility.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -5696,10 +5830,18 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Could not load dice tray preferences.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Could not load entries.": [
     "gravewright/maps/frontend/features/table-library/ui/ContentDirectory.native.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Could not load entry settings. Please try again.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Could not load mind maps.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -5711,6 +5853,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Could not load or save dock preferences on this device.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Could not load or save interface preferences on this device.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -5783,6 +5929,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Could not load wall training.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Could not load your cards.": [
     "gravewright/maps/frontend/features/cards/ui/CardHand.native.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -5834,6 +5985,11 @@
   "Could not read the local installation configuration.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "Could not read the map image.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Could not read the scene raster.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -5883,6 +6039,14 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Could not save dice tray preferences. Try again.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Could not save entry settings. Please try again.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Could not save library preferences in this browser.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -5898,6 +6062,7 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/images/ui/ImageWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/tools.js",
     "gravewright/maps/static/gravewright_maps/wall-editor.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/house.html",
     "gravewright/table/static/gravewright_table/campaign-controls.js",
@@ -5941,6 +6106,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/field-actions-editor.js"
+  ],
+  "Could not save wall training.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Could not save. The scene will refresh; try again.": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
@@ -6385,7 +6555,9 @@
   ],
   "Cube / rectangle": [
     "gravewright/maps/frontend/features/measurement/ui/MeasurementWorkspace.native.js",
-    "gravewright/maps/static/gravewright_maps/runtime/features/measurement/ui/MeasurementWorkspace.native.js"
+    "gravewright/maps/static/gravewright_maps/runtime/features/measurement/ui/MeasurementWorkspace.native.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Cuentas": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -6442,6 +6614,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Customize": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/workspace.js"
   ],
   "Customize dashboard": [
@@ -6542,6 +6716,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Deactivate": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/workspace.js",
     "gravewright/table/messages.json",
     "gravewright/table/tool_messages.json"
@@ -6798,9 +6974,13 @@
     "gravewright/table/tool_messages.json"
   ],
   "Delete all messages": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Delete all messages from this campaign, including other scenes? This cannot be undone.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
   "Delete all messages in this chat?": [
@@ -6906,6 +7086,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "Delete message": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js",
     "gravewright/table/tool_messages.json"
@@ -6941,6 +7122,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "Delete preset {name}": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Delete scenes": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -7028,6 +7213,10 @@
   "Delete this message for everyone?": [
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
+  "Delete this message for everyone? This cannot be undone.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Delete this mind map and all its topics?": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -7086,6 +7275,7 @@
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
   "Describe an action": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
@@ -7165,6 +7355,26 @@
   "Detach window": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
     "gravewright/journals/jinja2/gravewright_journals/workspace.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Detailed action logging": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Detect walls": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Detecting…": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Detection is too complex. Add more samples.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Dev releases can break packages, campaigns, or startup. Keep a verified backup and a stable recovery version.": [
@@ -7213,6 +7423,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Dice selection saved.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Dice sum": [
     "gravewright/dice/static/gravewright_dice/presets.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -7221,11 +7435,19 @@
   "Dice tray": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
     "gravewright/dice/static/gravewright_dice/tray.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Dice tray preferences changed. Review the current selection and try again.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "DiceFive": [
-    "gravewright/journals/static/gravewright_journals/types.js"
+    "gravewright/journals/static/gravewright_journals/types.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Did you receive a code?": [
     "gravewright/web/inside_messages.json"
@@ -7404,6 +7626,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Display": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Display name": [
     "gravewright/accounts/jinja2/gravewright_accounts/settings/account.html"
   ],
@@ -7456,6 +7682,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
+  "Do not show again when entering this table": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Dock": [
     "gravewright/modules/locale_overrides/es.json",
@@ -7549,6 +7779,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
+  ],
+  "Double-click or Enter to finish": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Double-click the lever to edit its states and actions.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -7656,6 +7891,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Drag on the map to measure.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Drag on the map to measure. Shift constrains the angle or creates a square.": [
     "gravewright/maps/frontend/features/measurement/ui/MeasurementWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/measurement/ui/MeasurementWorkspace.native.js",
@@ -7668,6 +7907,10 @@
   ],
   "Drag the circle handle to resize the area. Connect On area enter or On area exit in the Smart Object to run effects without clicking.": [
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Drag the handles to resize. Wheel over a handle to rotate.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -7698,6 +7941,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Drag to move or select. Double-click text to edit.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Drag to move or select. Shift adds to the selection.": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
@@ -7715,6 +7962,11 @@
   ],
   "Drag to outline a whole cell. Wheel: zoom · Right button: pan map.": [
     "gravewright/maps/jinja2/gravewright_maps/calibration.html",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Drag to paint on the map. Right-drag to pan; scroll to zoom.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Drag to paint the floor.": [
@@ -7837,11 +8089,13 @@
   ],
   "Drop highest": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Drop lowest": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -8135,6 +8389,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Edit text on map": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Edit with MapBuilder": [
     "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -8394,6 +8652,7 @@
   ],
   "Enable audio": [
     "gravewright/maps/frontend/native/table-modules.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/menubar.html",
     "gravewright/table/static/gravewright_table/media-workspace.js"
@@ -8628,6 +8887,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Enter: new line · Ctrl+Enter: apply · Esc: cancel": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Entered area": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -8688,6 +8951,10 @@
   "Entry name": [
     "gravewright/journals/jinja2/gravewright_journals/types.html"
   ],
+  "Entry settings": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Equals": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -8723,6 +8990,17 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Eraser": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Eraser (3)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Eraser (E)": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -8768,6 +9046,8 @@
     "gravewright/maps/static/gravewright_maps/wall-editor.js",
     "gravewright/maps/static/gravewright_maps/walls/ui/walls.js",
     "gravewright/maps/static/gravewright_maps/workspace.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/package-actions.js",
     "gravewright/table/static/gravewright_table/combat-panel.js",
     "gravewright/table/static/gravewright_table/command-palette.js",
@@ -8792,6 +9072,11 @@
   ],
   "Este sistema se usa en estas mesas:": [
     "gravewright/modules/static/gravewright_modules/package-actions.js"
+  ],
+  "Evaluation": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Event": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -8867,6 +9152,10 @@
   "Ex.: Shadow Tarot": [
     "gravewright/table/tool_messages.json"
   ],
+  "Exact dimensions": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Example below: 1-cell opening × 0.2-cell thickness (5:1). The final shape depends on the door you draw.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -8914,6 +9203,10 @@
   "Exibir para os jogadores": [
     "gravewright/journals/static/gravewright_journals/presentation.js"
   ],
+  "Expand tools": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Expected start/register/stop lifecycle": [
     "gravewright/modules/static/gravewright_modules/module-runtime.js"
   ],
@@ -8950,10 +9243,12 @@
   ],
   "Explode on maximum": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Exploding dice": [
     "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Exploding die": [
@@ -9026,6 +9321,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Extensions": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
   ],
   "Exterior entrance": [
@@ -9065,6 +9362,10 @@
   ],
   "EyeSlash": [
     "gravewright/maps/static/gravewright_maps/layers.js"
+  ],
+  "F": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "F10": [
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
@@ -9109,7 +9410,9 @@
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
   "Faces": [
-    "gravewright/dice/static/gravewright_dice/presets.js"
+    "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Failed": [
     "gravewright/journals/static/gravewright_journals/quest-board.js",
@@ -9292,6 +9595,10 @@
   "Final del turno": [
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
   ],
+  "Final expression": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Finish": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -9301,6 +9608,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/sheet.js"
+  ],
+  "Finish painting": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Finish polygon (Enter)": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -9544,6 +9856,10 @@
   "Folders": [
     "gravewright/table/messages.json"
   ],
+  "Font": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Fora de combate": [
     "gravewright/table/static/gravewright_table/combat-panel.js"
   ],
@@ -9737,6 +10053,7 @@
   ],
   "GM roll": [
     "gravewright/dice/jinja2/gravewright_dice/result.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "GM rules only": [
@@ -9745,6 +10062,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "GM secrets": [
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "GM tokens respect walls": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "GM workspace": [
@@ -10007,6 +10328,8 @@
     "gravewright/table/tool_messages.json"
   ],
   "Gravewright Mode": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Gravewright Runner - {version}\nConfig: {config}\nDatabase: {database}\nMedia: {media}\nRunner state: {directory}\nLog: {log}": [
@@ -10137,6 +10460,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Ground": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Ground (G)": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -10167,6 +10496,10 @@
     "scripts/reviewed.json"
   ],
   "Group type": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Grouped (Gravewright)": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -10450,12 +10783,17 @@
   "How do you want to remove it?": [
     "gravewright/maps/jinja2/gravewright_maps/workspace.html"
   ],
+  "How to write formulas": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "How would you like to create this scene?": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
   ],
   "Hybrid": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -10485,12 +10823,20 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Icon credits": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Icons over tokens on the map.": [
     "gravewright/table/jinja2/gravewright_table/house.html"
   ],
   "Identification color": [
     "gravewright/table/jinja2/gravewright_table/house.html",
     "gravewright/table/tool_messages.json"
+  ],
+  "Identifier": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Identity and language": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -10517,6 +10863,16 @@
   ],
   "If that email exists, password reset instructions will be sent.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Ignore": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Ignore (I)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Image": [
     "gravewright/journals/static/gravewright_journals/editor.js",
@@ -10694,6 +11050,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "In the upper right corner, grouped by token.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "In this notebook": [
     "gravewright/table/tool_messages.json"
   ],
@@ -10735,18 +11095,26 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Increase volume near the source": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Independent copy": [
     "gravewright/actors/static/gravewright_actors/sheet.js"
   ],
   "Independent rolls": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Individual mixer": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/menubar.html",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
   "Individual volume": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/menubar.html",
     "gravewright/table/static/gravewright_table/media-workspace.js"
@@ -10932,6 +11300,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Installed extensions": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Installed images remain in this campaign if their module is removed.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -11006,6 +11378,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Interaction": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Interactions": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -11026,7 +11402,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Interface language": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Interface mode": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -11526,6 +11907,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Invalid dice tray preferences.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Invalid document identifier.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -11900,6 +12285,11 @@
   "Invalid vision mode.": [
     "gravewright/table/tool_messages.json"
   ],
+  "Invalid wall architecture.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Invalid wall artwork setting.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -11917,6 +12307,11 @@
     "gravewright/maps/static/gravewright_maps/builder/wall-art.js"
   ],
   "Invalid wall thickness.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid wall training sample.": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -12217,6 +12612,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Keep open": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Keep the Runner open. This page will reload when the update finishes.": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
   ],
@@ -12231,6 +12630,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/house.html"
+  ],
+  "Keyboard: arrows move the brush, Enter paints, Delete erases, Escape finishes.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Kind": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -12403,6 +12807,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Left": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Left (%)": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12485,6 +12893,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Library · Assets and cards": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/menubar.html"
   ],
@@ -12532,8 +12941,20 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Light off": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Light on": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Light or extinguish a torch without moving its mechanism.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Light radius": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -12628,6 +13049,9 @@
     "gravewright/maps/frontend/features/measurement/ui/MeasurementWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/measurement/ui/MeasurementWorkspace.native.js",
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "LineSegment": [
@@ -13245,6 +13669,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Map samples": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Map settings": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -13325,6 +13754,21 @@
     "gravewright/table/static/gravewright_table/combat-panel.js",
     "gravewright/table/tool_messages.json"
   ],
+  "Mark at least 15 different walls and examples of non-wall areas so we can try to detect walls. Optionally, mark areas to ignore.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mark at least 15 separate wall regions.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mark at least five training samples for each class.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Mark defeated": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13340,6 +13784,11 @@
   "Mark printed map cells to calculate their size and alignment.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Mark small regions containing only wall or only non-wall. Use another map image for evaluation.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Mark the last cell below and to the right of the first.": [
     "gravewright/maps/frontend/calibration.js",
@@ -13364,6 +13813,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Marketplace": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/workspace.js",
     "gravewright/web/inside_messages.json"
   ],
@@ -13415,6 +13866,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Maze with open plazas": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mean balanced accuracy: {0}%. Evaluated maps: {1}.": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -13734,6 +14190,8 @@
   "Modifier": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
     "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Module activated": [
@@ -13766,7 +14224,15 @@
   "Modules run JavaScript in the browser. Install only versions reviewed by your configured marketplace. Deactivation stops the module, but cannot recall data already shared or downloaded.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Monospace": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Monster lair": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "More": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -13780,6 +14246,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "More resources match. Refine your search.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "More samples": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -13818,6 +14289,10 @@
   "Move": [
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
+  ],
+  "Move a token you control within one cell of the door.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Move chapter down": [
     "gravewright/journals/static/gravewright_journals/workspace.js",
@@ -13924,6 +14399,10 @@
   ],
   "Move selection to layer": [
     "gravewright/maps/static/gravewright_maps/builder/layer-controller.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Move text": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -14107,6 +14586,7 @@
   "My roll": [
     "gravewright/dice/jinja2/gravewright_dice/presets.html",
     "gravewright/dice/static/gravewright_dice/tray.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "NFD": [
@@ -14734,6 +15214,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
   ],
+  "No extensions installed.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "No exterior entrance fits on this side. Choose Automatic or another seed.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -15105,6 +15589,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "No system selected": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "No tables available": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -15148,6 +15636,11 @@
   ],
   "No users registered.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "No walls detected. Add more samples.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Nobody at the table yet.": [
     "gravewright/table/messages.json"
@@ -15197,6 +15690,11 @@
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "Not evaluated. Reserve another map and mark at least two samples of each class.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Not ready": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/table-tools.js"
@@ -15204,6 +15702,21 @@
   "Not saved": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Not wall": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Not wall (2)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Not wall (G)": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -15309,7 +15822,9 @@
     "gravewright/table/tool_messages.json"
   ],
   "Numeric result of 2d6 with a modifier.": [
-    "gravewright/dice/static/gravewright_dice/presets.js"
+    "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "O ZIP ultrapassa o limite de 64 MiB por pacote.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -15530,6 +16045,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "On tokens (Classic)": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Once": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -15537,7 +16056,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "One d20 with a modifier.": [
-    "gravewright/dice/static/gravewright_dice/presets.js"
+    "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "One image per card, with an optional shared back for the deck.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -15569,6 +16090,7 @@
   ],
   "One roll": [
     "gravewright/dice/static/gravewright_dice/tray.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "One shot": [
@@ -15678,6 +16200,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Only the GM can configure progress clues.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Only the GM can configure the dice tray.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -15867,6 +16393,11 @@
   ],
   "Open a linked door when the button is pressed.": [
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Open a map before marking wall samples.": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -16060,6 +16591,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Organic": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Organic chambers and tunnels": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -16105,7 +16641,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Other faces": [
-    "gravewright/dice/jinja2/gravewright_dice/tray.html"
+    "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Other library images": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16130,6 +16668,18 @@
   ],
   "Outline a cell near the top-left corner.": [
     "gravewright/maps/static/gravewright_maps/calibration.js",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Outline and background": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Outline color": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Outline width": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Overgrown": [
@@ -16348,6 +16898,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Paint both classes across several areas, then train the classifier.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Paint freely with color or texture. Strokes blend on the active layer.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -16386,6 +16941,16 @@
   ],
   "Paint tool": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Paint wall and non-wall samples first.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Paint wall samples on the map": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -16655,6 +17220,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Performance": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
   ],
@@ -17195,6 +17761,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Play audio on this device": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/menubar.html",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
@@ -17399,6 +17967,7 @@
   ],
   "Polygon": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -17458,7 +18027,14 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Predicted wall regions: {0}.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Preferences": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json",
     "gravewright/web/inside_messages.json"
   ],
@@ -17653,7 +18229,17 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
   ],
+  "Preview changed. Detect walls again.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Preview channels may introduce incompatible changes. Keep a full installation backup before updating.": [
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Preview classification": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Preview clone": [
@@ -17664,6 +18250,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/jinja2/gravewright_web/inside/administration.html",
     "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
+  "Preview expired. Detect walls again.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Preview unavailable": [
     "gravewright/maps/frontend/features/effects/ui/EffectPreview.native.js",
@@ -17788,6 +18379,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Procedural maps": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Processing…": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -17968,6 +18564,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Quality": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
   ],
   "Quantidade": [
@@ -18085,7 +18683,9 @@
     "gravewright/table/tool_messages.json"
   ],
   "RPG presets": [
-    "gravewright/dice/jinja2/gravewright_dice/presets.html"
+    "gravewright/dice/jinja2/gravewright_dice/presets.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Radiant disk with a turbulent corona, long rays, and sparks.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
@@ -18231,6 +18831,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Read-only": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Read-only access. This link expires in 24 hours. Revoking it also disconnects current viewers.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/campaign-controls.js"
@@ -18329,6 +18933,10 @@
   "Recommended. Receives only releases promoted for regular use.": [
     "gravewright/table/tool_messages.json"
   ],
+  "Records server actions and timings, including dice counts, without chat text or roll results. Enable only while diagnosing a problem.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Recover password": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -18345,6 +18953,7 @@
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -18367,6 +18976,7 @@
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/sheet.js",
@@ -18429,6 +19039,16 @@
     "gravewright/pdf_system/static/gravewright_pdf_system/field-actions-editor.js"
   ],
   "References inserted in journals, quest assignments, prerequisites, boards, scene pins, tokens, session plans and timeline links.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Refine": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Refining…": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -18527,6 +19147,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/static/gravewright_tokens/controller.js"
   ],
+  "Reload": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Reload page": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
   ],
@@ -18545,6 +19170,10 @@
   ],
   "Reload saved project": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Remember explored areas": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -18646,6 +19275,7 @@
   ],
   "Remove from history": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -18695,6 +19325,10 @@
     "gravewright/journals/jinja2/gravewright_journals/types.html",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Remove one d{faces}": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Remove page": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -18711,6 +19345,11 @@
   "Remove ruleset": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Remove sample": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Remove scene": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -18758,6 +19397,7 @@
   ],
   "Remove term": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Remove this add-on and delete its files from data/? This cannot be undone.": [
@@ -18790,10 +19430,18 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Remove your {0} drawings from this layer? Other players’ drawings will stay. You can undo this action.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Remove {0}": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Remove {0} drawings from this layer? You can undo this action.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Remove {deck}? All its cards in hands, discard and table will be deleted.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -18982,6 +19630,14 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Resize measurement": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Resize text width": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Resolve every blueprint template binding.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-templates.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -19115,6 +19771,7 @@
     "gravewright/maps/static/gravewright_maps/builder/region-filter-ui.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -19189,6 +19846,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Reveal vision": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Reveal when discovered": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -19253,6 +19914,10 @@
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Right": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Ring a bell and notify the chosen players, with a short cooldown.": [
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -19304,10 +19969,12 @@
   ],
   "Roll 2d20 and keep the highest.": [
     "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Roll 2d20 and keep the lowest.": [
     "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Roll 4d6 and drop the lowest die for each repetition.": [
@@ -19321,6 +19988,7 @@
   ],
   "Roll details": [
     "gravewright/dice/jinja2/gravewright_dice/result.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Roll dice (e.g. 2d6+3)": [
@@ -19335,6 +20003,14 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/combat-panel.js",
     "gravewright/table/tool_messages.json"
+  ],
+  "Roll for the campaign · /roll 2d6+1": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Roll for the current scene · /rs 2d6+1": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Roll for this combatant": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -19364,6 +20040,7 @@
   ],
   "Roll name": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -19403,6 +20080,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Roll to GM · /gmroll 2d6": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
@@ -19543,6 +20221,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "scripts/reviewed.json"
+  ],
+  "Rotate text": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Rotate this code? The previous code will stop working immediately.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -19788,8 +20470,28 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Sample class": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Sample material (I)": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Sample position: {0}, {1}.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Sample size": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Samples for": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -19813,6 +20515,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Sandstone houses with flat roofs and palms.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Sans serif": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -19865,12 +20571,18 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Save current expression": [
-    "gravewright/dice/jinja2/gravewright_dice/presets.html"
+    "gravewright/dice/jinja2/gravewright_dice/presets.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Save current mapping": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/mapping-library.js"
+  ],
+  "Save dice selection": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Save folder": [
     "gravewright/journals/jinja2/gravewright_journals/workspace.html",
@@ -20520,6 +21232,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Select all dice": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Select an administration option.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -20607,6 +21323,10 @@
   "Selected channel": [
     "gravewright/table/tool_messages.json"
   ],
+  "Selected dice options": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Selected items": [
     "gravewright/table/tool_messages.json"
   ],
@@ -20659,6 +21379,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "Send a message to the GM": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
@@ -20710,6 +21431,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Serif": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Session date": [
     "gravewright/modules/locale_overrides/es.json",
@@ -20970,6 +21695,7 @@
   ],
   "Shape": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -21581,6 +22307,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Sound radius": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Sound reference": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -21851,6 +22581,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Status": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json",
     "gravewright/web/jinja2/gravewright_web/inside/modules.html",
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -21932,6 +22664,11 @@
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/sources/sources.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Straight": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -22084,6 +22821,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "System": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/house.html",
     "gravewright/table/tool_messages.json",
     "gravewright/web/inside_messages.json"
@@ -22106,6 +22845,8 @@
     "gravewright/maps/frontend/features/cards/ui/CardHand.native.js",
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/house.html",
     "gravewright/table/messages.json",
     "gravewright/table/static/gravewright_table/media-workspace.js",
@@ -22251,7 +22992,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Target (%)": [
-    "gravewright/dice/static/gravewright_dice/presets.js"
+    "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Target interactions are listed here. Use Test behavior to rehearse their full graphs without changing the game.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -22270,6 +23013,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
+  ],
+  "Target: 70% mean balanced accuracy on reserved maps. Classification preview does not create scene walls.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Target: this door.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -22429,6 +23177,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Text background": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Text color": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -22444,6 +23196,10 @@
   "Text for players…": [
     "gravewright/table/tool_messages.json"
   ],
+  "Text formatting": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Text is too long (32000 character limit).": [
     "gravewright/maps/frontend/features/effects/model/shader-validation.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/shader-validation.js",
@@ -22451,9 +23207,21 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Text on map": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Text opacity": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Text size": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Text width": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -22633,7 +23401,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "The browser could not save these presets.": [
-    "gravewright/dice/static/gravewright_dice/tray.js"
+    "gravewright/dice/static/gravewright_dice/tray.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "The campaign could not be cloned.": [
     "gravewright/table/tool_messages.json"
@@ -22721,6 +23491,7 @@
   ],
   "The difficulty must fit within the die faces.": [
     "gravewright/dice/static/gravewright_dice/presets.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "The door does not fit its wall.": [
@@ -22915,6 +23686,11 @@
   "The map has too many terrain brush dabs.": [
     "gravewright/maps/static/gravewright_maps/builder/terrain-brush.js",
     "gravewright/maps/static/gravewright_maps/builder/terrain-painter.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The map image changed. Reload and mark the sample again.": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -23263,6 +24039,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "The system defines this campaign’s character sheets and rules. It cannot be changed here.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "The table could not be found.": [
     "gravewright/accounts/messages.json"
   ],
@@ -23322,6 +24102,11 @@
   "The wall segment is invalid.": [
     "gravewright/table/tool_messages.json"
   ],
+  "The wall training sample limit has been reached.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "The weapon does not have enough ammunition for that rate of fire.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -23379,6 +24164,12 @@
   "Thickness": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Thickness (A / −, D / +)": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -23596,6 +24387,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This drawing changed elsewhere. Open it again to edit.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "This drop zone does not accept that item.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -23702,6 +24497,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This map has no usable training image.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "This map has reached the object limit.": [
     "gravewright/maps/static/gravewright_maps/builder/floor-painter.js",
     "gravewright/maps/static/gravewright_maps/builder/wall-edit.js",
@@ -23804,6 +24604,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This region already has a sample. Remove it before relabelling.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "This release is no longer in the catalog. Refresh to see available releases.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -23881,6 +24686,11 @@
   ],
   "This state has no interaction graph.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This stroke is too long. Paint shorter strokes.": [
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -24211,6 +25021,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Too many polygon points. Finish or cancel the shape.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Tool options": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -24331,6 +25146,36 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Train and evaluate": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Train the classifier again before previewing.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Training": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Training and detecting…": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Training and evaluation": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Training: {0} wall / {1} not wall. Evaluation: {2} wall / {3} not wall.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Transition (seconds)": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -24373,6 +25218,7 @@
   ],
   "Tray mode": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Treasury": [
@@ -24390,6 +25236,7 @@
   "Triangular cone": [
     "gravewright/maps/frontend/features/measurement/ui/MeasurementWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/measurement/ui/MeasurementWorkspace.native.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Triggering actor ID": [
@@ -24557,6 +25404,10 @@
   "Type at least two characters.": [
     "gravewright/table/static/gravewright_table/references.js"
   ],
+  "Type on the map…": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Type text and click to place it.": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
@@ -24683,6 +25534,10 @@
     "gravewright/table/static/gravewright_table/shortcuts-model.js",
     "gravewright/table/static/gravewright_table/shortcuts.js"
   ],
+  "Unavailable": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Unavailable resource": [
     "gravewright/journals/static/gravewright_journals/resource-links.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -24712,6 +25567,7 @@
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/sheet.js",
@@ -24965,6 +25821,7 @@
   ],
   "Up to 24 presets in this browser, separated by profile and table. Saving with the same name updates the preset.": [
     "gravewright/dice/jinja2/gravewright_dice/presets.html",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Up to date": [
@@ -25250,6 +26107,11 @@
   ],
   "Use a PNG, JPG or WEBP image.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Use a different map image for evaluation.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Use a finished map as the background, then add walls, objects, lights and behaviors over it.": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -25621,6 +26483,10 @@
   "Verifying signature and installing…": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "Version": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Version {0}": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -25729,6 +26595,10 @@
   ],
   "Visible artwork": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js"
+  ],
+  "Visible dice": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Visible to players": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
@@ -25870,6 +26740,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Wall (1)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Wall actions": [
     "gravewright/maps/static/gravewright_maps/layers.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -25902,6 +26777,25 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Wall samples: {0} (minimum)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Wall samples: {0}/{1} (minimum)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/maps/static/gravewright_maps/wall-training.js"
+  ],
+  "Wall training": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Wall training changed. Reload and try again.": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "Wall types": [
     "gravewright/maps/jinja2/gravewright_maps/layers.html"
   ],
@@ -25912,11 +26806,15 @@
   "Walls": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/jinja2/gravewright_maps/layers.html",
+    "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Walls (W)": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
   "Walls and doors": [
@@ -26062,6 +26960,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "Whisper · /w Name message": [
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
@@ -26082,6 +26981,7 @@
   "Wide cone": [
     "gravewright/maps/frontend/features/measurement/ui/MeasurementWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/measurement/ui/MeasurementWorkspace.native.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Widget": [
@@ -26398,6 +27298,7 @@
   ],
   "Your rolls will appear here.": [
     "gravewright/dice/static/gravewright_dice/tray.js",
+    "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Your scene will include the painted map, walls and doors.": [
@@ -26587,6 +27488,10 @@
   "copy": [
     "gravewright/table/static/gravewright_table/directories.js"
   ],
+  "d20": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "d20 attributes": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -26594,7 +27499,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "dF: −1, 0 or +1. Use the formula for rerolls, functions, and comparisons.": [
-    "gravewright/dice/jinja2/gravewright_dice/tray.html"
+    "gravewright/dice/jinja2/gravewright_dice/tray.html",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "dF: −1, 0, +1": [
     "gravewright/modules/locale_overrides/es.json",
@@ -27070,6 +27977,10 @@
   "you@example.com": [
     "gravewright/table/tool_messages.json"
   ],
+  "{0} drawings": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "{0} elements": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27109,6 +28020,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "{0} px": [
+    "gravewright/maps/wall_training_messages.json",
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "{0}% chance": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -27204,11 +28120,19 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "{count} rolls": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
   "{count} selected": [
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
+  ],
+  "{count} separate results in chat, without adding them together.": [
+    "gravewright/modules/locale_overrides/es.json",
+    "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "{field}: enter a whole number from {min} to {max}.": [
     "gravewright/modules/locale_overrides/es.json",
