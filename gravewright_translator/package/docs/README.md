@@ -1,23 +1,24 @@
-# Translator 0.1.6
+# Translator 0.1.7
 
-O Translator fornece catálogos de tradução para o Gravewright VTT. Inglês é o idioma
-de origem; a versão 0.1.6 inclui português do Brasil (`pt-BR`) e espanhol (`es`), com
-5.996 entradas por idioma. Os idiomas disponíveis podem ser
-ampliados por pacotes de idioma compatíveis com o host.
+O Translator fornece os catálogos de idioma do Gravewright VTT. Inglês é o idioma
+de origem; esta versão contém 6.078 entradas por idioma, com português do Brasil
+(`pt-BR`) e espanhol (`es`).
 
-Esta versão sincroniza os textos revisados do host até o Gravewright VTT 0.4.1:
-**2.132 novas entradas por idioma**, além de correções de traduções anteriores.
-Inclui mapas procedurais e erros contextuais, formas de salas, spray de objetos,
-pacotes de imagens e créditos, coleções e famílias, favoritos, imagens recentes,
-miniaturas, tamanho inicial de imagens e painéis recolhíveis do editor.
-Também incorpora textos revisados de recursos anteriores ausentes na versão 0.1.4.
-Preserva parâmetros nomeados e numéricos e chaves históricas.
+Esta revisão reúne os textos recentes de permissões da mesa, apresentação de
+documentos, seleção de edição do sistema e avisos de atualização de módulos e
+sistemas. Completa mensagens de instalação de pacotes, progresso de atualização,
+ferramentas de mapa e diagnósticos que ainda apareciam em inglês no espanhol.
+O inventário e as revisões de autoria preservam as traduções nas reconstruções.
+O botão de apresentação usa **Show Players** em inglês, **Revelar** em português
+e **Mostrar a los jugadores** em espanhol.
 
-Os novos controles exigem os recursos correspondentes do VTT 0.4.1; instalar
-traduções não atualiza o host. A primeira transição do VTT 0.4.0 ou anterior para
-0.4.1 usa o pacote nativo completo da plataforma e as instruções de backup e
-migração do host. O Translator continua sendo instalado pelo Marketplace.
-Veja [o histórico](CHANGELOG.md).
+O gerenciador de pacotes e a janela de atualização do host atualizado consultam o
+adaptador oficial do Translator. Traduções próprias de extensões continuam nos
+respectivos sistemas ou módulos, integradas à API de idiomas. Documentos autorais,
+nomes de imagens e avisos legais permanecem intactos.
+
+Os controles novos pertencem ao Gravewright VTT 0.4.5; o pacote de idiomas não
+atualiza o VTT. Veja [o histórico](CHANGELOG.md).
 
 ## Documentação
 
@@ -29,8 +30,8 @@ Veja [o histórico](CHANGELOG.md).
 ## Instalação e uso
 
 1. Configure o Marketplace oficial no Gravewright e instale o Translator assinado.
-2. Na administração dos módulos instalados, ative os idiomas do Translator.
-   A ativação vale para a instalação; não depende de ativar o módulo em cada mesa.
+2. Nas configurações de módulos de cada mesa, ative o Translator.
+   Os catálogos instalados também traduzem as páginas Inside.
 3. Dentro de uma mesa, abra **Configurações → Preferências → Idioma da interface**.
 4. Selecione **English**, **Português (Brasil)** ou **Español**.
 
@@ -45,7 +46,7 @@ outro pacote fornecendo o idioma escolhido.
 ## Compatibilidade e arquitetura
 
 O manifesto declara SDK `>=1.0.0 <2.0.0`. Para os catálogos, o host precisa oferecer
-pacotes declarativos de idioma, ativação global e preferência de idioma por conta.
+pacotes declarativos de idioma, ativação por mesa e preferência de idioma por conta.
 Para a nova integração de outros módulos, também precisa oferecer
 `context.i18n` / `context.api.i18n`.
 
@@ -78,7 +79,7 @@ idioma, tela e versão do VTT.
 
 | Sintoma | Verificação |
 | --- | --- |
-| Seletor de idioma ausente | Confirme a ativação global e a compatibilidade do host; recarregue a página. |
+| Seletor de idioma ausente | Confirme a instalação, a ativação nos módulos da mesa e a compatibilidade do host; recarregue a página. |
 | Um módulo continua em inglês | Confirme que ele registra traduções para o idioma selecionado. |
 | `context.i18n` ausente | Atualize o host; o ZIP do Translator sozinho não implementa a API. |
 | Texto mostra `sheet.title` | A chave não foi registrada ou o contexto que possuía o catálogo foi encerrado. |

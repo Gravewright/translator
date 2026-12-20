@@ -1,5 +1,29 @@
 # Validation
 
+## 0.1.7 — release validation, 2026-12-20
+
+- All authoring tests passed (`python -m unittest discover -s tests
+  -p 'test_*.py'`, with the host checkout on `PYTHONPATH`), including deterministic
+  builds, matching versions, complete reviewed entries, inventory coverage,
+  placeholders and packaged documentation.
+- All three catalogs contain 6,078 matching keys. All 4,940 Portuguese and 3,898
+  Spanish host override pairs agree with the packaged catalogs. Historical keys
+  remain available.
+- The host's `scripts/audit_translations.py` reported zero catalog errors and
+  zero missing explicit translation calls against Gravewright VTT 0.4.5.
+- `tests/browser_catalogs.py` installed the release ZIP through the real host
+  installer in a disposable database. English, Brazilian Portuguese and Spanish
+  passed: every packaged translation matched the loaded host adapter, and the
+  package manager and update window rendered in the selected language without
+  uncaught page errors. The host's `token_route_localization.py` scenario passed
+  with the same ZIP.
+
+Browser reproduction requires `GRAVEWRIGHT_ROOT`, `TRANSLATOR_ZIP`, a configured
+Playwright browser path and an unused installation-local `--output` directory.
+Update statuses are synthetic and no application update is requested. Catalog
+parity and audited calls do not establish exhaustive visual or linguistic coverage
+of every screen. Extension-owned translations remain in their own packages.
+
 ## 0.1.5 — local release candidate validation, 2026-12-12
 
 - All six authoring tests passed, including two byte-identical builds, matching

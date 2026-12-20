@@ -1,15 +1,36 @@
-# Translator 0.1.6
+# Translator 0.1.7
 
-Translator supplies installation-wide language catalogs for Gravewright VTT.
-English is the source language; version 0.1.6 contains 5,996 catalog
+Translator supplies language catalogs for Gravewright VTT.
+English is the source language; version 0.1.7 contains 6,078 catalog
 entries for Brazilian Portuguese and Spanish. Users choose their personal interface language
 inside a table's **Settings → Preferences**. The choice is saved to their account;
 switching language reloads the page while preserving the table URL.
 
 Install the signed Translator package through the Gravewright Marketplace and
-activate its languages in Installed modules. Reload open pages after activation
+enable it in each table’s module settings. Installed catalogs also translate the
+Inside pages. Reload open pages after activation
 or deactivation. No external translation service, API key or model download is
 required at runtime.
+
+## Changes in 0.1.7
+
+Presentation buttons use **Show Players** in English, **Revelar** in Brazilian
+Portuguese and **Mostrar a los jugadores** in Spanish. Combat terminology was
+reviewed, and token route summaries, distance savings, units and route selection
+are translated.
+
+The catalogs consolidate the recent table permissions, document presentation,
+system edition selection and module/system update notifications. They also fill
+missing package-installation, update-progress and map-tool messages, and correct
+Spanish fallbacks in installation diagnostics. All 6,078 entries have matching
+keys and interpolation parameters in English, Brazilian Portuguese and Spanish.
+Reviewed authoring entries retain these translations across rebuilds.
+
+The updated host package manager and update-progress window now use the official
+Translator adapter. Extension-owned translations remain inside their system or
+module and use its i18n namespace. Authored documents, asset names and legal
+notices are not translated. The new controls belong to Gravewright VTT 0.4.5; this
+language package does not upgrade the host.
 
 ## Changes in 0.1.6
 

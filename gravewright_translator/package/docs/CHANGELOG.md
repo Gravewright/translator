@@ -1,5 +1,24 @@
 # Histórico
 
+## 0.1.7
+
+- 6.078 entradas por idioma, com as mesmas chaves e parâmetros em inglês,
+  português do Brasil e espanhol.
+- Traduções das novidades do Gravewright VTT 0.4.5: permissões de relógios,
+  pistas e mapas mentais, seleção de edição do sistema e avisos de atualização
+  de módulos e sistemas.
+- Botão de apresentação: **Show Players** em inglês, **Revelar** em português e
+  **Mostrar a los jugadores** em espanhol.
+- Terminologia de combate revisada em português e espanhol.
+- Resumos de rotas de tokens, economia de distância, unidades e seleção de rota.
+- Traduções ausentes de instalação de pacotes, progresso de atualização e
+  controles de mapa; revisão de diagnósticos ainda em inglês no espanhol.
+- Inventário e revisões de autoria sincronizados para reconstruções sem perdas.
+
+O VTT 0.4.5 consulta o Translator no gerenciador de pacotes, na janela de
+atualização, nos controles de tokens e no painel de combate. Traduções próprias de
+sistemas e módulos continuam em seus pacotes. Instalar este pacote não atualiza o VTT.
+
 ## 0.1.6
 
 Os catálogos passam a conter 5.996 entradas por idioma, com 175 novas
