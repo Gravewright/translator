@@ -44,3 +44,13 @@ class SessionCatalogTests(unittest.TestCase):
             }.items():
                 with self.subTest(locale=locale, key=key):
                     self.assertEqual(catalog[key], expected[index])
+
+    def test_server_errors_people_can_cause_are_translated(self):
+        root = Path(__file__).resolve().parents[1]
+        for locale in ('pt-BR', 'es'):
+            catalog = json.loads((root / f'gravewright_translator/catalogs/{locale}.json').read_text())
+            for key in ('It is not your turn.', 'Only the GM can manage scenes.', 'Token is outside the map.',
+                        'Unexpected token at position {position}', 'This journal already has 64 pages.',
+                        'Use a name with 1 to {limit} characters.', 'Incompatible SDK'):
+                with self.subTest(locale=locale, key=key):
+                    self.assertNotEqual(catalog[key], key)

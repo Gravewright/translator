@@ -207,9 +207,21 @@
     "Uma porta precisa pertencer a uma parede existente.",
     "Una puerta debe pertenecer a una pared existente."
   ],
+  "A file does not belong to this document.": [
+    "Um arquivo não pertence a este documento.",
+    "Un archivo no pertenece a este documento."
+  ],
+  "A file is not available to this editor.": [
+    "Um arquivo não está disponível para quem está editando.",
+    "Un archivo no está disponible para quien edita."
+  ],
   "A floor lies outside the map.": [
     "Uma área de chão está fora do mapa.",
     "Una zona de suelo está fuera del mapa."
+  ],
+  "A folder cannot contain itself.": [
+    "Uma pasta não pode conter a si mesma.",
+    "Una carpeta no puede contenerse a sí misma."
   ],
   "A formula references a field that is no longer on this PDF: {0}.": [
     "Uma fórmula referencia um campo que não está mais neste PDF: {0}.",
@@ -746,6 +758,10 @@
   "Add child topic": [
     "Adicionar subtópico",
     "Añadir subtema"
+  ],
+  "Add combatants first.": [
+    "Adicione combatentes primeiro.",
+    "Añade combatientes primero."
   ],
   "Add d10": [
     "Adicionar d10",
@@ -1451,6 +1467,10 @@
     "Uma imagem não pode se tornar um objeto vazio.",
     "Una imagen no puede convertirse en un objeto vacío."
   ],
+  "An initiative source changed. Refresh before rolling.": [
+    "Um dos combatentes mudou. Atualize antes de rolar.",
+    "Uno de los combatientes cambió. Actualiza antes de tirar."
+  ],
   "An invisible object with states and behaviors. Only the GM can see its marker.": [
     "Um objeto invisível com estados e comportamentos. Apenas o mestre pode ver seu marcador.",
     "Un objeto invisible con estados y comportamientos. Solo el director puede ver su marcador."
@@ -1458,6 +1478,10 @@
   "An object cannot be both a lever and a torch.": [
     "Um objeto não pode ser alavanca e tocha ao mesmo tempo.",
     "Un objeto no puede ser palanca y antorcha a la vez."
+  ],
+  "An object sound is missing from this campaign.": [
+    "Um som do objeto não existe mais nesta campanha.",
+    "Falta en esta campaña un sonido del objeto."
   ],
   "An unconnected chosen branch ends this path without drawing again.": [
     "Se o caminho sorteado não estiver conectado, a execução desse ramo termina sem outro sorteio.",
@@ -1647,6 +1671,14 @@
     "Arquitetura",
     "Arquitectura"
   ],
+  "Archive digest or size mismatch": [
+    "O arquivo baixado não confere com o tamanho ou a assinatura digital",
+    "El archivo descargado no coincide con el tamaño o la huella digital"
+  ],
+  "Archive exceeds the package limit": [
+    "O arquivo passa do limite de tamanho dos pacotes",
+    "El archivo supera el límite de tamaño de los paquetes"
+  ],
   "Archive files are required to preserve deleted journal attachments.": [
     "Os arquivos físicos são necessários para preservar os anexos dos diários excluídos.",
     "Los archivos físicos son necesarios para conservar los adjuntos de los diarios eliminados."
@@ -1755,6 +1787,10 @@
     "Nome do asset",
     "Nombre del recurso"
   ],
+  "Asset not found.": [
+    "Arquivo não encontrado.",
+    "Archivo no encontrado."
+  ],
   "Asset or folder not found.": [
     "Arquivo ou pasta não encontrado.",
     "Archivo o carpeta no encontrado."
@@ -1830,6 +1866,10 @@
   "Attach ruleset": [
     "Vincular sistema de regras",
     "Adjuntar un conjunto de reglas"
+  ],
+  "Attachment exceeds the configured upload limit.": [
+    "O anexo passa do limite de envio configurado.",
+    "El adjunto supera el límite de subida configurado."
   ],
   "Attack, damage, check…": [
     "Ataque, dano, teste…",
@@ -2711,6 +2751,10 @@
     "Velas",
     "Velas"
   ],
+  "Cannot create the assistant folder {path}: {error}.": [
+    "Não foi possível criar a pasta do assistente {path}: {error}.",
+    "No se pudo crear la carpeta del asistente {path}: {error}."
+  ],
   "Canvas unavailable": [
     "Área de desenho indisponível",
     "Lienzo no disponible"
@@ -2739,13 +2783,29 @@
     "Frentes das cartas",
     "Frentes de cartas"
   ],
+  "Card image not found.": [
+    "Imagem da carta não encontrada.",
+    "Imagen de la carta no encontrada."
+  ],
   "Card images": [
     "Imagens de cartas",
     "Imágenes de cartas"
   ],
+  "Card is not on the table.": [
+    "A carta não está na mesa.",
+    "La carta no está en la mesa."
+  ],
+  "Card not found.": [
+    "Carta não encontrada.",
+    "Carta no encontrada."
+  ],
   "Card on the table": [
     "Carta na mesa",
     "Carta en la mesa"
+  ],
+  "Card or deck not found.": [
+    "Carta ou baralho não encontrado.",
+    "Carta o mazo no encontrado."
   ],
   "Card pile is no longer available.": [
     "A pilha de cartas não está mais disponível.",
@@ -2858,6 +2918,10 @@
   "Center vertically": [
     "Centralizar verticalmente",
     "Centrar verticalmente"
+  ],
+  "Chained comparisons are not supported at position {position}": [
+    "Comparações encadeadas não são aceitas (posição {position})",
+    "No se admiten comparaciones encadenadas (posición {position})"
   ],
   "Chance": [
     "Chance",
@@ -3006,6 +3070,10 @@
   "Character names, values and PDFs are preserved. Token snapshots keep their own layouts.": [
     "Os nomes, valores e PDFs dos personagens são preservados. Cópias independentes dos tokens mantêm seus próprios mapeamentos.",
     "Se conservan los nombres, valores y PDF de los personajes. Las copias independientes de los tokens mantienen sus propios diseños."
+  ],
+  "Character not found or access denied.": [
+    "Personagem não encontrado ou acesso negado.",
+    "Personaje no encontrado o acceso denegado."
   ],
   "Character sheet": [
     "Ficha de personagem",
@@ -3167,6 +3235,10 @@
     "Escolher",
     "Elegir"
   ],
+  "Choose 1 to 500 cards.": [
+    "Escolha de 1 a 500 cartas.",
+    "Elige entre 1 y 500 cartas."
+  ],
   "Choose PDF": [
     "Selecionar PDF",
     "Elegir PDF"
@@ -3178,6 +3250,14 @@
   "Choose a PDF page that can contain the copied fields.": [
     "Escolha uma página do PDF que comporte os campos copiados.",
     "Elige una página del PDF donde quepan los campos copiados."
+  ],
+  "Choose a PNG, JPEG or WebP image.": [
+    "Escolha uma imagem PNG, JPEG ou WebP.",
+    "Elige una imagen PNG, JPEG o WebP."
+  ],
+  "Choose a PNG, JPEG, WebP image or PDF.": [
+    "Escolha uma imagem PNG, JPEG ou WebP, ou um PDF.",
+    "Elige una imagen PNG, JPEG o WebP, o un PDF."
   ],
   "Choose a PNG, JPG, WebP or TIFF image.": [
     "Escolha uma imagem PNG, JPG, WebP ou TIFF.",
@@ -3206,6 +3286,14 @@
   "Choose a campaign": [
     "Escolha uma campanha",
     "Elegir una campaña"
+  ],
+  "Choose a campaign document.": [
+    "Escolha um documento da campanha.",
+    "Elige un documento de la campaña."
+  ],
+  "Choose a card image up to 10 MiB.": [
+    "Escolha uma imagem de carta de até 10 MiB.",
+    "Elige una imagen de carta de hasta 10 MiB."
   ],
   "Choose a cell size between {low} and {high} pixels.": [
     "Escolha um tamanho de célula entre {low} e {high} pixels.",
@@ -3295,6 +3383,10 @@
     "Escolha o tipo de campo e arraste um retângulo na página. Selecione um campo para mover, redimensionar ou renomear.",
     "Elige el tipo de campo y arrastra un rectángulo en la página. Selecciona un campo para moverlo, cambiar su tamaño o renombrarlo."
   ],
+  "Choose a file up to 128 MiB.": [
+    "Escolha um arquivo de até 128 MiB.",
+    "Elige un archivo de hasta 128 MiB."
+  ],
   "Choose a group member": [
     "Escolha um membro do grupo",
     "Elige un miembro del grupo"
@@ -3315,6 +3407,10 @@
     "Escolha primeiro um diário.",
     "Elige primero un diario."
   ],
+  "Choose a lever.": [
+    "Escolha uma alavanca.",
+    "Elige una palanca."
+  ],
   "Choose a light from this map.": [
     "Escolha uma luz deste mapa.",
     "Elige una luz de este mapa."
@@ -3330,6 +3426,10 @@
   "Choose a map image before uploading.": [
     "Escolha uma imagem de mapa antes de fazer o upload.",
     "Elija una imagen de mapa antes de subirla."
+  ],
+  "Choose a map image within the configured upload limit.": [
+    "Escolha uma imagem de mapa dentro do limite de envio configurado.",
+    "Elige una imagen de mapa dentro del límite de subida configurado."
   ],
   "Choose a map image.": [
     "Escolha uma imagem de mapa.",
@@ -3367,9 +3467,17 @@
     "Escolher um jogador",
     "Elegir un jugador"
   ],
+  "Choose a player to preview.": [
+    "Escolha um jogador para a prévia.",
+    "Elige un jugador para la vista previa."
+  ],
   "Choose a player to see exactly what they can open.": [
     "Escolha um jogador para ver exatamente o que ele consegue abrir.",
     "Elige un jugador para ver exactamente lo que puede abrir."
+  ],
+  "Choose a point inside the wall.": [
+    "Escolha um ponto dentro da parede.",
+    "Elige un punto dentro de la pared."
   ],
   "Choose a presence region and its enabled state.": [
     "Escolha uma região de presença e se ela está ativa.",
@@ -3407,6 +3515,10 @@
     "Escolher missão",
     "Elegir misión"
   ],
+  "Choose a quest board.": [
+    "Escolha um quadro de missões.",
+    "Elige un tablón de misiones."
+  ],
   "Choose a quest first.": [
     "Escolha uma missão primeiro.",
     "Elige primero una misión."
@@ -3414,6 +3526,10 @@
   "Choose a quest from this campaign.": [
     "Escolha uma missão desta campanha.",
     "Elige una misión de esta campaña."
+  ],
+  "Choose a quest.": [
+    "Escolha uma missão.",
+    "Elige una misión."
   ],
   "Choose a quest...": [
     "Selecionar missão…",
@@ -3519,6 +3635,10 @@
     "Escolha uma coleção de assets válida.",
     "Elige una colección de recursos válida."
   ],
+  "Choose a valid card image.": [
+    "Escolha uma imagem de carta válida.",
+    "Elige una imagen de carta válida."
+  ],
   "Choose a valid entrance or crossing style.": [
     "Escolha um estilo válido de acesso ou travessia.",
     "Elige un estilo válido de acceso o cruce."
@@ -3566,6 +3686,10 @@
   "Choose access for each player.": [
     "Escolha o acesso para cada jogador.",
     "Elija el acceso para cada jugador."
+  ],
+  "Choose an actor type provided by this campaign's system.": [
+    "Escolha um tipo de personagem oferecido pelo sistema desta campanha.",
+    "Elige un tipo de personaje que ofrezca el sistema de esta campaña."
   ],
   "Choose an editable element from this scene.": [
     "Escolha um elemento editável desta cena.",
@@ -3631,6 +3755,10 @@
     "Escolha uma imagem desta campanha.",
     "Elige una imagen de esta campaña."
   ],
+  "Choose an image or PDF within the configured upload limit.": [
+    "Escolha uma imagem ou PDF dentro do limite de envio configurado.",
+    "Elige una imagen o un PDF dentro del límite de subida configurado."
+  ],
   "Choose an image or a family for {slot}, or uncheck it.": [
     "Escolha uma imagem ou família para {slot}, ou desmarque o item.",
     "Elige una imagen o familia para {slot}, o desmárcalo."
@@ -3650,6 +3778,10 @@
   "Choose an interactive object.": [
     "Escolha um objeto interativo.",
     "Elige un objeto interactivo."
+  ],
+  "Choose an object from this scene.": [
+    "Escolha um objeto desta cena.",
+    "Elige un objeto de esta escena."
   ],
   "Choose an object image before enabling lever behavior.": [
     "Escolha uma imagem de objeto antes de ativar o comportamento de alavanca.",
@@ -3702,6 +3834,14 @@
   "Choose between 1 and 100 characters for this mapping.": [
     "Escolha entre 1 e 100 personagens para este mapeamento.",
     "Elige entre 1 y 100 personajes para este mapeo."
+  ],
+  "Choose between 1 and 12 independent rolls.": [
+    "Escolha de 1 a 12 rolagens independentes.",
+    "Elige entre 1 y 12 tiradas independientes."
+  ],
+  "Choose between 1 and 64 combatants.": [
+    "Escolha de 1 a 64 combatentes.",
+    "Elige entre 1 y 64 combatientes."
   ],
   "Choose between {low} and {high} loops.": [
     "Escolha entre {low} e {high} conexões extras.",
@@ -3811,6 +3951,10 @@
     "Escolha a visualização inicial desta cena.",
     "Elige la vista inicial de esta escena."
   ],
+  "Choose valid WAV, Ogg, FLAC or MP3 audio.": [
+    "Escolha um áudio WAV, Ogg, FLAC ou MP3 válido.",
+    "Elige un audio WAV, Ogg, FLAC o MP3 válido."
+  ],
   "Choose water coverage between {low}% and {high}%.": [
     "Escolha uma cobertura de água entre {low}% e {high}%.",
     "Elige una cobertura de agua entre {low}% y {high}%."
@@ -3878,6 +4022,10 @@
   "City": [
     "Cidade",
     "Ciudad"
+  ],
+  "Clamp minimum cannot be greater than maximum": [
+    "O mínimo do limite não pode ser maior que o máximo",
+    "El mínimo del límite no puede ser mayor que el máximo"
   ],
   "Classic": [
     "Clássica",
@@ -4399,6 +4547,10 @@
     "Combate",
     "Combate"
   ],
+  "Combat has not started.": [
+    "O combate não começou.",
+    "El combate no ha empezado."
+  ],
   "Combat initiative": [
     "Iniciativa do combate",
     "Iniciativa del combate"
@@ -4407,9 +4559,21 @@
     "Ações do combatente",
     "Acciones del combatiente"
   ],
+  "Combatant is not present in this encounter.": [
+    "O combatente não está neste encontro.",
+    "El combatiente no está en este encuentro."
+  ],
+  "Combatant limit reached.": [
+    "Limite de combatentes atingido.",
+    "Se alcanzó el límite de combatientes."
+  ],
   "Combatant not found.": [
     "Combatente não encontrado.",
     "Combatiente no encontrado."
+  ],
+  "Combatant source is no longer available.": [
+    "O token ou personagem deste combatente não está mais disponível.",
+    "El token o personaje de este combatiente ya no está disponible."
   ],
   "Combine music, ambience and effects for this Scene.": [
     "Combine músicas, sons ambientes e efeitos nesta cena.",
@@ -4418,6 +4582,10 @@
   "Command burst per connection": [
     "Rajada de comandos por conexão",
     "Ráfaga de comandos por conexión"
+  ],
+  "Command search is disabled.": [
+    "A busca de comandos está desativada.",
+    "La búsqueda de comandos está desactivada."
   ],
   "Commands": [
     "Comandos",
@@ -4463,6 +4631,10 @@
     "Comparar versões",
     "Comparar versiones"
   ],
+  "Comparison condition requires a value at position {position}": [
+    "A comparação exige um valor (posição {position})",
+    "La comparación requiere un valor (posición {position})"
+  ],
   "Compatibility": [
     "Compatibilidade",
     "Compatibilidad"
@@ -4478,6 +4650,10 @@
   "Compendium attachments": [
     "Anexos de compêndios",
     "Adjuntos de compendios"
+  ],
+  "Compendium document assets exceed 256 MiB.": [
+    "Os arquivos do documento do compêndio passam de 256 MiB.",
+    "Los archivos del documento del compendio superan los 256 MiB."
   ],
   "Compendium entries": [
     "Entradas de compêndios",
@@ -4515,6 +4691,10 @@
     "Componentes",
     "Componentes"
   ],
+  "Composition not found.": [
+    "Composição não encontrada.",
+    "Composición no encontrada."
+  ],
   "Concentric rings, radial bars, and pulsing glyphs.": [
     "Anéis concêntricos, barras radiais e glifos pulsantes.",
     "Anillos concéntricos, barras radiales y glifos pulsantes."
@@ -4530,6 +4710,10 @@
   "Condition name": [
     "Nome da condição",
     "Nombre de la condición"
+  ],
+  "Condition not available.": [
+    "Condição indisponível.",
+    "Condición no disponible."
   ],
   "Condition style": [
     "Estilo de condições",
@@ -4562,6 +4746,10 @@
   "Configure access for each table role.": [
     "Defina o acesso para cada função na mesa.",
     "Define el acceso de cada rol de la mesa."
+  ],
+  "Configure an initiative formula first.": [
+    "Configure primeiro uma fórmula de iniciativa.",
+    "Configura primero una fórmula de iniciativa."
   ],
   "Configure door": [
     "Configurar porta",
@@ -5219,6 +5407,10 @@
     "Não foi possível ler a imagem base da cena.",
     "No se pudo leer la imagen base de la escena."
   ],
+  "Could not read the settings file {path}: {error}": [
+    "Não foi possível ler o arquivo de configurações {path}: {error}",
+    "No se pudo leer el archivo de configuración {path}: {error}"
+  ],
   "Could not remove the image.": [
     "Não foi possível remover a imagem.",
     "No se pudo eliminar la imagen."
@@ -5295,6 +5487,10 @@
     "Não foi possível salvar a política. Confira os campos e tente novamente.",
     "No se pudo guardar la política. Revisa los campos e inténtalo de nuevo."
   ],
+  "Could not save the settings file {path}: {error}": [
+    "Não foi possível salvar o arquivo de configurações {path}: {error}",
+    "No se pudo guardar el archivo de configuración {path}: {error}"
+  ],
   "Could not save the settings.": [
     "Não foi possível salvar as configurações.",
     "No se pudo guardar la configuración."
@@ -5326,6 +5522,10 @@
   "Could not start the update. Check for local changes, another update or a changed release.": [
     "Não foi possível iniciar a atualização. Confira se há alterações locais, outra atualização em andamento ou uma versão modificada.",
     "No se pudo iniciar la actualización. Comprueba si hay cambios locales, otra actualización en curso o una versión modificada."
+  ],
+  "Could not start {command}: {error}.": [
+    "Não foi possível iniciar {command}: {error}.",
+    "No se pudo iniciar {command}: {error}."
   ],
   "Could not update playback.": [
     "Não foi possível atualizar a reprodução.",
@@ -5903,6 +6103,10 @@
     "Não foi possível criar o baralho.",
     "La creación de cubierta falló."
   ],
+  "Deck definition not found.": [
+    "Definição de baralho não encontrada.",
+    "Definición de mazo no encontrada."
+  ],
   "Deck definitions": [
     "Definições de baralhos",
     "Definiciones de mazos"
@@ -5918,6 +6122,10 @@
   "Deck name": [
     "Nome do baralho",
     "Nombre de la cubierta"
+  ],
+  "Deck not found.": [
+    "Baralho não encontrado.",
+    "Mazo no encontrado."
   ],
   "Deck ready": [
     "Baralho pronto",
@@ -6443,6 +6651,10 @@
     "Desafio de dados",
     "Desafío de dados"
   ],
+  "Dice count must be an integer at position {position}": [
+    "A quantidade de dados deve ser um número inteiro (posição {position})",
+    "La cantidad de dados debe ser un número entero (posición {position})"
+  ],
   "Dice expression": [
     "Expressão de dados",
     "Expresión de dados"
@@ -6455,9 +6667,17 @@
     "Seleção de dados salva.",
     "Selección de dados guardada."
   ],
+  "Dice sides must be a positive safe integer at position {position}": [
+    "O número de faces deve ser inteiro e positivo (posição {position})",
+    "El número de caras debe ser entero y positivo (posición {position})"
+  ],
   "Dice sum": [
     "Soma de dados",
     "Suma de dados"
+  ],
+  "Dice term exceeds the limit of 256 generated results": [
+    "O termo de dados gera mais de 256 resultados",
+    "El término de dados genera más de 256 resultados"
   ],
   "Dice tray": [
     "Bandeja de dados",
@@ -6655,6 +6875,10 @@
     "Divisor",
     "Separador"
   ],
+  "Division by zero in standard dice expression": [
+    "Divisão por zero na expressão de dados",
+    "División por cero en la expresión de dados"
+  ],
   "Django apps are activated for the installation.": [
     "Apps Django são ativados para a instalação inteira.",
     "Las apps Django se activan para toda la instalación."
@@ -6682,6 +6906,14 @@
   "Document history": [
     "Histórico do documento",
     "Historial del documento"
+  ],
+  "Document not found or access denied.": [
+    "Documento não encontrado ou acesso negado.",
+    "Documento no encontrado o acceso denegado."
+  ],
+  "Document not found.": [
+    "Documento não encontrado.",
+    "Documento no encontrado."
   ],
   "Document permissions": [
     "Permissões de documentos",
@@ -6734,6 +6966,10 @@
   "Doors between rooms": [
     "Portas entre as salas",
     "Puertas entre las salas"
+  ],
+  "Doors cannot be split.": [
+    "Portas não podem ser divididas.",
+    "Las puertas no se pueden dividir."
   ],
   "Doors cannot overlap.": [
     "Portas não podem se sobrepor.",
@@ -6991,6 +7227,10 @@
     "Desenhando na camada do mestre: oculto dos jogadores",
     "Dibujo sobre la capa GM: oculta a los jugadores"
   ],
+  "Drawing point limit reached.": [
+    "Limite de pontos do desenho atingido.",
+    "Se alcanzó el límite de puntos del dibujo."
+  ],
   "Drawing text": [
     "Texto do desenho",
     "Texto del dibujo"
@@ -7002,6 +7242,10 @@
   "Drawings": [
     "Desenhos",
     "Dibujos"
+  ],
+  "Drawings changed. Refresh and try again.": [
+    "Os desenhos mudaram. Atualize e tente novamente.",
+    "Los dibujos cambiaron. Actualiza e inténtalo de nuevo."
   ],
   "Drawing…": [
     "Comprando cartas…",
@@ -7411,6 +7655,10 @@
     "Objetos vazios não podem receber imagens. Conecte outro objeto em Alvo.",
     "Los objetos vacíos no pueden recibir imágenes. Conecta otro objeto a Objetivo."
   ],
+  "Empty composition.": [
+    "A composição está vazia.",
+    "La composición está vacía."
+  ],
   "Empty core with gravitational lensing, a disk, and stars.": [
     "Núcleo vazio com efeito de lente gravitacional, disco e estrelas.",
     "Núcleo vacío con efecto de lente gravitacional, disco y estrellas."
@@ -7687,6 +7935,14 @@
     "Nome de entrada",
     "Nombre de la entrada"
   ],
+  "Entry not found or access denied.": [
+    "Entrada não encontrada ou acesso negado.",
+    "Entrada no encontrada o acceso denegado."
+  ],
+  "Entry not found.": [
+    "Entrada não encontrada.",
+    "Entrada no encontrada."
+  ],
   "Entry settings": [
     "Ajustes de entrada",
     "Ajustes de entrada"
@@ -7851,6 +8107,18 @@
     "Expandir ferramentas",
     "Expandir herramientas"
   ],
+  "Expected ',' or ')' after function argument at position {position}": [
+    "Falta ',' ou ')' após o argumento da função (posição {position})",
+    "Falta ',' o ')' tras el argumento de la función (posición {position})"
+  ],
+  "Expected a number or die expression at position {position}": [
+    "Falta um número ou dado na posição {position}",
+    "Falta un número o un dado en la posición {position}"
+  ],
+  "Expected a positive safe integer at position {position}": [
+    "Falta um número inteiro positivo na posição {position}",
+    "Falta un número entero positivo en la posición {position}"
+  ],
   "Expected start/register/stop lifecycle": [
     "Início/registro/stop esperado do ciclo de vida",
     "Ciclo de vida previsto de inicio, registro y parada"
@@ -7934,6 +8202,22 @@
   "Expression": [
     "Expressão",
     "Expresión"
+  ],
+  "Expression cannot be empty at position {position}": [
+    "A expressão não pode ficar vazia (posição {position})",
+    "La expresión no puede estar vacía (posición {position})"
+  ],
+  "Expression compilation limit exceeded": [
+    "A expressão é complexa demais",
+    "La expresión es demasiado compleja"
+  ],
+  "Expression exceeds the limit of 32 dice terms": [
+    "A expressão passa do limite de 32 termos de dados",
+    "La expresión supera el límite de 32 términos de dados"
+  ],
+  "Expression exceeds the limit of 512 dice facts": [
+    "A expressão gera mais de 512 resultados de dados",
+    "La expresión genera más de 512 resultados de dados"
   ],
   "Extend wall from end": [
     "Prolongar o fim da parede",
@@ -8102,6 +8386,10 @@
   "File type": [
     "Tipo de arquivo",
     "Tipo de archivo"
+  ],
+  "File type not allowed": [
+    "Tipo de arquivo não permitido",
+    "Tipo de archivo no permitido"
   ],
   "FilePdf": [
     "FilePdf",
@@ -8367,6 +8655,10 @@
     "É necessário o nome da pasta.",
     "Se requiere el nombre de la carpeta."
   ],
+  "Folder not found or access denied.": [
+    "Pasta não encontrada ou acesso negado.",
+    "Carpeta no encontrada o acceso denegado."
+  ],
   "Folder not found.": [
     "A pasta não foi encontrada.",
     "Carpeta no encontrada."
@@ -8386,6 +8678,10 @@
   "Folders": [
     "Pastas",
     "Carpetas"
+  ],
+  "Folders cannot contain themselves.": [
+    "Uma pasta não pode conter a si mesma.",
+    "Una carpeta no puede contenerse a sí misma."
   ],
   "Font": [
     "Fonte",
@@ -8494,6 +8790,10 @@
   "Full vision": [
     "Visão livre",
     "Visión completa"
+  ],
+  "Function name must be followed by '(' at position {position}": [
+    "O nome da função deve ser seguido de '(' (posição {position})",
+    "El nombre de la función debe ir seguido de '(' (posición {position})"
   ],
   "Fungal": [
     "Fúngica",
@@ -8694,6 +8994,14 @@
   "Generate the confirmation code and enter it below. Removal cannot be undone.": [
     "Gere o código de confirmação e digite-o abaixo. A remoção não pode ser desfeita.",
     "Generar el código de confirmación e introducirlo a continuación. La eliminación no se puede deshacer."
+  ],
+  "Generated map artwork cannot be changed directly.": [
+    "A arte gerada do mapa não pode ser alterada diretamente.",
+    "El arte generado del mapa no se puede cambiar directamente."
+  ],
+  "Generated map artwork cannot be reused as an asset.": [
+    "A arte gerada do mapa não pode ser reutilizada como arquivo.",
+    "El arte generado del mapa no se puede reutilizar como recurso."
   ],
   "Generated map surfaces are managed by their scene.": [
     "As superfícies de mapa geradas são gerenciadas pela própria cena.",
@@ -9343,6 +9651,10 @@
     "Biblioteca de imagens",
     "Biblioteca de imágenes"
   ],
+  "Image not found.": [
+    "Imagem não encontrada.",
+    "Imagen no encontrada."
+  ],
   "Image scale": [
     "Escala da imagem",
     "Escala de la imagen"
@@ -9503,6 +9815,10 @@
     "Incompatível",
     "Incompatible"
   ],
+  "Incompatible SDK": [
+    "SDK incompatível",
+    "SDK incompatible"
+  ],
   "Increase brush size": [
     "Aumentar tamanho do pincel",
     "Aumentar tamaño del pincel"
@@ -9558,6 +9874,10 @@
   "Initiative": [
     "Iniciativa",
     "Iniciativa"
+  ],
+  "Initiative must be a finite number between -1000000 and 1000000.": [
+    "A iniciativa deve ser um número entre -1000000 e 1000000.",
+    "La iniciativa debe ser un número entre -1000000 y 1000000."
   ],
   "Inn": [
     "Estalagem",
@@ -9718,6 +10038,10 @@
   "Installed package changed": [
     "O pacote instalado foi alterado",
     "El paquete instalado ha cambiado"
+  ],
+  "Installed package unavailable": [
+    "Pacote instalado indisponível",
+    "Paquete instalado no disponible"
   ],
   "Installed packages": [
     "Instalados",
@@ -10243,6 +10567,14 @@
     "Campo calculado do PDF inválido.",
     "Campo calculado del PDF no válido."
   ],
+  "Invalid card count.": [
+    "Quantidade de cartas inválida.",
+    "Cantidad de cartas no válida."
+  ],
+  "Invalid card quantity.": [
+    "Quantidade de cartas inválida.",
+    "Cantidad de cartas no válida."
+  ],
   "Invalid character sheet object.": [
     "Objeto da ficha de personagem inválido.",
     "Objeto de la ficha de personaje no válido."
@@ -10258,6 +10590,14 @@
   "Invalid command.": [
     "Comando inválido.",
     "Comando no válido."
+  ],
+  "Invalid condition description.": [
+    "Descrição da condição inválida.",
+    "Descripción de la condición no válida."
+  ],
+  "Invalid condition duration.": [
+    "Duração da condição inválida.",
+    "Duración de la condición no válida."
   ],
   "Invalid dice expression.": [
     "Expressão de dados inválida.",
@@ -10319,6 +10659,10 @@
     "Campos de intervalo de elevação inválidos.",
     "Campos de intervalo de elevación no válidos."
   ],
+  "Invalid elevation range.": [
+    "Faixa de elevação inválida.",
+    "Rango de elevación no válido."
+  ],
   "Invalid empty map settings.": [
     "Configurações de mapa vazio inválidas.",
     "Configuración de mapa vacío no válida."
@@ -10351,6 +10695,10 @@
     "Forma de chão inválida.",
     "Forma de suelo no válida."
   ],
+  "Invalid folder nesting.": [
+    "Esta pasta não pode ficar dentro da outra.",
+    "Esta carpeta no puede ir dentro de la otra."
+  ],
   "Invalid grid visibility.": [
     "Visibilidade do grid inválida.",
     "Visibilidad de la cuadrícula no válida."
@@ -10363,6 +10711,10 @@
     "Escala de imagem inválida.",
     "Escala de imagen no válida."
   ],
+  "Invalid image.": [
+    "Imagem inválida.",
+    "Imagen no válida."
+  ],
   "Invalid imported map surface.": [
     "Superfície do mapa importado inválida.",
     "Superficie del mapa importado no válida."
@@ -10370,6 +10722,14 @@
   "Invalid imported scene geometry.": [
     "Geometria da cena importada inválida.",
     "Geometría de la escena importada no válida."
+  ],
+  "Invalid initiative attribute.": [
+    "Atributo de iniciativa inválido.",
+    "Atributo de iniciativa no válido."
+  ],
+  "Invalid initiative formula.": [
+    "Fórmula de iniciativa inválida.",
+    "Fórmula de iniciativa no válida."
   ],
   "Invalid interface mode.": [
     "Modo de interface inválido.",
@@ -10447,6 +10807,10 @@
     "Documento de projeto de mapa inválido.",
     "Documento de proyecto de mapa no válido."
   ],
+  "Invalid marketplace signature": [
+    "Assinatura do marketplace inválida",
+    "Firma del marketplace no válida"
+  ],
   "Invalid mechanism state.": [
     "Estado do mecanismo inválido.",
     "Estado del mecanismo no válido."
@@ -10458,6 +10822,10 @@
   "Invalid mind-map action.": [
     "Ação de mapa mental inválida.",
     "Acción de mapa mental no válida."
+  ],
+  "Invalid module archive": [
+    "Arquivo de módulo inválido",
+    "Archivo de módulo no válido"
   ],
   "Invalid native map presentation history.": [
     "Histórico de apresentação nativa do mapa inválido.",
@@ -10534,6 +10902,10 @@
   "Invalid scene control command.": [
     "Comando de controle da cena inválido.",
     "Comando de control de escena no válido."
+  ],
+  "Invalid scene dimensions.": [
+    "Dimensões da cena inválidas.",
+    "Dimensiones de la escena no válidas."
   ],
   "Invalid scene network command.": [
     "Comando da rede da cena inválido.",
@@ -10702,6 +11074,10 @@
   "It changed after the assistant edited it.": [
     "Foi alterado depois da edição do assistente.",
     "Cambió después de que el asistente lo editara."
+  ],
+  "It is not your turn.": [
+    "Não é o seu turno.",
+    "No es tu turno."
   ],
   "It was already removed.": [
     "Já tinha sido removido.",
@@ -11263,6 +11639,10 @@
     "Limitar por elevação",
     "Limitar por elevación"
   ],
+  "Limit: 99 dice per term, 1,000 faces, and 256 dice per expression.": [
+    "Limite: 99 dados por termo, 1.000 faces e 256 dados por expressão.",
+    "Límite: 99 dados por término, 1.000 caras y 256 dados por expresión."
+  ],
   "Limited": [
     "Limitado",
     "Limitado"
@@ -11591,6 +11971,10 @@
     "Tornar público",
     "Hacer público"
   ],
+  "Make the page public before showing it to players.": [
+    "Torne a página pública antes de mostrá-la aos jogadores.",
+    "Haz pública la página antes de mostrarla a los jugadores."
+  ],
   "Manage access": [
     "Gerenciar acesso",
     "Gestionar el acceso"
@@ -11655,9 +12039,17 @@
     "Pincel de iluminação manual",
     "Cepillo de iluminación manual"
   ],
+  "Manual lighting changed. Refresh and try again.": [
+    "A iluminação manual mudou. Atualize e tente novamente.",
+    "La iluminación manual cambió. Actualiza e inténtalo de nuevo."
+  ],
   "Manual lighting is active.": [
     "A iluminação manual está ativa.",
     "La iluminación manual está activa."
+  ],
+  "Manual lighting is not active in this scene.": [
+    "A iluminação manual não está ativa nesta cena.",
+    "La iluminación manual no está activa en esta escena."
   ],
   "Manual lighting is not enabled on this scene.": [
     "A iluminação manual não está ativada nessa cena.",
@@ -11734,6 +12126,10 @@
   "Map applied. Undo restores the previous map.": [
     "Mapa aplicado. Desfazer restaura o mapa anterior.",
     "Mapa aplicado. Deshacer restaura el mapa anterior."
+  ],
+  "Map dimensions exceed the configured limit.": [
+    "As dimensões do mapa passam do limite configurado.",
+    "Las dimensiones del mapa superan el límite configurado."
   ],
   "Map editing mode": [
     "Modo de edição do mapa",
@@ -11846,6 +12242,10 @@
   "Map setup": [
     "Preparação do mapa",
     "Preparación del mapa"
+  ],
+  "Map tile count exceeds the configured limit.": [
+    "O mapa é grande demais para o limite configurado.",
+    "El mapa es demasiado grande para el límite configurado."
   ],
   "Map tile quality": [
     "Qualidade dos blocos do mapa",
@@ -11994,6 +12394,10 @@
   "Maximum elevation": [
     "Elevação máxima",
     "Elevación máxima"
+  ],
+  "Maximum syntactic nesting exceeded at position {position}": [
+    "Parênteses aninhados demais na posição {position}",
+    "Demasiados niveles de paréntesis en la posición {position}"
   ],
   "Maximum uses (optional)": [
     "Usos máximos (opcional)",
@@ -12379,6 +12783,10 @@
     "Mover capítulo para cima",
     "Subir capítulo"
   ],
+  "Move child folders first.": [
+    "Mova primeiro as subpastas.",
+    "Mueve primero las subcarpetas."
+  ],
   "Move closer to an interactive object.": [
     "Aproxime-se de um objeto interativo.",
     "Acércate a un objeto interactivo."
@@ -12655,9 +13063,17 @@
     "Aparência nativa",
     "Apariencia nativa"
   ],
+  "Native compendiums are read only.": [
+    "Os compêndios nativos são somente leitura.",
+    "Los compendios nativos son de solo lectura."
+  ],
   "Native door": [
     "Porta nativa",
     "Puerta nativa"
+  ],
+  "Native executable content rejected": [
+    "O pacote contém um arquivo executável, que não é permitido",
+    "El paquete contiene un archivo ejecutable, que no está permitido"
   ],
   "Native light": [
     "Luz nativa",
@@ -13367,6 +13783,10 @@
     "Nenhuma predefinição encontrada.",
     "No se encontró ningún preajuste."
   ],
+  "No previous turn.": [
+    "Não há turno anterior.",
+    "No hay turno anterior."
+  ],
   "No problems in the recent runs.": [
     "Nenhum problema nas execuções recentes.",
     "Ningún problema en las ejecuciones recientes."
@@ -13507,6 +13927,10 @@
     "Nenhum som disponível. Adicione um som à campanha primeiro.",
     "No hay sonidos disponibles. Añade primero un sonido a la campaña."
   ],
+  "No soundtrack selected.": [
+    "Nenhuma trilha sonora selecionada.",
+    "No hay ninguna banda sonora seleccionada."
+  ],
   "No stored variables in this scene.": [
     "Nenhuma variável armazenada nesta cena.",
     "No hay variables guardadas en esta escena."
@@ -13547,6 +13971,10 @@
     "Sem token de origem",
     "Sin token de origen"
   ],
+  "No undefeated combatants.": [
+    "Não há combatentes de pé.",
+    "No quedan combatientes en pie."
+  ],
   "No upcoming events.": [
     "Nenhum evento futuro.",
     "Ningún evento próximo."
@@ -13586,6 +14014,10 @@
   "North": [
     "Norte",
     "Norte"
+  ],
+  "Not a member of this table.": [
+    "Você não participa desta mesa.",
+    "No perteneces a esta mesa."
   ],
   "Not checked yet": [
     "Ainda não foi verificado",
@@ -13707,6 +14139,10 @@
     "Campo numérico",
     "Campo numérico"
   ],
+  "Number literal must be finite at position {position}": [
+    "O número é grande demais (posição {position})",
+    "El número es demasiado grande (posición {position})"
+  ],
   "Number of attributes": [
     "Número de atributos",
     "Número de atributos"
@@ -13774,6 +14210,10 @@
   "Objective description": [
     "Descrição do objetivo",
     "Descripción del objetivo"
+  ],
+  "Objective not found or access denied.": [
+    "Objetivo não encontrado ou acesso negado.",
+    "Objetivo no encontrado o acceso denegado."
   ],
   "Objectives": [
     "Objetivos",
@@ -13951,6 +14391,14 @@
     "Só o mestre",
     "Solo director"
   ],
+  "Only a GM can create private drawings.": [
+    "Somente o mestre pode criar desenhos privados.",
+    "Solo el GM puede crear dibujos privados."
+  ],
+  "Only a GM can create private measurements.": [
+    "Somente o mestre pode criar medições privadas.",
+    "Solo el GM puede crear mediciones privadas."
+  ],
   "Only a campaign GM can clone it.": [
     "Somente um mestre da campanha pode cloná-la.",
     "Sólo un GM de campaña puede clonarlo."
@@ -14007,6 +14455,10 @@
     "Apenas regiões de presença podem ter um Blueprint.",
     "Solo las regiones de presencia pueden tener un Blueprint."
   ],
+  "Only the GM can change access.": [
+    "Somente o mestre pode alterar o acesso.",
+    "Solo el GM puede cambiar el acceso."
+  ],
   "Only the GM can change death markers.": [
     "Só o mestre pode alterar marcadores de morte.",
     "Solo el GM puede cambiar los marcadores de muerte."
@@ -14051,6 +14503,14 @@
     "Somente o mestre pode configurar a bandeja de dados.",
     "Solo el director de juego puede configurar la bandeja de dados."
   ],
+  "Only the GM can create hidden conditions.": [
+    "Somente o mestre pode criar condições ocultas.",
+    "Solo el GM puede crear condiciones ocultas."
+  ],
+  "Only the GM can delete documents.": [
+    "Somente o mestre pode excluir documentos.",
+    "Solo el GM puede eliminar documentos."
+  ],
   "Only the GM can do that.": [
     "Somente o mestre pode fazer isso.",
     "Sólo el GM puede hacer eso."
@@ -14058,6 +14518,10 @@
   "Only the GM can edit active effects.": [
     "Somente o mestre pode editar efeitos ativos.",
     "Solo el GM puede editar efectos activos."
+  ],
+  "Only the GM can edit this layer.": [
+    "Somente o mestre pode editar esta camada.",
+    "Solo el GM puede editar esta capa."
   ],
   "Only the GM can edit walls and doors.": [
     "Somente o mestre pode editar paredes e portas.",
@@ -14067,6 +14531,10 @@
     "Somente o mestre pode exportar essa campanha.",
     "Sólo el MM puede exportar esta campaña."
   ],
+  "Only the GM can file or share items.": [
+    "Somente o mestre pode organizar ou compartilhar itens.",
+    "Solo el GM puede organizar o compartir objetos."
+  ],
   "Only the GM can invite players to this table.": [
     "Somente o mestre pode convidar os jogadores para esta mesa.",
     "Sólo el GM puede invitar a los jugadores a esta mesa."
@@ -14074,6 +14542,18 @@
   "Only the GM can manage PDF mappings.": [
     "Somente o mestre pode gerenciar mapeamentos de PDF.",
     "Solo el GM puede gestionar mapeos de PDF."
+  ],
+  "Only the GM can manage combat.": [
+    "Somente o mestre pode gerenciar o combate.",
+    "Solo el GM puede gestionar el combate."
+  ],
+  "Only the GM can manage deleted documents.": [
+    "Somente o mestre pode gerenciar documentos excluídos.",
+    "Solo el GM puede gestionar los documentos eliminados."
+  ],
+  "Only the GM can manage scenes.": [
+    "Somente o mestre pode gerenciar cenas.",
+    "Solo el GM puede gestionar escenas."
   ],
   "Only the GM can manage sheets in this table.": [
     "Somente o mestre pode gerenciar fichas nesta mesa.",
@@ -14095,13 +14575,41 @@
     "Somente o mestre pode mapear campos do PDF.",
     "Solo el GM puede mapear campos del PDF."
   ],
+  "Only the GM can move documents.": [
+    "Somente o mestre pode mover documentos.",
+    "Solo el GM puede mover documentos."
+  ],
+  "Only the GM can plan quest prerequisites.": [
+    "Somente o mestre pode definir pré-requisitos de missões.",
+    "Solo el GM puede definir los requisitos previos de las misiones."
+  ],
   "Only the GM can present a document.": [
     "Somente o mestre pode apresentar um documento.",
     "Solo el director puede mostrar un documento."
   ],
+  "Only the GM can present a journal.": [
+    "Somente o mestre pode apresentar um diário.",
+    "Solo el GM puede presentar un diario."
+  ],
   "Only the GM can remove chat messages.": [
     "Somente o mestre pode remover mensagens de chat.",
     "Sólo el GM puede eliminar los mensajes de chat."
+  ],
+  "Only the GM can restore earlier versions.": [
+    "Somente o mestre pode restaurar versões anteriores.",
+    "Solo el GM puede restaurar versiones anteriores."
+  ],
+  "Only the GM can retrieve a table roll.": [
+    "Somente o mestre pode consultar esta rolagem de tabela.",
+    "Solo el GM puede consultar esta tirada de tabla."
+  ],
+  "Only the GM can roll encounter initiative.": [
+    "Somente o mestre pode rolar a iniciativa do encontro.",
+    "Solo el GM puede tirar la iniciativa del encuentro."
+  ],
+  "Only the GM can roll or reset a table.": [
+    "Somente o mestre pode rolar ou reiniciar uma tabela.",
+    "Solo el GM puede tirar en una tabla o reiniciarla."
   ],
   "Only the GM can update PDF document metadata.": [
     "Somente o mestre pode atualizar os metadados do documento PDF.",
@@ -14635,6 +15143,14 @@
     "Pacote instalado. Ele já está na sua biblioteca.",
     "Paquete instalado. Ya está en tu biblioteca."
   ],
+  "Package quota exceeded": [
+    "Limite de pacotes atingido",
+    "Se superó el límite de paquetes"
+  ],
+  "Package type does not match this library": [
+    "O tipo do pacote não corresponde a esta biblioteca",
+    "El tipo de paquete no corresponde a esta biblioteca"
+  ],
   "Package updated from ZIP. The previous version was replaced.": [
     "Pacote atualizado pelo ZIP. A versão anterior foi substituída.",
     "Paquete actualizado desde ZIP. La versión anterior fue reemplazada."
@@ -14674,6 +15190,14 @@
   "Page content": [
     "Conteúdo da página",
     "Contenido de la página"
+  ],
+  "Page not found or access denied.": [
+    "Página não encontrada ou acesso negado.",
+    "Página no encontrada o acceso denegado."
+  ],
+  "Page not found.": [
+    "Página não encontrada.",
+    "Página no encontrada."
   ],
   "Page title": [
     "Nome da página",
@@ -14782,6 +15306,10 @@
   "Participant": [
     "Participante",
     "Participante"
+  ],
+  "Participant not found.": [
+    "Participante não encontrado.",
+    "Participante no encontrado."
   ],
   "Participants": [
     "Participantes",
@@ -15279,6 +15807,10 @@
     "Fixe os documentos que você mais usa na preparação.",
     "Fija los documentos que más usas al preparar."
   ],
+  "Ping outside the map.": [
+    "O sinal está fora do mapa.",
+    "La señal está fuera del mapa."
+  ],
   "Ping the board": [
     "Sinalizar no tabuleiro",
     "Ping el tablero"
@@ -15398,6 +15930,10 @@
   "Playback changed or the action was refused. Try again.": [
     "A reprodução foi alterada ou a ação foi recusada. Tente novamente.",
     "La reproducción cambió o la acción fue rechazada. Inténtalo de nuevo."
+  ],
+  "Playback changed. Refresh and try again.": [
+    "A reprodução mudou. Atualize e tente novamente.",
+    "La reproducción cambió. Actualiza e inténtalo de nuevo."
   ],
   "Playback in this scene": [
     "Reprodução nesta cena",
@@ -15523,6 +16059,10 @@
     "Playlist",
     "Lista de reproducción"
   ],
+  "Playlist not found.": [
+    "Playlist não encontrada.",
+    "Lista de reproducción no encontrada."
+  ],
   "Playlists": [
     "Listas de reprodução",
     "Listas de reproducción"
@@ -15566,6 +16106,10 @@
   "Polygon": [
     "Polígono",
     "Polígono"
+  ],
+  "Pool comparison threshold cannot contain dice": [
+    "O valor de comparação da parada não pode conter dados",
+    "El valor de comparación de la reserva no puede contener dados"
   ],
   "Porch": [
     "Pórtico",
@@ -15694,6 +16238,10 @@
   "Preparing the database and application files...": [
     "Preparando o banco de dados e os arquivos da aplicação...",
     "Preparando la base de datos y los archivos de la aplicación..."
+  ],
+  "Prerequisite quest not found.": [
+    "Missão de pré-requisito não encontrada.",
+    "Misión de requisito previo no encontrada."
   ],
   "Prerequisites": [
     "Pré-requisitos",
@@ -16339,6 +16887,10 @@
     "Confirmação de presença",
     "Comprobación lista"
   ],
+  "Ready check is disabled.": [
+    "A verificação de prontidão está desativada.",
+    "La comprobación de preparación está desactivada."
+  ],
   "Ready-made models": [
     "Modelos prontos",
     "Modelos listos"
@@ -16370,6 +16922,10 @@
   "Recently used": [
     "Usados recentemente",
     "Usados recientemente"
+  ],
+  "Recipient not found.": [
+    "Destinatário não encontrado.",
+    "Destinatario no encontrado."
   ],
   "Recipients must already have permission to read the mind map.": [
     "Os destinatários já devem ter permissão para ler o mapa mental.",
@@ -16911,6 +17467,10 @@
     "Pedido ao assistente",
     "Petición al asistente"
   ],
+  "Reroll modifier requires a condition at position {position}": [
+    "A nova rolagem exige uma condição (posição {position})",
+    "Repetir la tirada requiere una condición (posición {position})"
+  ],
   "Reset": [
     "Redefinir",
     "Restablecer"
@@ -16930,6 +17490,10 @@
   "Reset ignores Amount and clears the clock.": [
     "Reiniciar ignora a quantidade e zera o relógio.",
     "Reiniciar ignora la cantidad y pone el reloj a cero."
+  ],
+  "Reset manual lighting before adding more strokes.": [
+    "Reinicie a iluminação manual antes de adicionar mais traços.",
+    "Reinicia la iluminación manual antes de añadir más trazos."
   ],
   "Reset node": [
     "Redefinir nó",
@@ -16998,6 +17562,10 @@
   "Resource unavailable.": [
     "Recurso indisponível.",
     "Recurso no disponible."
+  ],
+  "Resource was removed during upload.": [
+    "O recurso foi removido durante o envio.",
+    "El recurso se eliminó durante la subida."
   ],
   "Respect walls": [
     "Respeitar paredes",
@@ -17194,6 +17762,10 @@
   "Revoked": [
     "Revogado",
     "Revocado"
+  ],
+  "Revoked module version": [
+    "Versão do módulo revogada",
+    "Versión del módulo revocada"
   ],
   "Reward": [
     "Recompensa",
@@ -17927,6 +18499,10 @@
     "Pastas de cenas",
     "Carpetas de escenas"
   ],
+  "Scene folders support at most two nested levels.": [
+    "As pastas de cenas aceitam no máximo dois níveis.",
+    "Las carpetas de escenas admiten como máximo dos niveles."
+  ],
   "Scene generated. Opening the game…": [
     "Cena gerada. Abrindo o jogo…",
     "Escena generada. Abriendo el juego…"
@@ -17959,6 +18535,10 @@
     "Luzes da cena apagadas",
     "Luces de la escena apagadas"
   ],
+  "Scene markers changed. Refresh before editing.": [
+    "Os marcadores da cena mudaram. Atualize antes de editar.",
+    "Los marcadores de la escena cambiaron. Actualiza antes de editar."
+  ],
   "Scene mixer": [
     "Mixer de cenas",
     "Mezclador de escenas"
@@ -17974,6 +18554,22 @@
   "Scene network": [
     "Rede da cena",
     "Red de la escena"
+  ],
+  "Scene not found or access denied.": [
+    "Cena não encontrada ou acesso negado.",
+    "Escena no encontrada o acceso denegado."
+  ],
+  "Scene not found.": [
+    "Cena não encontrada.",
+    "Escena no encontrada."
+  ],
+  "Scene object limit reached.": [
+    "Limite de objetos da cena atingido.",
+    "Se alcanzó el límite de objetos de la escena."
+  ],
+  "Scene object not found.": [
+    "Objeto da cena não encontrado.",
+    "Objeto de la escena no encontrado."
   ],
   "Scene object selection": [
     "Seleção de objetos",
@@ -18403,6 +18999,10 @@
     "Selecionar no mapa",
     "Seleccionar en el mapa"
   ],
+  "Select one controlled token.": [
+    "Selecione um token que você controla.",
+    "Selecciona un token que controles."
+  ],
   "Select one or more players.": [
     "Selecione um ou mais jogadores.",
     "Selecciona uno o más jugadores."
@@ -18474,6 +19074,10 @@
   "Selection actions": [
     "Ações da seleção",
     "Acciones de selección"
+  ],
+  "Selection count must be a positive integer at position {position}": [
+    "A quantidade de dados mantidos ou descartados deve ser inteira e positiva (posição {position})",
+    "La cantidad de dados conservados o descartados debe ser entera y positiva (posición {position})"
   ],
   "Self": [
     "Próprio objeto",
@@ -18822,6 +19426,10 @@
   "Sheet layout uses an unknown component.": [
     "O layout da ficha usa um componente desconhecido.",
     "El diseño de hojas utiliza un componente desconocido."
+  ],
+  "Sheet not available.": [
+    "Ficha indisponível.",
+    "Hoja no disponible."
   ],
   "Sheet not found.": [
     "Ficha não encontrada.",
@@ -19311,6 +19919,10 @@
     "Grupo de sons",
     "Grupo de sonidos"
   ],
+  "Sound not found.": [
+    "Som não encontrado.",
+    "Sonido no encontrado."
+  ],
   "Sound radius": [
     "Raio do som",
     "Radio del sonido"
@@ -19319,6 +19931,10 @@
     "Referência de som",
     "Referencia de sonido"
   ],
+  "Sound source not found.": [
+    "Fonte de som não encontrada.",
+    "Fuente de sonido no encontrada."
+  ],
   "Sounds": [
     "Sons",
     "Sonidos"
@@ -19326,6 +19942,10 @@
   "Soundscape": [
     "Paisagem sonora",
     "Sonorización"
+  ],
+  "Soundscape not found.": [
+    "Paisagem sonora não encontrada.",
+    "Paisaje sonoro no encontrado."
   ],
   "Soundscapes": [
     "Paisagens sonoras",
@@ -19451,6 +20071,10 @@
     "Escadaria até a borda do mapa",
     "Escalera hasta el borde del mapa"
   ],
+  "Standard dice expression produced a non-finite value": [
+    "A expressão de dados gerou um valor que não é finito",
+    "La expresión de dados produjo un valor no finito"
+  ],
   "Star field with crosses, twinkling, and a faint nebula.": [
     "Campo de estrelas cintilantes, brilhos em cruz e uma nebulosa sutil.",
     "Campo estelar con cruces, centelleos y una tenue nebulosa."
@@ -19478,6 +20102,10 @@
   "Start a campaign": [
     "Iniciar campanha",
     "Iniciar una campaña"
+  ],
+  "Start a composition before resuming.": [
+    "Inicie uma composição antes de retomar.",
+    "Inicia una composición antes de reanudar."
   ],
   "Start a new map in the editor.": [
     "Comece um novo mapa no editor.",
@@ -19607,6 +20235,10 @@
     "Reta",
     "Recta"
   ],
+  "Stream expired.": [
+    "A transmissão expirou.",
+    "La transmisión caducó."
+  ],
   "Streamer": [
     "Transmissor",
     "Espectador"
@@ -19618,6 +20250,10 @@
   "Streamer view is read-only. Chat and table controls are disabled.": [
     "A visualização do Streamer é somente leitura. Os controles de chat e de mesa são desativados.",
     "La vista del streamer es de sólo lectura. Los controles de chat y tabla están desactivados."
+  ],
+  "Streamers have read-only access.": [
+    "Streamers têm acesso somente de leitura.",
+    "Los streamers tienen acceso de solo lectura."
   ],
   "Street lamps": [
     "Postes de luz",
@@ -20091,6 +20727,14 @@
     "Este conteúdo não pode ser solto em uma ficha.",
     "Eso no se puede dejar caer en una hoja."
   ],
+  "That document already exists.": [
+    "Esse documento já existe.",
+    "Ese documento ya existe."
+  ],
+  "That document is no longer in the trash.": [
+    "Esse documento não está mais na lixeira.",
+    "Ese documento ya no está en la papelera."
+  ],
   "That document is no longer in this campaign.": [
     "Esse documento não está mais nesta campanha.",
     "Ese documento ya no está en esta campaña."
@@ -20115,6 +20759,10 @@
     "Esse pedido não pode ser desfeito.",
     "Esa petición no se puede deshacer."
   ],
+  "That version is no longer available.": [
+    "Essa versão não está mais disponível.",
+    "Esa versión ya no está disponible."
+  ],
   "That version uses files that were removed from this document.": [
     "Essa versão usa arquivos que foram removidos deste documento.",
     "Esa versión usa archivos que se eliminaron de este documento."
@@ -20130,6 +20778,10 @@
   "The PDF must be no larger than 10 MB.": [
     "O PDF não deve ser maior que 10 MB.",
     "El PDF no debe ser mayor de 10 MB."
+  ],
+  "The PDF must be no larger than {limit} MB.": [
+    "O PDF deve ter no máximo {limit} MB.",
+    "El PDF no debe superar los {limit} MB."
   ],
   "The PDF page count differs from the saved mapping. Check the field positions.": [
     "O número de páginas do PDF difere do mapeamento salvo. Verifique as posições dos campos.",
@@ -20251,6 +20903,10 @@
     "O quadro aguarda rumores, recompensas e aventureiros dispostos a conquistá-las.",
     "La junta espera rumores, recompensas y aventureros dispuestos a reclamarlos."
   ],
+  "The board changed. Try ordering its quests again.": [
+    "O quadro mudou. Tente ordenar as missões novamente.",
+    "El tablón cambió. Intenta ordenar sus misiones de nuevo."
+  ],
   "The board is empty": [
     "O quadro está vazio",
     "El tablero está vacío"
@@ -20371,9 +21027,17 @@
     "A dificuldade deve estar dentro do intervalo de valores do dado.",
     "La dificultad debe caber dentro de las caras del dado."
   ],
+  "The document is too large.": [
+    "O documento é grande demais.",
+    "El documento es demasiado grande."
+  ],
   "The door does not fit its wall.": [
     "A porta não cabe na parede.",
     "La puerta no cabe en la pared."
+  ],
+  "The drawing changed. Refresh before editing.": [
+    "O desenho mudou. Atualize antes de editar.",
+    "El dibujo cambió. Actualiza antes de editar."
   ],
   "The drop action is not defined.": [
     "A ação de soltar este conteúdo não foi definida.",
@@ -20422,6 +21086,10 @@
   "The file is empty.": [
     "O arquivo está vazio.",
     "El archivo está vacío."
+  ],
+  "The file must be no larger than 10 MB.": [
+    "O arquivo deve ter no máximo 10 MB.",
+    "El archivo no debe superar los 10 MB."
   ],
   "The filled PDF is too large to export.": [
     "O PDF preenchido é grande demais para exportar.",
@@ -20527,6 +21195,10 @@
     "O mapa não pôde ser renderizado.",
     "El mapa no pudo ser representado."
   ],
+  "The map dynamic surfaces are too complex.": [
+    "As superfícies dinâmicas do mapa são complexas demais.",
+    "Las superficies dinámicas del mapa son demasiado complejas."
+  ],
   "The map exceeds the builder image pixel limit.": [
     "O mapa excede o limite de pixels do editor.",
     "El mapa supera el límite de píxeles del editor."
@@ -20542,6 +21214,10 @@
   "The map has too many assets.": [
     "O mapa tem assets demais.",
     "El mapa tiene demasiados recursos."
+  ],
+  "The map has too many dynamic surfaces.": [
+    "O mapa tem superfícies dinâmicas demais.",
+    "El mapa tiene demasiadas superficies dinámicas."
   ],
   "The map has too many floor shape points.": [
     "O mapa tem pontos demais nas formas de chão.",
@@ -20603,6 +21279,10 @@
     "A solicitação ao marketplace falhou. Verifique a conexão entre o servidor e o publicador e atualize a página.",
     "La solicitud del mercado falló. Compruebe la conexión del host y del editor, y luego refresque."
   ],
+  "The measurement changed. Refresh before editing.": [
+    "A medição mudou. Atualize antes de editar.",
+    "La medición cambió. Actualiza antes de editar."
+  ],
   "The module pack returned invalid asset metadata.": [
     "O pacote de módulo retornou metadados de imagens inválidos.",
     "El paquete de módulo devolvió metadatos de imágenes no válidos."
@@ -20638,6 +21318,10 @@
   "The object blueprints form a repeating chain: one element ran more than 4 times.": [
     "Os blueprints dos objetos formam uma cadeia que se repete: um elemento executou mais de 4 vezes.",
     "Los blueprints de los objetos forman una cadena que se repite: un elemento se ejecutó más de 4 veces."
+  ],
+  "The object changed.": [
+    "O objeto mudou.",
+    "El objeto cambió."
   ],
   "The object changed. Close this test and refresh the scene.": [
     "O objeto foi alterado. Feche este teste e atualize a cena.",
@@ -20739,6 +21423,10 @@
     "Não foi possível enviar a rolagem.",
     "No se pudo enviar la tirada."
   ],
+  "The roll was interrupted. Submit a new roll.": [
+    "A rolagem foi interrompida. Role novamente.",
+    "La tirada se interrumpió. Vuelve a tirar."
+  ],
   "The room and its walls must fit inside the map.": [
     "A sala e suas paredes devem caber dentro do mapa.",
     "La sala y sus paredes deben caber dentro del mapa."
@@ -20803,6 +21491,10 @@
     "As dimensões da cena mudaram. Recarregue o projeto antes de atualizá-lo.",
     "Las dimensiones de la escena han cambiado. Recarga el proyecto antes de actualizarlo."
   ],
+  "The scene environment changed. Reopen its settings and try again.": [
+    "O ambiente da cena mudou. Abra as configurações novamente e tente de novo.",
+    "El ambiente de la escena cambió. Vuelve a abrir sus ajustes e inténtalo de nuevo."
+  ],
   "The scene exceeds the Universal VTT composition limit.": [
     "A cena ultrapassa o limite de composição Universal VTT.",
     "La escena supera el límite de composición Universal VTT."
@@ -20815,6 +21507,10 @@
     "A cena atingiu o limite de regiões de presença.",
     "La escena ha alcanzado el límite de regiones de presencia."
   ],
+  "The scene has too many simultaneous sounds.": [
+    "A cena tem sons simultâneos demais.",
+    "La escena tiene demasiados sonidos simultáneos."
+  ],
   "The scene is no longer available.": [
     "A cena não está mais disponível.",
     "La escena ya no está disponible."
@@ -20822,6 +21518,10 @@
   "The scene raster is incomplete.": [
     "A imagem base da cena está incompleta.",
     "La imagen base de la escena está incompleta."
+  ],
+  "The scene soundscape changed. Refresh before editing.": [
+    "A paisagem sonora da cena mudou. Atualize antes de editar.",
+    "El paisaje sonoro de la escena cambió. Actualiza antes de editar."
   ],
   "The scene update is not undone.": [
     "A atualização da cena não é desfeita.",
@@ -20842,6 +21542,10 @@
   "The selected rate of fire exceeds the weapon limit.": [
     "A cadência de tiro selecionada excede o limite da arma.",
     "La velocidad de fuego seleccionada excede el límite del arma."
+  ],
+  "The selected system requires its server extension to be enabled.": [
+    "O sistema selecionado exige que sua extensão de servidor esteja ativa.",
+    "El sistema seleccionado requiere que su extensión de servidor esté activa."
   ],
   "The selection cannot be changed. Check bounds, locks and door overlaps.": [
     "Não foi possível alterar a seleção. Verifique os limites, bloqueios e sobreposições de portas.",
@@ -21019,6 +21723,10 @@
     "Não há resultados disponíveis nesta tabela.",
     "No hay resultados disponibles en este cuadro."
   ],
+  "There are not enough cards in this deck.": [
+    "Não há cartas suficientes neste baralho.",
+    "No hay suficientes cartas en este mazo."
+  ],
   "There is already a door in this part of the wall.": [
     "Já existe uma porta nesta parte da parede.",
     "Ya hay una puerta en esta parte de la pared."
@@ -21074,6 +21782,10 @@
   "Third-person emote": [
     "Emote em terceira pessoa",
     "Emote en tercera persona"
+  ],
+  "This Django version is not active": [
+    "Esta versão do app Django não está ativa",
+    "Esta versión de la app Django no está activa"
   ],
   "This ID and version are already installed with different contents.": [
     "Este ID e versão já estão instalados com conteúdo diferente.",
@@ -21134,6 +21846,14 @@
   "This behavior changed elsewhere. Reopen it before continuing.": [
     "Este comportamento foi alterado em outro lugar. Reabra-o antes de continuar.",
     "Este comportamiento cambió en otro lugar. Vuelve a abrirlo antes de continuar."
+  ],
+  "This campaign already has {limit} session plans.": [
+    "Esta campanha já tem {limit} planos de sessão.",
+    "Esta campaña ya tiene {limit} planes de sesión."
+  ],
+  "This campaign already has {limit} timeline events.": [
+    "Esta campanha já tem {limit} eventos na cronologia.",
+    "Esta campaña ya tiene {limit} eventos en la cronología."
   ],
   "This campaign does not have a description yet.": [
     "Essa campanha ainda não tem uma descrição.",
@@ -21206,6 +21926,10 @@
   "This combination is reserved for editing or the browser.": [
     "Esta combinação é reservada para edição ou para o navegador.",
     "Esta combinación está reservada para la edición o el navegador."
+  ],
+  "This compendium requires a different system.": [
+    "Este compêndio exige outro sistema.",
+    "Este compendio requiere otro sistema."
   ],
   "This connection already exists.": [
     "Esta conexão já existe.",
@@ -21299,6 +22023,10 @@
     "Este elemento não existe mais; as ações que o usam são puladas.",
     "Este elemento ya no existe; las acciones que lo usan se omiten."
   ],
+  "This encounter changed. Refresh before rolling.": [
+    "Este encontro mudou. Atualize antes de rolar.",
+    "Este encuentro cambió. Actualiza antes de tirar."
+  ],
   "This entry changed in another window. Review the current version and try again.": [
     "Este item mudou em outra janela. Revise a versão atual e tente novamente.",
     "Esta entrada cambió en otra ventana. Revisa la versión actual e inténtalo de nuevo."
@@ -21306,6 +22034,10 @@
   "This entry code is unavailable.": [
     "Este código de entrada não está disponível.",
     "Este código de entrada no está disponible."
+  ],
+  "This entry no longer exists.": [
+    "Este registro não existe mais.",
+    "Esta entrada ya no existe."
   ],
   "This erase would leave a floor fragment smaller than 0.05 cells.": [
     "Essa ação deixaria um fragmento de chão menor que 0,05 célula.",
@@ -21347,9 +22079,17 @@
     "Esse convite já foi respondido.",
     "Esta invitación ya ha sido contestada."
   ],
+  "This journal already has 64 pages.": [
+    "Este diário já tem 64 páginas.",
+    "Este diario ya tiene 64 páginas."
+  ],
   "This journal changed in another window. Review the current version before restoring.": [
     "Este diário mudou em outra janela. Revise a versão atual antes de restaurar.",
     "Este diario cambió en otra ventana. Revisa la versión actual antes de restaurar."
+  ],
+  "This journal changed in another window. Review your draft, then try saving to replace that version.": [
+    "Este diário mudou em outra janela. Revise seu rascunho e salve de novo para substituir aquela versão.",
+    "Este diario cambió en otra ventana. Revisa tu borrador y vuelve a guardar para reemplazar esa versión."
   ],
   "This journal has no pages yet.": [
     "Este diário ainda não tem páginas.",
@@ -21383,6 +22123,10 @@
     "Os identificadores dos campos deste mapeamento já são usados por outro PDF.",
     "Otro PDF ya utiliza los identificadores de los campos de este mapeo."
   ],
+  "This marker changed. Reopen it and try again.": [
+    "Este marcador mudou. Abra-o novamente e tente de novo.",
+    "Este marcador cambió. Vuelve a abrirlo e inténtalo de nuevo."
+  ],
   "This mind map changed. Your draft is preserved. Close and reopen to review the saved version.": [
     "Este mapa mental mudou. Seu rascunho foi preservado. Feche e reabra para revisar a versão salva.",
     "Este mapa mental cambió. Se conservó tu borrador. Cierra y vuelve a abrir para revisar la versión guardada."
@@ -21411,6 +22155,10 @@
     "Este objeto foi alterado. Atualize os controles da cena.",
     "Este objeto ha cambiado. Actualiza los controles de la escena."
   ],
+  "This object changed. Reopen it and try again.": [
+    "Este objeto mudou. Abra-o novamente e tente de novo.",
+    "Este objeto cambió. Vuelve a abrirlo e inténtalo de nuevo."
+  ],
   "This object has no options in this section.": [
     "Este objeto não tem opções nesta seção.",
     "Este objeto no tiene opciones en esta sección."
@@ -21422,6 +22170,10 @@
   "This operation is not supported by the campaign system.": [
     "Esta operação não é compatível com o sistema da campanha.",
     "Esta operación no es compatible con el sistema de la campaña."
+  ],
+  "This operation requires a numeric expression": [
+    "Esta operação exige uma expressão numérica",
+    "Esta operación requiere una expresión numérica"
   ],
   "This pack is already installed in this project.": [
     "Este pacote já está instalado neste projeto.",
@@ -21479,6 +22231,10 @@
     "Este projeto atingiu o limite de camadas.",
     "Este proyecto ha alcanzado el límite de capas."
   ],
+  "This quest changed. Reopen it and try again.": [
+    "Esta missão mudou. Abra-a novamente e tente de novo.",
+    "Esta misión cambió. Vuelve a abrirla e inténtalo de nuevo."
+  ],
   "This region already has a sample. Remove it before relabelling.": [
     "Este trecho já possui uma amostra. Remova-a antes de reclassificar.",
     "Esta región ya tiene una muestra. Elimínala antes de reclasificar."
@@ -21494,6 +22250,10 @@
   "This resource belongs to the current campaign.": [
     "Este recurso pertence à campanha atual.",
     "Este recurso pertenece a la campaña actual."
+  ],
+  "This resource changed. Refresh before editing.": [
+    "Este recurso mudou. Atualize antes de editar.",
+    "Este recurso cambió. Actualiza antes de editar."
   ],
   "This restore point is removed. The table is not affected.": [
     "Esse ponto de restauração é removido. A mesa não é afetada.",
@@ -21531,6 +22291,10 @@
     "Esta cena não possui histórico válido de atualização. Gere uma nova cena.",
     "Esta escena no tiene un historial de actualización válido. Genera una nueva escena."
   ],
+  "This scene has too many markers.": [
+    "Esta cena tem marcadores demais.",
+    "Esta escena tiene demasiados marcadores."
+  ],
   "This scene has too much fog history. Reset the fog to continue.": [
     "O histórico da névoa desta cena atingiu o limite. Redefina a névoa para continuar.",
     "Esta escena tiene demasiada historia de niebla."
@@ -21542,6 +22306,10 @@
   "This session plan changed. Your draft is preserved. Discard it to review the current version before saving again.": [
     "Este plano de sessão mudou. Seu rascunho foi preservado. Descarte-o para revisar a versão atual antes de salvar novamente.",
     "Este plan de sesión cambió. Tu borrador se conserva. Descártalo para revisar la versión actual antes de volver a guardar."
+  ],
+  "This sheet was changed in another window.": [
+    "Esta ficha foi alterada em outra janela.",
+    "Esta hoja se modificó en otra ventana."
   ],
   "This sheet was changed in another window. Your changes remain here. Copy anything you want to preserve before reloading.": [
     "Esta ficha foi alterada em outra janela. Suas alterações continuam aqui. Copie o que deseja preservar antes de recarregar.",
@@ -21591,6 +22359,10 @@
     "Esta mesa ainda não tem um sistema vinculado. Vincule um sistema para criar personagens e itens.",
     "Esta tabla todavía no tiene un sistema adjunto. Adjuntar un sistema para desbloquear la creación de actores y elementos."
   ],
+  "This table has no available entries.": [
+    "Esta tabela não tem entradas disponíveis.",
+    "Esta tabla no tiene entradas disponibles."
+  ],
   "This table has no entries yet.": [
     "Esta tabela ainda não tem entradas.",
     "Esta tabla aún no tiene entradas."
@@ -21630,6 +22402,10 @@
   "This will be the first account in the system and will receive the OWNER title.": [
     "Esta será a primeira conta do sistema e receberá a função de proprietário.",
     "Esta será la primera cuenta del sistema y recibirá el título de OWNER."
+  ],
+  "This zone changed. Refresh before editing.": [
+    "Esta zona mudou. Atualize antes de editar.",
+    "Esta zona cambió. Actualiza antes de editar."
   ],
   "Throne room": [
     "Sala do trono",
@@ -21703,6 +22479,10 @@
     "Título",
     "Título"
   ],
+  "Title must contain 1 to 120 characters.": [
+    "O título deve ter de 1 a 120 caracteres.",
+    "El título debe tener entre 1 y 120 caracteres."
+  ],
   "Title only": [
     "Somente o título",
     "Solo el título"
@@ -21759,9 +22539,17 @@
     "Barras do token",
     "Barras del token"
   ],
+  "Token creation limit exceeded.": [
+    "Limite de criação de tokens atingido.",
+    "Se superó el límite de creación de tokens."
+  ],
   "Token destination": [
     "Destino do token",
     "Destino del token"
+  ],
+  "Token does not belong to this actor.": [
+    "O token não pertence a este personagem.",
+    "El token no pertenece a este personaje."
   ],
   "Token entered": [
     "Token entrou",
@@ -21775,6 +22563,18 @@
     "O token está bloqueado ou não pode ser controlado.",
     "La ficha está bloqueada o no se puede controlar."
   ],
+  "Token is not in this scene.": [
+    "O token não está nesta cena.",
+    "El token no está en esta escena."
+  ],
+  "Token is outside the map.": [
+    "O token está fora do mapa.",
+    "El token está fuera del mapa."
+  ],
+  "Token is read only.": [
+    "Este token é somente leitura.",
+    "Este token es de solo lectura."
+  ],
   "Token name": [
     "Nome do token",
     "Nombre del token"
@@ -21782,6 +22582,14 @@
   "Token name display": [
     "Exibição do nome do token",
     "Visualización del nombre del token"
+  ],
+  "Token not available.": [
+    "Token indisponível.",
+    "Token no disponible."
+  ],
+  "Token not found.": [
+    "Token não encontrado.",
+    "Token no encontrado."
   ],
   "Token on scene": [
     "Token na cena",
@@ -21835,6 +22643,10 @@
     "Muitas tentativas. Espere antes de tentar novamente.",
     "Espera antes de intentarlo de nuevo."
   ],
+  "Too many conditions.": [
+    "Condições demais.",
+    "Demasiadas condiciones."
+  ],
   "Too many messages. Please wait a moment and try again.": [
     "Muitas mensagens. Aguarde um momento e tente novamente.",
     "Por favor, espere un momento y vuelva a intentarlo."
@@ -21846,6 +22658,14 @@
   "Too many polygon points. Finish or cancel the shape.": [
     "Muitos pontos. Conclua ou cancele a forma.",
     "Demasiados puntos. Termina o cancela la forma."
+  ],
+  "Too many rolls are in progress. Try again.": [
+    "Há rolagens demais em andamento. Tente novamente.",
+    "Hay demasiadas tiradas en curso. Inténtalo de nuevo."
+  ],
+  "Too many rolls. Please wait a moment.": [
+    "Rolagens demais. Aguarde um momento.",
+    "Demasiadas tiradas. Espera un momento."
   ],
   "Tool control location": [
     "Posição dos controles da ferramenta",
@@ -21938,6 +22758,10 @@
   "Trail": [
     "Trilha",
     "Sendero"
+  ],
+  "Trailing comma is not supported at position {position}": [
+    "Vírgula sobrando na posição {position}",
+    "Sobra una coma en la posición {position}"
   ],
   "Trails": [
     "Trilhas",
@@ -22267,6 +23091,10 @@
     "Não foi possível pré-carregar esta cena.",
     "No se pudo precargar esta escena."
   ],
+  "Unable to read map asset: {name}.": [
+    "Não foi possível ler o arquivo do mapa: {name}.",
+    "No se pudo leer el archivo del mapa: {name}."
+  ],
   "Unable to sign in. Check your email and password.": [
     "Não foi possível entrar. Verifique seu e-mail e sua senha.",
     "No se puede iniciar sesión. Compruebe su correo electrónico y contraseña."
@@ -22307,6 +23135,10 @@
     "Imagens sem tipo",
     "Imágenes sin tipo"
   ],
+  "Unclosed parenthesized expression at position {position}": [
+    "Falta fechar um parêntese na posição {position}",
+    "Falta cerrar un paréntesis en la posición {position}"
+  ],
   "Undo": [
     "Desfazer",
     "Deshacer"
@@ -22330,6 +23162,10 @@
   "Undone: {count} change(s).": [
     "Desfeito: {count} mudança(s).",
     "Deshecho: {count} cambio(s)."
+  ],
+  "Unexpected token at position {position}": [
+    "Trecho inesperado na posição {position}",
+    "Elemento inesperado en la posición {position}"
   ],
   "Ungroup chapter": [
     "Desagrupar capítulo",
@@ -22407,6 +23243,10 @@
     "Predefinição de luz desconhecida.",
     "Ajuste predefinido de luz desconocido."
   ],
+  "Unknown marketplace signing key": [
+    "Chave de assinatura do marketplace desconhecida",
+    "Clave de firma del marketplace desconocida"
+  ],
   "Unknown particle preset.": [
     "Predefinição de partículas desconhecida.",
     "Ajuste predefinido de partículas desconocido."
@@ -22446,6 +23286,10 @@
   "Unlock all": [
     "Desbloquear todas",
     "Desbloquear todas"
+  ],
+  "Unlock the compendium before editing.": [
+    "Desbloqueie o compêndio antes de editar.",
+    "Desbloquea el compendio antes de editar."
   ],
   "Unlock the layer in the Builder before editing these elements.": [
     "Desbloqueie a camada no Builder antes de editar estes elementos.",
@@ -22494,6 +23338,10 @@
   "Unsupported blueprint version or object type.": [
     "Versão de blueprint ou tipo de objeto incompatível.",
     "Versión de blueprint o tipo de objeto incompatible."
+  ],
+  "Unsupported compendium entry.": [
+    "Esta entrada não pode ir para um compêndio.",
+    "Esta entrada no se puede añadir a un compendio."
   ],
   "Unsupported file. Send an image (JPEG/PNG/WebP) or a PDF.": [
     "Arquivo não suportado. Envie uma imagem (JPEG/PNG/WebP) ou um PDF.",
@@ -22835,6 +23683,10 @@
     "Use um nome com 1 a 120 caracteres.",
     "Usa un nombre de entre 1 y 120 caracteres."
   ],
+  "Use a name with 1 to {limit} characters.": [
+    "Use um nome com 1 a {limit} caracteres.",
+    "Usa un nombre de entre 1 y {limit} caracteres."
+  ],
   "Use a new request identifier for a different operation.": [
     "Use um novo identificador de requisição para outra operação.",
     "Usa un nuevo identificador de solicitud para otra operación."
@@ -22862,6 +23714,10 @@
   "Use a valid URL or a PNG, JPEG, or WebP image up to 5 MB.": [
     "Use uma URL válida ou uma imagem PNG, JPEG ou WebP de até 5 MB.",
     "Utilice una URL válida o una imagen PNG, JPEG o WebP de hasta 5 MB."
+  ],
+  "Use a valid calendar date.": [
+    "Use uma data válida.",
+    "Usa una fecha válida."
   ],
   "Use a variable or signal name with 1 to 64 ASCII characters.": [
     "Use um nome de variável ou sinal com 1 a 64 caracteres ASCII.",
@@ -23003,17 +23859,37 @@
     "Use até 128 capítulos por diário.",
     "Usa hasta 128 capítulos por diario."
   ],
+  "Use up to 16 prerequisite quests.": [
+    "Use até 16 missões como pré-requisito.",
+    "Usa hasta 16 misiones como requisito previo."
+  ],
+  "Use up to 32 assigned characters.": [
+    "Use até 32 personagens designados.",
+    "Usa hasta 32 personajes asignados."
+  ],
   "Use up to 32 map layers.": [
     "Use até 32 camadas no mapa.",
     "Usa hasta 32 capas en el mapa."
+  ],
+  "Use up to 500 drawings.": [
+    "Use até 500 desenhos.",
+    "Usa hasta 500 dibujos."
   ],
   "Use up to 512 resource references per document.": [
     "Use até 512 referências a recursos por documento.",
     "Usa hasta 512 referencias a recursos por documento."
   ],
+  "Use up to 64 entries.": [
+    "Use até 64 entradas.",
+    "Usa hasta 64 entradas."
+  ],
   "Use up to 8 chapter levels.": [
     "Use até 8 níveis de capítulos.",
     "Usa hasta 8 niveles de capítulos."
+  ],
+  "Use up to {limit} session steps.": [
+    "Use até {limit} etapas de sessão.",
+    "Usa hasta {limit} pasos de sesión."
   ],
   "Use y/n.": [
     "Use s/n.",
@@ -23166,6 +24042,10 @@
   "Version {version}": [
     "Versão {version}",
     "Versión {version}"
+  ],
+  "Version {version} is installed. Remove it before installing {target}.": [
+    "A versão {version} está instalada. Remova-a antes de instalar a {target}.",
+    "La versión {version} está instalada. Elimínala antes de instalar la {target}."
   ],
   "Vestry": [
     "Sacristia",
@@ -23770,6 +24650,18 @@
   "You do not belong to this campaign.": [
     "Você não pertence a essa campanha.",
     "No perteneces a esta campaña."
+  ],
+  "You do not control this card.": [
+    "Você não controla esta carta.",
+    "No controlas esta carta."
+  ],
+  "You do not control this drawing.": [
+    "Você não controla este desenho.",
+    "No controlas este dibujo."
+  ],
+  "You do not control this marker.": [
+    "Você não controla este marcador.",
+    "No controlas este marcador."
   ],
   "You do not have access to this actor.": [
     "Você não tem acesso a esse personagem.",
@@ -24722,6 +25614,10 @@
   "{name} is ready.": [
     "{name} está pronto.",
     "{name} está listo."
+  ],
+  "{name} requires a table using the system {system}.": [
+    "{name} exige uma mesa que use o sistema {system}.",
+    "{name} requiere una mesa que use el sistema {system}."
   ],
   "{rooms} rooms do not fit in a {columns} × {rows} map. Use fewer rooms or a larger map.": [
     "{rooms} salas não cabem num mapa de {columns} × {rows}. Use menos salas ou um mapa maior.",

@@ -217,9 +217,19 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "A file does not belong to this document.": [
+    "gravewright/journals/services.py"
+  ],
+  "A file is not available to this editor.": [
+    "gravewright/journals/services.py"
+  ],
   "A floor lies outside the map.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "A folder cannot contain itself.": [
+    "gravewright/maps/services.py",
+    "gravewright/journals/services.py"
   ],
   "A formula references a field that is no longer on this PDF: {0}.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -860,6 +870,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
+  ],
+  "Add combatants first.": [
+    "gravewright/combat/services.py"
   ],
   "Add d10": [
     "scripts/reviewed.json"
@@ -1637,6 +1650,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "An initiative source changed. Refresh before rolling.": [
+    "gravewright/combat/initiative_batch.py"
+  ],
   "An invisible object with states and behaviors. Only the GM can see its marker.": [
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -1645,6 +1661,9 @@
   "An object cannot be both a lever and a torch.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "An object sound is missing from this campaign.": [
+    "gravewright/audio/services.py"
   ],
   "An unconnected chosen branch ends this path without drawing again.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -1894,6 +1913,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Archive digest or size mismatch": [
+    "gravewright/modules/packages.py"
+  ],
+  "Archive exceeds the package limit": [
+    "gravewright/modules/packages.py"
+  ],
   "Archive files are required to preserve deleted journal attachments.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -2115,6 +2140,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Asset not found.": [
+    "gravewright/actors/services.py"
+  ],
   "Asset or folder not found.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -2217,6 +2245,9 @@
   "Attach ruleset": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Attachment exceeds the configured upload limit.": [
+    "gravewright/journals/views.py"
   ],
   "Attack, damage, check…": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
@@ -3387,6 +3418,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Cannot create the assistant folder {path}: {error}.": [
+    "gravewright/assistant/cli.py"
+  ],
   "Cantidad": [
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
   ],
@@ -3430,14 +3464,26 @@
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/table/tool_messages.json"
   ],
+  "Card image not found.": [
+    "gravewright/cards/services.py"
+  ],
   "Card images": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Card is not on the table.": [
+    "gravewright/cards/services.py"
+  ],
+  "Card not found.": [
+    "gravewright/cards/services.py"
   ],
   "Card on the table": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Card or deck not found.": [
+    "gravewright/table/media.py"
   ],
   "Card pile is no longer available.": [
     "gravewright/table/tool_messages.json"
@@ -3584,6 +3630,9 @@
   ],
   "Cerrar": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
+  ],
+  "Chained comparisons are not supported at position {position}": [
+    "gravewright/dice/grammar/parser.py"
   ],
   "Chance": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
@@ -3760,6 +3809,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/mapping-library.js"
   ],
+  "Character not found or access denied.": [
+    "gravewright/actors/services.py",
+    "gravewright/journals/types.py"
+  ],
   "Character sheet": [
     "gravewright/actors/static/gravewright_actors/sheet.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -3935,6 +3988,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Choose 1 to 500 cards.": [
+    "gravewright/cards/services.py"
+  ],
   "Choose PDF": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -3949,6 +4005,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/frontend/layout-history.js",
     "gravewright/pdf_system/static/gravewright_pdf_system/controller.js"
+  ],
+  "Choose a PNG, JPEG or WebP image.": [
+    "gravewright/actors/views.py"
+  ],
+  "Choose a PNG, JPEG, WebP image or PDF.": [
+    "gravewright/journals/views.py"
   ],
   "Choose a PNG, JPG, WebP or TIFF image.": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
@@ -3976,6 +4038,12 @@
   ],
   "Choose a campaign": [
     "gravewright/web/jinja2/gravewright_web/inside/administration.html"
+  ],
+  "Choose a campaign document.": [
+    "gravewright/campaigns/preparation.py"
+  ],
+  "Choose a card image up to 10 MiB.": [
+    "gravewright/table/media.py"
   ],
   "Choose a cell size between {low} and {high} pixels.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4075,6 +4143,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
   ],
+  "Choose a file up to 128 MiB.": [
+    "gravewright/table/media.py"
+  ],
   "Choose a group member": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -4097,6 +4168,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose a lever.": [
+    "gravewright/maps/objects.py"
+  ],
   "Choose a light from this map.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -4112,6 +4186,9 @@
   ],
   "Choose a map image before uploading.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Choose a map image within the configured upload limit.": [
+    "gravewright/maps/views.py"
   ],
   "Choose a map image.": [
     "gravewright/maps/static/gravewright_maps/builder/ready-map.js",
@@ -4156,9 +4233,15 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Choose a player to preview.": [
+    "gravewright/campaigns/preparation.py"
+  ],
   "Choose a player to see exactly what they can open.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose a point inside the wall.": [
+    "gravewright/maps/objects.py"
   ],
   "Choose a presence region and its enabled state.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4200,6 +4283,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose a quest board.": [
+    "gravewright/journals/types.py"
+  ],
   "Choose a quest first.": [
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -4208,6 +4294,9 @@
   "Choose a quest from this campaign.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose a quest.": [
+    "gravewright/journals/types.py"
   ],
   "Choose a quest...": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -4328,6 +4417,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose a valid card image.": [
+    "gravewright/table/media.py"
+  ],
   "Choose a valid entrance or crossing style.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -4379,6 +4471,9 @@
   ],
   "Choose access for each player.": [
     "scripts/reviewed.json"
+  ],
+  "Choose an actor type provided by this campaign's system.": [
+    "gravewright/actors/services.py"
   ],
   "Choose an editable element from this scene.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4455,6 +4550,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose an image or PDF within the configured upload limit.": [
+    "gravewright/journals/views.py"
+  ],
   "Choose an image or a family for {slot}, or uncheck it.": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -4481,6 +4579,10 @@
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose an object from this scene.": [
+    "gravewright/maps/blueprint_lifecycle.py",
+    "gravewright/maps/regions.py"
   ],
   "Choose an object image before enabling lever behavior.": [
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
@@ -4543,6 +4645,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/mapping-library.js"
+  ],
+  "Choose between 1 and 12 independent rolls.": [
+    "gravewright/dice/engine.py"
+  ],
+  "Choose between 1 and 64 combatants.": [
+    "gravewright/combat/initiative_batch.py"
   ],
   "Choose between {low} and {high} loops.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4651,6 +4759,9 @@
   "Choose the view used when this scene opens.": [
     "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
+  "Choose valid WAV, Ogg, FLAC or MP3 audio.": [
+    "gravewright/audio/metadata.py"
+  ],
   "Choose water coverage between {low}% and {high}%.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -4731,6 +4842,9 @@
   "City": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Clamp minimum cannot be greater than maximum": [
+    "gravewright/dice/grammar/runtime.py"
   ],
   "Classic": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
@@ -5413,6 +5527,9 @@
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/table/tool_messages.json"
   ],
+  "Combat has not started.": [
+    "gravewright/combat/services.py"
+  ],
   "Combat initiative": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -5422,8 +5539,17 @@
     "gravewright/table/static/gravewright_table/combat-panel.js",
     "gravewright/table/tool_messages.json"
   ],
+  "Combatant is not present in this encounter.": [
+    "gravewright/combat/initiative_batch.py"
+  ],
+  "Combatant limit reached.": [
+    "gravewright/combat/services.py"
+  ],
   "Combatant not found.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Combatant source is no longer available.": [
+    "gravewright/combat/initiative_batch.py"
   ],
   "Combate": [
     "gravewright/table/static/gravewright_table/directories.js"
@@ -5435,6 +5561,9 @@
   "Command burst per connection": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Command search is disabled.": [
+    "gravewright/table/services.py"
   ],
   "Commands": [
     "gravewright/table/tool_messages.json"
@@ -5488,6 +5617,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Comparison condition requires a value at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Compatibility": [
     "gravewright/table/tool_messages.json"
   ],
@@ -5501,6 +5633,9 @@
   "Compendium attachments": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Compendium document assets exceed 256 MiB.": [
+    "gravewright/compendiums/assets.py"
   ],
   "Compendium entries": [
     "gravewright/modules/locale_overrides/es.json",
@@ -5553,6 +5688,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Composition not found.": [
+    "gravewright/audio/soundtrack.py"
+  ],
   "Concentric rings, radial bars, and pulsing glyphs.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -5572,6 +5710,9 @@
   ],
   "Condition name": [
     "gravewright/tokens/jinja2/gravewright_tokens/workspace.html"
+  ],
+  "Condition not available.": [
+    "gravewright/tokens/services.py"
   ],
   "Condition style": [
     "gravewright/modules/locale_overrides/es.json",
@@ -5607,6 +5748,9 @@
   ],
   "Configure access for each table role.": [
     "gravewright/table/static/gravewright_table/permissions.js"
+  ],
+  "Configure an initiative formula first.": [
+    "gravewright/combat/services.py"
   ],
   "Configure door": [
     "gravewright/maps/static/gravewright_maps/wall-editor.js",
@@ -6394,6 +6538,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Could not read the settings file {path}: {error}": [
+    "gravewright/administration/configuration.py"
+  ],
   "Could not remove the image.": [
     "gravewright/maps/frontend/features/images/ui/ImageWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/images/ui/ImageWorkspace.native.js",
@@ -6499,6 +6646,9 @@
   "Could not save the policy. Check the fields and try again.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "Could not save the settings file {path}: {error}": [
+    "gravewright/administration/configuration.py"
+  ],
   "Could not save the settings.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -6536,6 +6686,9 @@
   ],
   "Could not start the update. Check for local changes, another update or a changed release.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
+  "Could not start {command}: {error}.": [
+    "gravewright/assistant/cli.py"
   ],
   "Could not update playback.": [
     "gravewright/maps/frontend/features/audio/ui/SoundtrackPanel.native.js",
@@ -7210,6 +7363,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Deck definition not found.": [
+    "gravewright/cards/services.py"
+  ],
   "Deck definitions": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -7226,6 +7382,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/table/tool_messages.json"
+  ],
+  "Deck not found.": [
+    "gravewright/compendiums/services.py",
+    "gravewright/cards/services.py"
   ],
   "Deck ready": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -7896,6 +8056,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Dice count must be an integer at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Dice expression": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -7910,10 +8073,16 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Dice sides must be a positive safe integer at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Dice sum": [
     "gravewright/dice/static/gravewright_dice/presets.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Dice term exceeds the limit of 256 generated results": [
+    "gravewright/dice/grammar/runtime.py"
   ],
   "Dice tray": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
@@ -8166,6 +8335,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Division by zero in standard dice expression": [
+    "gravewright/dice/grammar/runtime.py"
+  ],
   "Django apps are activated for the installation.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -8199,6 +8371,12 @@
   "Document history": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Document not found or access denied.": [
+    "gravewright/journals/services.py"
+  ],
+  "Document not found.": [
+    "gravewright/table/permission_services.py"
   ],
   "Document permissions": [
     "scripts/reviewed.json"
@@ -8272,6 +8450,9 @@
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Doors cannot be split.": [
+    "gravewright/maps/objects.py"
   ],
   "Doors cannot overlap.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -8572,6 +8753,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Drawing point limit reached.": [
+    "gravewright/maps/drawings.py"
+  ],
   "Drawing text": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
@@ -8586,6 +8770,9 @@
   "Drawings": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Drawings changed. Refresh and try again.": [
+    "gravewright/maps/drawings.py"
   ],
   "Drawing…": [
     "gravewright/modules/locale_overrides/es.json",
@@ -9127,6 +9314,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Empty composition.": [
+    "gravewright/audio/soundtrack.py"
+  ],
   "Empty core with gravitational lensing, a disk, and stars.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -9488,6 +9678,13 @@
   "Entry name": [
     "gravewright/journals/jinja2/gravewright_journals/types.html"
   ],
+  "Entry not found or access denied.": [
+    "gravewright/journals/types.py"
+  ],
+  "Entry not found.": [
+    "gravewright/compendiums/catalog.py",
+    "gravewright/compendiums/services.py"
+  ],
   "Entry settings": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -9767,6 +9964,15 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/interface-mode.js"
   ],
+  "Expected ',' or ')' after function argument at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
+  "Expected a number or die expression at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
+  "Expected a positive safe integer at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Expected start/register/stop lifecycle": [
     "gravewright/modules/static/gravewright_modules/module-runtime.js"
   ],
@@ -9869,6 +10075,18 @@
   ],
   "Expression": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html"
+  ],
+  "Expression cannot be empty at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
+  "Expression compilation limit exceeded": [
+    "gravewright/dice/grammar/compiler.py"
+  ],
+  "Expression exceeds the limit of 32 dice terms": [
+    "gravewright/dice/grammar/compiler.py"
+  ],
+  "Expression exceeds the limit of 512 dice facts": [
+    "gravewright/dice/grammar/runtime.py"
   ],
   "Extend wall from end": [
     "gravewright/maps/static/gravewright_maps/builder/wall-controls.js",
@@ -10103,6 +10321,9 @@
   "File type": [
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
+  ],
+  "File type not allowed": [
+    "gravewright/modules/packages.py"
   ],
   "FilePdf": [
     "gravewright/journals/static/gravewright_journals/workspace.js",
@@ -10445,6 +10666,9 @@
   "Folder name is required.": [
     "gravewright/table/tool_messages.json"
   ],
+  "Folder not found or access denied.": [
+    "gravewright/journals/services.py"
+  ],
   "Folder not found.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -10462,6 +10686,9 @@
   ],
   "Folders": [
     "gravewright/table/messages.json"
+  ],
+  "Folders cannot contain themselves.": [
+    "gravewright/items/services.py"
   ],
   "Font": [
     "gravewright/maps/frontend/features/drawing/ui/text-editor.js",
@@ -10584,6 +10811,9 @@
   "Full vision": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Function name must be followed by '(' at position {position}": [
+    "gravewright/dice/grammar/parser.py"
   ],
   "Fungal": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
@@ -10830,6 +11060,12 @@
   "Generate the confirmation code and enter it below. Removal cannot be undone.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/inside_messages.json"
+  ],
+  "Generated map artwork cannot be changed directly.": [
+    "gravewright/maps/extra_objects.py"
+  ],
+  "Generated map artwork cannot be reused as an asset.": [
+    "gravewright/maps/extra_objects.py"
   ],
   "Generated map surfaces are managed by their scene.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -11594,6 +11830,9 @@
   "Image library": [
     "gravewright/table/tool_messages.json"
   ],
+  "Image not found.": [
+    "gravewright/maps/extra_objects.py"
+  ],
   "Image scale": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -11779,6 +12018,9 @@
   "Incompatible": [
     "gravewright/table/tool_messages.json"
   ],
+  "Incompatible SDK": [
+    "gravewright/modules/packages.py"
+  ],
   "Increase brush size": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -11867,6 +12109,9 @@
     "gravewright/pdf_system/static/gravewright_pdf_system/field-actions-editor.js",
     "gravewright/table/static/gravewright_table/combat-panel.js",
     "gravewright/table/tool_messages.json"
+  ],
+  "Initiative must be a finite number between -1000000 and 1000000.": [
+    "gravewright/combat/initiative_batch.py"
   ],
   "Inn": [
     "gravewright/modules/locale_overrides/es.json",
@@ -12045,6 +12290,9 @@
   "Installed package changed": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Installed package unavailable": [
+    "gravewright/modules/packages.py"
   ],
   "Installed packages": [
     "gravewright/web/jinja2/gravewright_web/inside/modules.html"
@@ -12645,6 +12893,12 @@
     "gravewright/pdf_system/frontend/controller.js",
     "gravewright/pdf_system/static/gravewright_pdf_system/controller.js"
   ],
+  "Invalid card count.": [
+    "gravewright/cards/services.py"
+  ],
+  "Invalid card quantity.": [
+    "gravewright/compendiums/catalog.py"
+  ],
   "Invalid character sheet object.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12660,6 +12914,12 @@
   "Invalid command.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid condition description.": [
+    "gravewright/tokens/services.py"
+  ],
+  "Invalid condition duration.": [
+    "gravewright/combat/conditions.py"
   ],
   "Invalid dice expression.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -12730,6 +12990,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid elevation range.": [
+    "gravewright/maps/objects.py"
+  ],
   "Invalid empty map settings.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12766,6 +13029,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid folder nesting.": [
+    "gravewright/actors/services.py"
+  ],
   "Invalid grid visibility.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12778,6 +13044,9 @@
     "gravewright/maps/frontend/calibration.js",
     "gravewright/maps/static/gravewright_maps/calibration-model.js"
   ],
+  "Invalid image.": [
+    "gravewright/maps/image_import.py"
+  ],
   "Invalid imported map surface.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12785,6 +13054,12 @@
   "Invalid imported scene geometry.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid initiative attribute.": [
+    "gravewright/combat/services.py"
+  ],
+  "Invalid initiative formula.": [
+    "gravewright/combat/services.py"
   ],
   "Invalid interface mode.": [
     "gravewright/table/tool_messages.json"
@@ -12870,6 +13145,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid marketplace signature": [
+    "gravewright/modules/packages.py"
+  ],
   "Invalid mechanism state.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12881,6 +13159,9 @@
   "Invalid mind-map action.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid module archive": [
+    "gravewright/modules/packages.py"
   ],
   "Invalid native map presentation history.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -12960,6 +13241,9 @@
   "Invalid scene control command.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid scene dimensions.": [
+    "gravewright/compendiums/catalog.py"
   ],
   "Invalid scene network command.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13152,6 +13436,9 @@
   "It changed after the assistant edited it.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "It is not your turn.": [
+    "gravewright/combat/services.py"
   ],
   "It was already removed.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13845,6 +14132,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Limit: 99 dice per term, 1,000 faces, and 256 dice per expression.": [
+    "gravewright/dice/grammar/compiler.py"
+  ],
   "Limitado": [
     "gravewright/journals/static/gravewright_journals/presentation.js",
     "gravewright/table/static/gravewright_table/permissions.js"
@@ -14234,6 +14524,9 @@
   "Make public": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Make the page public before showing it to players.": [
+    "gravewright/journals/presentations.py"
+  ],
   "Manage access": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -14297,10 +14590,16 @@
     "gravewright/maps/static/gravewright_maps/lighting.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Manual lighting changed. Refresh and try again.": [
+    "gravewright/maps/objects.py"
+  ],
   "Manual lighting is active.": [
     "gravewright/maps/static/gravewright_maps/visibility-panel.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Manual lighting is not active in this scene.": [
+    "gravewright/maps/objects.py"
   ],
   "Manual lighting is not enabled on this scene.": [
     "gravewright/table/tool_messages.json"
@@ -14380,6 +14679,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Map dimensions exceed the configured limit.": [
+    "gravewright/maps/tiling.py"
   ],
   "Map editing mode": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -14510,6 +14812,9 @@
   "Map setup": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Map tile count exceeds the configured limit.": [
+    "gravewright/maps/tiling.py"
   ],
   "Map tile quality": [
     "gravewright/modules/locale_overrides/es.json",
@@ -14687,6 +14992,9 @@
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Maximum syntactic nesting exceeded at position {position}": [
+    "gravewright/dice/grammar/parser.py"
   ],
   "Maximum uses (optional)": [
     "gravewright/table/tool_messages.json"
@@ -15160,6 +15468,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Move child folders first.": [
+    "gravewright/actors/services.py"
+  ],
   "Move closer to an interactive object.": [
     "gravewright/maps/static/gravewright_maps/builder/player-test.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -15532,10 +15843,16 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Native compendiums are read only.": [
+    "gravewright/compendiums/catalog.py"
+  ],
   "Native door": [
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Native executable content rejected": [
+    "gravewright/modules/packages.py"
   ],
   "Native light": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16332,6 +16649,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "No previous turn.": [
+    "gravewright/combat/services.py"
+  ],
   "No problems in the recent runs.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -16486,6 +16806,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "No soundtrack selected.": [
+    "gravewright/audio/soundtrack.py"
+  ],
   "No stored variables in this scene.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -16531,6 +16854,9 @@
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No undefeated combatants.": [
+    "gravewright/combat/services.py"
   ],
   "No upcoming events.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16591,6 +16917,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Not a member of this table.": [
+    "gravewright/dice/preferences.py"
   ],
   "Not checked yet": [
     "gravewright/table/tool_messages.json",
@@ -16727,6 +17056,9 @@
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html",
     "gravewright/pdf_system/static/gravewright_pdf_system/controller.js"
   ],
+  "Number literal must be finite at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Number of attributes": [
     "scripts/reviewed.json"
   ],
@@ -16814,6 +17146,9 @@
   "Objective description": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Objective not found or access denied.": [
+    "gravewright/journals/types.py"
   ],
   "Objectives": [
     "gravewright/journals/static/gravewright_journals/quest-board.js",
@@ -17040,6 +17375,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
   ],
+  "Only a GM can create private drawings.": [
+    "gravewright/maps/drawings.py"
+  ],
+  "Only a GM can create private measurements.": [
+    "gravewright/maps/markers.py"
+  ],
   "Only a campaign GM can clone it.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -17098,6 +17439,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Only the GM can change access.": [
+    "gravewright/table/permission_services.py",
+    "gravewright/journals/services.py"
+  ],
   "Only the GM can change death markers.": [
     "gravewright/tokens/death_markers.py"
   ],
@@ -17143,6 +17488,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Only the GM can create hidden conditions.": [
+    "gravewright/tokens/services.py"
+  ],
+  "Only the GM can delete documents.": [
+    "gravewright/journals/services.py"
+  ],
   "Only the GM can do that.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -17151,6 +17502,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Only the GM can edit this layer.": [
+    "gravewright/maps/extra_objects.py"
+  ],
   "Only the GM can edit walls and doors.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -17158,6 +17512,9 @@
   "Only the GM can export this campaign.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Only the GM can file or share items.": [
+    "gravewright/items/services.py"
   ],
   "Only the GM can invite players to this table.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -17168,6 +17525,15 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/frontend/controller.js",
     "gravewright/pdf_system/static/gravewright_pdf_system/controller.js"
+  ],
+  "Only the GM can manage combat.": [
+    "gravewright/combat/services.py"
+  ],
+  "Only the GM can manage deleted documents.": [
+    "gravewright/journals/services.py"
+  ],
+  "Only the GM can manage scenes.": [
+    "gravewright/maps/services.py"
   ],
   "Only the GM can manage sheets in this table.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -17189,12 +17555,33 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Only the GM can move documents.": [
+    "gravewright/journals/services.py"
+  ],
+  "Only the GM can plan quest prerequisites.": [
+    "gravewright/journals/types.py"
+  ],
   "Only the GM can present a document.": [
     "scripts/reviewed.json"
+  ],
+  "Only the GM can present a journal.": [
+    "gravewright/journals/presentations.py"
   ],
   "Only the GM can remove chat messages.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
+  ],
+  "Only the GM can restore earlier versions.": [
+    "gravewright/journals/services.py"
+  ],
+  "Only the GM can retrieve a table roll.": [
+    "gravewright/journals/services.py"
+  ],
+  "Only the GM can roll encounter initiative.": [
+    "gravewright/combat/initiative_batch.py"
+  ],
+  "Only the GM can roll or reset a table.": [
+    "gravewright/journals/types.py"
   ],
   "Only the GM can update PDF document metadata.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -17811,6 +18198,12 @@
   "Package installed. It is now in your library.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "Package quota exceeded": [
+    "gravewright/modules/packages.py"
+  ],
+  "Package type does not match this library": [
+    "gravewright/modules/packages.py"
+  ],
   "Package updated from ZIP. The previous version was replaced.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -17853,6 +18246,14 @@
     "gravewright/journals/static/gravewright_journals/editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Page not found or access denied.": [
+    "gravewright/maps/journal_pins.py",
+    "gravewright/journals/services.py"
+  ],
+  "Page not found.": [
+    "gravewright/table/permission_services.py",
+    "gravewright/journals/presentations.py"
   ],
   "Page title": [
     "gravewright/journals/static/gravewright_journals/workspace.js",
@@ -17992,6 +18393,9 @@
   "Participant": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Participant not found.": [
+    "gravewright/campaigns/preparation.py"
   ],
   "Participants": [
     "gravewright/modules/locale_overrides/es.json",
@@ -18644,6 +19048,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Ping outside the map.": [
+    "gravewright/maps/services.py"
+  ],
   "Ping the board": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -18792,6 +19199,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Playback changed. Refresh and try again.": [
+    "gravewright/audio/soundtrack.py"
+  ],
   "Playback in this scene": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -18935,6 +19345,9 @@
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Playlist not found.": [
+    "gravewright/audio/services.py"
+  ],
   "Playlists": [
     "gravewright/table/tool_messages.json"
   ],
@@ -18985,6 +19398,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Pool comparison threshold cannot contain dice": [
+    "gravewright/dice/grammar/compiler.py"
   ],
   "Porch": [
     "gravewright/modules/locale_overrides/es.json",
@@ -19140,6 +19556,9 @@
   ],
   "Preparing the database and application files...": [
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Prerequisite quest not found.": [
+    "gravewright/journals/types.py"
   ],
   "Prerequisites": [
     "gravewright/modules/locale_overrides/es.json",
@@ -19947,6 +20366,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/table-tools.js"
   ],
+  "Ready check is disabled.": [
+    "gravewright/table/services.py"
+  ],
   "Ready-made models": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -19983,6 +20405,9 @@
   "Recently used": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Recipient not found.": [
+    "gravewright/cards/services.py"
   ],
   "Recipients must already have permission to read the mind map.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -20658,6 +21083,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Reroll modifier requires a condition at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Reset": [
     "gravewright/table/tool_messages.json"
   ],
@@ -20681,6 +21109,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Reset manual lighting before adding more strokes.": [
+    "gravewright/maps/objects.py"
   ],
   "Reset node": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
@@ -20761,6 +21192,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/directories.js"
+  ],
+  "Resource was removed during upload.": [
+    "gravewright/table/media.py"
   ],
   "Respect walls": [
     "gravewright/modules/locale_overrides/es.json",
@@ -21011,6 +21445,9 @@
     "gravewright/table/tool_messages.json",
     "gravewright/web/jinja2/gravewright_web/inside/modules.html",
     "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
+  "Revoked module version": [
+    "gravewright/modules/packages.py"
   ],
   "Reward": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
@@ -21939,6 +22376,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Scene folders support at most two nested levels.": [
+    "gravewright/maps/services.py"
+  ],
   "Scene generated. Opening the game…": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -21967,6 +22407,9 @@
   "Scene lights off": [
     "gravewright/maps/jinja2/gravewright_maps/forms.html"
   ],
+  "Scene markers changed. Refresh before editing.": [
+    "gravewright/maps/markers.py"
+  ],
   "Scene mixer": [
     "scripts/reviewed.json"
   ],
@@ -21989,6 +22432,24 @@
     "gravewright/maps/static/gravewright_maps/builder/scene-network.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Scene not found or access denied.": [
+    "gravewright/maps/services.py",
+    "gravewright/journals/types.py"
+  ],
+  "Scene not found.": [
+    "gravewright/maps/wall_training.py"
+  ],
+  "Scene object limit reached.": [
+    "gravewright/maps/torches.py",
+    "gravewright/maps/extra_objects.py",
+    "gravewright/maps/wall_training.py",
+    "gravewright/maps/objects.py",
+    "gravewright/maps/journal_pins.py",
+    "gravewright/maps/zones.py"
+  ],
+  "Scene object not found.": [
+    "gravewright/maps/objects.py"
   ],
   "Scene object selection": [
     "gravewright/maps/frontend/features/selection/ui/selection-workspace.js",
@@ -22480,6 +22941,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Select one controlled token.": [
+    "gravewright/tokens/services.py"
+  ],
   "Select one or more players.": [
     "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -22560,6 +23024,9 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Selection count must be a positive integer at position {position}": [
+    "gravewright/dice/grammar/parser.py"
   ],
   "Self": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -22976,6 +23443,9 @@
   "Sheet layout uses an unknown component.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Sheet not available.": [
+    "gravewright/actors/services.py"
   ],
   "Sheet not found.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -23568,6 +24038,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Sound not found.": [
+    "gravewright/audio/services.py"
+  ],
   "Sound radius": [
     "gravewright/maps/frontend/features/selection/ui/selection-workspace.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/selection/ui/selection-workspace.js",
@@ -23581,6 +24054,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Sound source not found.": [
+    "gravewright/audio/services.py"
+  ],
   "Sounds": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -23590,6 +24066,9 @@
   "Soundscape": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Soundscape not found.": [
+    "gravewright/audio/services.py"
   ],
   "Soundscapes": [
     "gravewright/table/tool_messages.json"
@@ -23749,6 +24228,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Standard dice expression produced a non-finite value": [
+    "gravewright/dice/grammar/runtime.py"
+  ],
   "Star field with crosses, twinkling, and a faint nebula.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -23780,6 +24262,9 @@
   "Start a campaign": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/inside_messages.json"
+  ],
+  "Start a composition before resuming.": [
+    "gravewright/audio/soundtrack.py"
   ],
   "Start a new map in the editor.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -23950,6 +24435,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Stream expired.": [
+    "gravewright/journals/services.py"
+  ],
   "Streamer": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -23965,6 +24453,16 @@
   "Streamer view is read-only. Chat and table controls are disabled.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Streamers have read-only access.": [
+    "gravewright/maps/blueprint_clocks.py",
+    "gravewright/maps/blueprint_mindmaps.py",
+    "gravewright/maps/cursors.py",
+    "gravewright/maps/blueprint_clues.py",
+    "gravewright/table/clocks.py",
+    "gravewright/table/mindmaps.py",
+    "gravewright/journals/services.py",
+    "gravewright/realtime/consumers.py"
   ],
   "Street lamps": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
@@ -24553,6 +25051,13 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "That document already exists.": [
+    "gravewright/journals/history.py"
+  ],
+  "That document is no longer in the trash.": [
+    "gravewright/journals/history.py",
+    "gravewright/journals/services.py"
+  ],
   "That document is no longer in this campaign.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -24576,6 +25081,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "That version is no longer available.": [
+    "gravewright/journals/history.py",
+    "gravewright/campaigns/preparation.py"
+  ],
   "That version uses files that were removed from this document.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -24593,6 +25102,9 @@
   ],
   "The PDF must be no larger than 10 MB.": [
     "scripts/reviewed.json"
+  ],
+  "The PDF must be no larger than {limit} MB.": [
+    "gravewright/pdf_system/system.py"
   ],
   "The PDF page count differs from the saved mapping. Check the field positions.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -24723,6 +25235,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "The board changed. Try ordering its quests again.": [
+    "gravewright/journals/types.py"
+  ],
   "The board is empty": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -24830,9 +25345,15 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The document is too large.": [
+    "gravewright/journals/services.py"
+  ],
   "The door does not fit its wall.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The drawing changed. Refresh before editing.": [
+    "gravewright/maps/drawings.py"
   ],
   "The drop action is not defined.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -24882,6 +25403,9 @@
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
+  ],
+  "The file must be no larger than 10 MB.": [
+    "gravewright/actors/views.py"
   ],
   "The filled PDF is too large to export.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -24986,6 +25510,9 @@
   "The map could not be rendered.": [
     "gravewright/table/messages.json"
   ],
+  "The map dynamic surfaces are too complex.": [
+    "gravewright/maps/builder_dynamic.py"
+  ],
   "The map exceeds the builder image pixel limit.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -25007,6 +25534,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The map has too many dynamic surfaces.": [
+    "gravewright/maps/builder_dynamic.py"
   ],
   "The map has too many floor shape points.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -25072,6 +25602,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "The measurement changed. Refresh before editing.": [
+    "gravewright/maps/markers.py"
+  ],
   "The module pack returned invalid asset metadata.": [
     "gravewright/maps/static/gravewright_maps/builder/module-assets.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -25107,6 +25640,10 @@
   "The object blueprints form a repeating chain: one element ran more than 4 times.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The object changed.": [
+    "gravewright/maps/extra_objects.py",
+    "gravewright/maps/blueprint_network.py"
   ],
   "The object changed. Close this test and refresh the scene.": [
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
@@ -25207,6 +25744,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The roll was interrupted. Submit a new roll.": [
+    "gravewright/dice/services.py"
+  ],
   "The room and its walls must fit inside the map.": [
     "gravewright/maps/static/gravewright_maps/builder/room-model.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -25279,6 +25819,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The scene environment changed. Reopen its settings and try again.": [
+    "gravewright/maps/services.py"
+  ],
   "The scene exceeds the Universal VTT composition limit.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -25291,12 +25834,18 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The scene has too many simultaneous sounds.": [
+    "gravewright/audio/services.py"
+  ],
   "The scene is no longer available.": [
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
   "The scene raster is incomplete.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The scene soundscape changed. Refresh before editing.": [
+    "gravewright/audio/services.py"
   ],
   "The scene update is not undone.": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
@@ -25316,6 +25865,9 @@
   ],
   "The selected rate of fire exceeds the weapon limit.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "The selected system requires its server extension to be enabled.": [
+    "gravewright/combat/services.py"
   ],
   "The selection cannot be changed. Check bounds, locks and door overlaps.": [
     "gravewright/maps/static/gravewright_maps/builder/productivity.js",
@@ -25483,6 +26035,9 @@
   "There are no available results in this table.": [
     "gravewright/table/tool_messages.json"
   ],
+  "There are not enough cards in this deck.": [
+    "gravewright/cards/services.py"
+  ],
   "There is already a door in this part of the wall.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -25544,6 +26099,9 @@
   "Third-person emote": [
     "gravewright/table/tool_messages.json"
   ],
+  "This Django version is not active": [
+    "gravewright/modules/server_apps.py"
+  ],
   "This ID and version are already installed with different contents.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -25604,6 +26162,12 @@
   "This behavior changed elsewhere. Reopen it before continuing.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This campaign already has {limit} session plans.": [
+    "gravewright/campaigns/preparation.py"
+  ],
+  "This campaign already has {limit} timeline events.": [
+    "gravewright/campaigns/preparation.py"
   ],
   "This campaign does not have a description yet.": [
     "gravewright/table/tool_messages.json"
@@ -25678,6 +26242,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/shortcuts.js"
+  ],
+  "This compendium requires a different system.": [
+    "gravewright/compendiums/catalog.py",
+    "gravewright/compendiums/services.py"
   ],
   "This connection already exists.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -25783,12 +26351,18 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This encounter changed. Refresh before rolling.": [
+    "gravewright/combat/initiative_batch.py"
+  ],
   "This entry changed in another window. Review the current version and try again.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "This entry code is unavailable.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "This entry no longer exists.": [
+    "gravewright/campaigns/preparation.py"
   ],
   "This erase would leave a floor fragment smaller than 0.05 cells.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -25847,9 +26421,15 @@
   "This invitation has already been answered.": [
     "gravewright/table/tool_messages.json"
   ],
+  "This journal already has 64 pages.": [
+    "gravewright/journals/services.py"
+  ],
   "This journal changed in another window. Review the current version before restoring.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This journal changed in another window. Review your draft, then try saving to replace that version.": [
+    "gravewright/journals/services.py"
   ],
   "This journal has no pages yet.": [
     "gravewright/journals/static/gravewright_journals/workspace.js",
@@ -25889,6 +26469,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This marker changed. Reopen it and try again.": [
+    "gravewright/maps/journal_pins.py"
+  ],
   "This mind map changed. Your draft is preserved. Close and reopen to review the saved version.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -25919,6 +26502,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This object changed. Reopen it and try again.": [
+    "gravewright/maps/objects.py"
+  ],
   "This object has no options in this section.": [
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -25932,6 +26518,9 @@
   "This operation is not supported by the campaign system.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This operation requires a numeric expression": [
+    "gravewright/dice/grammar/compiler.py"
   ],
   "This pack is already installed in this project.": [
     "gravewright/maps/static/gravewright_maps/builder/workspace-import.js",
@@ -25986,6 +26575,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This quest changed. Reopen it and try again.": [
+    "gravewright/journals/types.py"
+  ],
   "This region already has a sample. Remove it before relabelling.": [
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
@@ -26002,6 +26594,13 @@
   "This resource belongs to the current campaign.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This resource changed. Refresh before editing.": [
+    "gravewright/compendiums/catalog.py",
+    "gravewright/compendiums/services.py",
+    "gravewright/table/permission_services.py",
+    "gravewright/table/presentations.py",
+    "gravewright/table/domain.py"
   ],
   "This restore point is removed. The table is not affected.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26039,6 +26638,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This scene has too many markers.": [
+    "gravewright/maps/markers.py"
+  ],
   "This scene has too much fog history. Reset the fog to continue.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -26050,6 +26652,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "This sheet was changed in another window.": [
+    "gravewright/actors/services.py"
   ],
   "This sheet was changed in another window. Your changes remain here. Copy anything you want to preserve before reloading.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26101,6 +26706,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "This table has no available entries.": [
+    "gravewright/journals/types.py"
+  ],
   "This table has no entries yet.": [
     "gravewright/journals/jinja2/gravewright_journals/types.html"
   ],
@@ -26142,6 +26750,9 @@
   "This will be the first account in the system and will receive the OWNER title.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "This zone changed. Refresh before editing.": [
+    "gravewright/maps/zones.py"
   ],
   "Throne room": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26240,6 +26851,9 @@
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Title must contain 1 to 120 characters.": [
+    "gravewright/campaigns/preparation.py"
+  ],
   "Title only": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26320,10 +26934,16 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
   ],
+  "Token creation limit exceeded.": [
+    "gravewright/tokens/services.py"
+  ],
   "Token destination": [
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Token does not belong to this actor.": [
+    "gravewright/actors/services.py"
   ],
   "Token entered": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26337,6 +26957,16 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Token is not in this scene.": [
+    "gravewright/combat/services.py",
+    "gravewright/tokens/services.py"
+  ],
+  "Token is outside the map.": [
+    "gravewright/tokens/services.py"
+  ],
+  "Token is read only.": [
+    "gravewright/tokens/services.py"
+  ],
   "Token name": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26346,6 +26976,13 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "scripts/reviewed.json"
+  ],
+  "Token not available.": [
+    "gravewright/tokens/services.py"
+  ],
+  "Token not found.": [
+    "gravewright/tokens/death_markers.py",
+    "gravewright/tokens/services.py"
   ],
   "Token on scene": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26405,6 +27042,9 @@
   "Too many attempts. Wait before trying again.": [
     "gravewright/accounts/messages.json"
   ],
+  "Too many conditions.": [
+    "gravewright/tokens/services.py"
+  ],
   "Too many dynamic surface groups.": [
     "gravewright/maps/frontend/features/images/model/surface-group.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/images/model/surface-group.js"
@@ -26422,6 +27062,13 @@
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Too many rolls are in progress. Try again.": [
+    "gravewright/dice/engine.py"
+  ],
+  "Too many rolls. Please wait a moment.": [
+    "gravewright/journals/types.py",
+    "gravewright/realtime/consumers.py"
   ],
   "Tool control location": [
     "gravewright/maps/static/gravewright_maps/builder/tool-options.js"
@@ -26545,6 +27192,9 @@
   "Trail": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Trailing comma is not supported at position {position}": [
+    "gravewright/dice/grammar/parser.py"
   ],
   "Trails": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
@@ -26930,6 +27580,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Unable to read map asset: {name}.": [
+    "gravewright/maps/builder_dynamic.py",
+    "gravewright/maps/builder_render.py"
+  ],
   "Unable to sign in. Check your email and password.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -26982,6 +27636,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Unclosed parenthesized expression at position {position}": [
+    "gravewright/dice/grammar/parser.py"
+  ],
   "Undo": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -27020,6 +27677,9 @@
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Unexpected token at position {position}": [
+    "gravewright/dice/grammar/parser.py"
   ],
   "Ungroup chapter": [
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27103,6 +27763,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Unknown marketplace signing key": [
+    "gravewright/modules/packages.py"
+  ],
   "Unknown particle preset.": [
     "gravewright/maps/static/gravewright_maps/builder-catalog.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -27160,6 +27823,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Unlock the compendium before editing.": [
+    "gravewright/compendiums/services.py"
+  ],
   "Unlock the layer in the Builder before editing these elements.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27214,6 +27880,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Unsupported compendium entry.": [
+    "gravewright/compendiums/services.py"
   ],
   "Unsupported file. Send an image (JPEG/PNG/WebP) or a PDF.": [
     "gravewright/table/tool_messages.json"
@@ -27593,6 +28262,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Use a name with 1 to {limit} characters.": [
+    "gravewright/maps/services.py",
+    "gravewright/maps/element_names.py"
+  ],
   "Use a new request identifier for a different operation.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27625,6 +28298,9 @@
   "Use a valid URL or a PNG, JPEG, or WebP image up to 5 MB.": [
     "gravewright/accounts/messages.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Use a valid calendar date.": [
+    "gravewright/campaigns/preparation.py"
   ],
   "Use a variable or signal name with 1 to 64 ASCII characters.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -27772,18 +28448,38 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Use up to 16 prerequisite quests.": [
+    "gravewright/journals/types.py"
+  ],
+  "Use up to 32 assigned characters.": [
+    "gravewright/journals/types.py"
+  ],
   "Use up to 32 map layers.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Use up to 500 drawings.": [
+    "gravewright/maps/drawings.py"
   ],
   "Use up to 512 resource references per document.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Use up to 64 entries.": [
+    "gravewright/journals/types.py"
+  ],
   "Use up to 8 chapter levels.": [
     "gravewright/journals/static/gravewright_journals/journal-structure.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Use up to {limit} session steps.": [
+    "gravewright/maps/builder_services.py",
+    "gravewright/maps/drawings.py",
+    "gravewright/journals/services.py",
+    "gravewright/journals/links.py",
+    "gravewright/journals/types.py",
+    "gravewright/campaigns/preparation.py"
   ],
   "Use y/n.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27960,6 +28656,11 @@
   ],
   "Version {version}": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Version {version} is installed. Remove it before installing {target}.": [
+    "gravewright/maps/blueprints.py",
+    "gravewright/modules/lifecycle.py",
+    "gravewright/maps/dungeons/recipe.py"
   ],
   "Vestry": [
     "gravewright/modules/locale_overrides/es.json",
@@ -28700,6 +29401,15 @@
   ],
   "You do not belong to this campaign.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "You do not control this card.": [
+    "gravewright/cards/services.py"
+  ],
+  "You do not control this drawing.": [
+    "gravewright/maps/drawings.py"
+  ],
+  "You do not control this marker.": [
+    "gravewright/maps/markers.py"
   ],
   "You do not have access to this actor.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -29953,6 +30663,9 @@
   "{name} is ready.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "{name} requires a table using the system {system}.": [
+    "gravewright"
   ],
   "{rooms} rooms do not fit in a {columns} × {rows} map. Use fewer rooms or a larger map.": [
     "gravewright/modules/locale_overrides/es.json",
