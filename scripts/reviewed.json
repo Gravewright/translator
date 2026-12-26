@@ -13555,6 +13555,10 @@
     "Nenhum nó conectado foi executado.",
     "No se ejecutó ningún nodo conectado."
   ],
+  "No connection to GitHub.": [
+    "Sem conexão com o GitHub.",
+    "Sin conexión con GitHub."
+  ],
   "No content packages are active for this table.": [
     "Nenhum pacote de conteúdo está ativo para esta mesa.",
     "No hay paquetes de contenido activos para esta tabla."

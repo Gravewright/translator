@@ -16383,6 +16383,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "No connection to GitHub.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "No content packages are active for this table.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"

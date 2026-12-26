@@ -2,7 +2,7 @@
 
 ## 0.1.8
 
-- 367 novas entradas por idioma, totalizando 6.445.
+- 368 novas entradas por idioma, totalizando 6.446.
 - Textos que o Gravewright VTT até a 0.4.5 traduzia por conta própria: instalação
   de pacotes, privacidade, temas, atualizações, iluminação da cena e controles de
   tokens. O VTT passa a trazer só inglês; os demais idiomas vêm de pacotes.
