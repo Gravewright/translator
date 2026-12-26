@@ -943,6 +943,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Add entry": [
+    "gravewright/journals/jinja2/gravewright_journals/types.html"
+  ],
   "Add field": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -4694,6 +4697,9 @@
   "Choose how panels and tools are arranged on screen.": [
     "gravewright/table/tool_messages.json"
   ],
+  "Choose image": [
+    "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
+  ],
   "Choose on or off.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -4937,6 +4943,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Clear lights": [
+    "gravewright/maps/jinja2/gravewright_maps/lighting.html"
   ],
   "Clear live image": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
@@ -16500,6 +16509,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "No journals in this table.": [
+    "gravewright/journals/jinja2/gravewright_journals/workspace.html"
+  ],
   "No layers yet. Create a named layer to start building.": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -21121,6 +21133,9 @@
   "Reset password": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Reset results": [
+    "gravewright/journals/jinja2/gravewright_journals/types.html"
   ],
   "Reset test": [
     "gravewright/maps/static/gravewright_maps/builder/player-test.js",
@@ -29599,6 +29614,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Zoom (Z)": [
+    "gravewright/maps/jinja2/gravewright_maps/builder.html"
   ],
   "Zoom (Z) · Click zooms in; Alt-click, Shift-click or right-click zooms out.": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",

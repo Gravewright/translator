@@ -847,6 +847,10 @@
     "Adicionar encontro",
     "Añadir encuentro"
   ],
+  "Add entry": [
+    "Adicionar entrada",
+    "Añadir entrada"
+  ],
   "Add field": [
     "Adicionar campo",
     "Añadir campo"
@@ -3887,6 +3891,10 @@
     "Escolha como painéis e ferramentas são dispostos na tela.",
     "Elija cómo se organizan los paneles y las herramientas en pantalla."
   ],
+  "Choose image": [
+    "Escolher imagem",
+    "Elegir imagen"
+  ],
   "Choose on or off.": [
     "Escolha ligado ou desligado.",
     "Elige activado o desactivado."
@@ -4102,6 +4110,10 @@
   "Clear layer": [
     "Limpar camada",
     "Limpiar capa"
+  ],
+  "Clear lights": [
+    "Limpar luzes",
+    "Borrar luces"
   ],
   "Clear live image": [
     "Limpar imagem ativa",
@@ -13647,6 +13659,10 @@
     "Nenhum diário criado ainda.",
     "Aún no se ha creado ningún diario."
   ],
+  "No journals in this table.": [
+    "Nenhum diário nesta mesa.",
+    "No hay diarios en esta mesa."
+  ],
   "No layers yet. Create a named layer to start building.": [
     "Ainda não há camadas. Crie uma camada com nome para começar a montar o mapa.",
     "Aún no hay capas. Crea una capa con nombre para empezar a montar el mapa."
@@ -17502,6 +17518,10 @@
   "Reset password": [
     "Redefinir senha",
     "Restablecer contraseña"
+  ],
+  "Reset results": [
+    "Reiniciar resultados",
+    "Restablecer resultados"
   ],
   "Reset test": [
     "Reiniciar teste",
@@ -24854,6 +24874,10 @@
   "Zoom": [
     "Zoom",
     "Zoom"
+  ],
+  "Zoom (Z)": [
+    "Zoom (Z)",
+    "Zoom (Z)"
   ],
   "Zoom (Z) · Click zooms in; Alt-click, Shift-click or right-click zooms out.": [
     "Zoom (Z) · Clique aproxima; Alt+clique, Shift+clique ou botão direito afasta.",

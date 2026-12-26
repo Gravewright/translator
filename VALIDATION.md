@@ -2,21 +2,18 @@
 
 ## 0.1.8 — local release candidate validation, 2026-12-26
 
-- All 10 authoring tests passed, including byte-identical builds, matching
+- All 11 authoring tests passed, including byte-identical builds, matching
   versions, complete reviewed entries and placeholders.
-- All three catalogs contain 6,409 matching keys, 331 more than 0.1.7. Seven
-  existing translations changed. Historical keys remain available.
+- All three catalogs contain 6,415 matching keys, 337 more than 0.1.7. The
+  review changed 295 existing Spanish translations and seven others. Historical keys remain available.
 - The host's `scripts/audit_translations.py` reported zero catalog errors and
   zero missing explicit translation calls against the prepared VTT source.
 - `tests/browser_catalogs.py` passed in English, Brazilian Portuguese and Spanish
-  with the candidate ZIP on a host copy whose own language overrides were empty.
-- Known limitation: the host tries message patterns in catalog order. The notice
-  "Version {version} is installed. Remove it before installing {target}." matches
-  the shorter "Version {version}" first and appears partly in English.
-- VTT 0.4.5 and earlier apply their own copy over this package, so the seven
+  with the candidate ZIP on the prepared VTT, which ships only English.
+- VTT 0.4.5 and earlier apply their own copy over this package, so the
   changed translations appear only once the host stops shipping that copy.
 - Local ZIP SHA-256:
-  `c76b31e43e5eb08b169f43228291201d76ab3472e20c2061bfb4dea76e5dccd8`.
+  `cc7c0439f753934aeda0b78b31d658d57d3f2ea5c89b7737f77b0d7c262f1d40`.
 
 ## 0.1.7 — release validation, 2026-12-20
 
