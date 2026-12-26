@@ -1,15 +1,15 @@
 # Validation
 
-## 0.1.8 — local release candidate validation, 2026-12-26
+## 0.1.8 — release validation, 2026-12-26
 
 - All 11 authoring tests passed, including byte-identical builds, matching
   versions, complete reviewed entries and placeholders.
 - All three catalogs contain 6,446 matching keys, 368 more than 0.1.7. The
   review changed 295 existing Spanish translations and seven others. Historical keys remain available.
 - The host's `scripts/audit_translations.py` reported zero catalog errors and
-  zero missing explicit translation calls against the prepared VTT source.
+  zero missing explicit translation calls against the final VTT 0.4.6 source.
 - `tests/browser_catalogs.py` passed in English, Brazilian Portuguese and Spanish
-  with the candidate ZIP on the prepared VTT, which ships only English.
+  with the candidate ZIP on the final VTT 0.4.6 source, which ships only English.
 - VTT 0.4.5 and earlier apply their own copy over this package, so the
   changed translations appear only once the host stops shipping that copy.
 - Local ZIP SHA-256:
