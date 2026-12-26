@@ -28,6 +28,14 @@ class ExtractionTests(unittest.TestCase):
             for key in ('Prepared {count} steps', 'Page {0} of {1}', 'Preparing PDF page {0} of {1}…'):
                 self.assertEqual(result[key], ['gravewright/maps/strings.js'])
 
+    def test_template_expressions_keep_their_translated_text(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'gravewright/web/page.html'
+            path.parent.mkdir(parents=True)
+            path.write_text("""<h2>{{ tr('Installed packages') if kind else tr("Search systems") }}</h2>""", encoding='utf-8')
+            self.assertEqual(set(inventory(root)), {'Installed packages', 'Search systems'})
+
     def test_dependency_and_test_text_are_excluded(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

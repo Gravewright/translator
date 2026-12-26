@@ -447,6 +447,10 @@
     "Acesse suas mesas, fichas, cenas e campanhas.",
     "Acceda a sus mesas, sábanas, escenas y campañas."
   ],
+  "Account and security": [
+    "Conta e segurança",
+    "Cuenta y seguridad"
+  ],
   "Accounts": [
     "Contas",
     "Cuentas"
@@ -474,6 +478,10 @@
   "Action not found in this ruleset.": [
     "Ação não encontrada neste sistema de regras.",
     "Acción no encontrada en este reglamento."
+  ],
+  "Action, package or details…": [
+    "Ação, pacote ou detalhes…",
+    "Acción, paquete o detalles…"
   ],
   "Actions": [
     "Ações",
@@ -911,6 +919,10 @@
     "Adicionar aos favoritos: {name}",
     "Añadir a favoritos: {name}"
   ],
+  "Add to initiative": [
+    "Adicionar à iniciativa",
+    "Añadir a la iniciativa"
+  ],
   "Add to scene": [
     "Adicionar à cena",
     "Añadir a la escena"
@@ -986,6 +998,10 @@
   "Adding deck to the table…": [
     "Adicionando baralho à mesa…",
     "Añadiendo mazo a la mesa…"
+  ],
+  "Additional policy information": [
+    "Informações adicionais da política",
+    "Información adicional de la política"
   ],
   "Adjust resource": [
     "Ajustar recurso",
@@ -1327,6 +1343,10 @@
     "Permite a passagem de visão e luz; bloqueia tokens e atenua o som.",
     "Permite el paso de visión y luz; bloquea fichas y atenúa el sonido."
   ],
+  "Already drawn": [
+    "Sorteada",
+    "Ya extraída"
+  ],
   "Already used": [
     "Já utilizado",
     "Ya utilizado"
@@ -1366,6 +1386,10 @@
   "Ambient audio": [
     "Áudio ambiente",
     "Audio ambiental"
+  ],
+  "Amethyst": [
+    "Ametista",
+    "Amatista"
   ],
   "Amount": [
     "Quantidade",
@@ -1502,6 +1526,10 @@
   "Appearance in this state": [
     "Aparência neste estado",
     "Apariencia en este estado"
+  ],
+  "Applicable laws and regions": [
+    "Leis e regiões aplicáveis",
+    "Leyes y regiones aplicables"
   ],
   "Application name": [
     "Nome do aplicativo",
@@ -1914,6 +1942,10 @@
   "Available quantity: 1–{max} for this map size.": [
     "Quantidade disponível: de 1 a {max} para este tamanho de mapa.",
     "Cantidad disponible: de 1 a {max} para este tamaño de mapa."
+  ],
+  "Available themes": [
+    "Temas disponíveis",
+    "Temas disponibles"
   ],
   "Available version": [
     "Versão disponível",
@@ -2334,6 +2366,10 @@
   "Broadcast": [
     "Cena ativa da mesa",
     "Transmisión"
+  ],
+  "Broken skull": [
+    "Caveira quebrada",
+    "Calavera rota"
   ],
   "Broken walls and rubble": [
     "Paredes quebradas e entulho",
@@ -2759,6 +2795,10 @@
     "Catacumbas",
     "Catacumbas"
   ],
+  "Categories": [
+    "Categorias",
+    "Categorías"
+  ],
   "Category": [
     "Categoria",
     "Categoría"
@@ -2983,6 +3023,10 @@
     "Personagens",
     "Personajes"
   ],
+  "Charcoal and gold": [
+    "Carvão e dourado",
+    "Carbón y dorado"
+  ],
   "Chat": [
     "Chat",
     "Chat"
@@ -3013,7 +3057,7 @@
   ],
   "Check for updates": [
     "Verificar atualizações",
-    "Comprobación de las actualizaciones"
+    "Buscar actualizaciones"
   ],
   "Check for updates to load published releases.": [
     "Busque atualizações para carregar as versões publicadas.",
@@ -3354,6 +3398,10 @@
   "Choose a progress clue from this campaign and scene.": [
     "Escolha uma pista de progresso desta campanha e cena.",
     "Elige una pista de progreso de esta campaña y escena."
+  ],
+  "Choose a project icon or an asset from this campaign.": [
+    "Escolha um ícone do projeto ou um asset desta campanha.",
+    "Elige un icono del proyecto o un recurso de esta campaña."
   ],
   "Choose a quest": [
     "Escolher missão",
@@ -3711,6 +3759,10 @@
     "Escolha o caso que corresponde ao valor ou continue pelo caminho Padrão.",
     "Elige el caso que coincide con el valor o continúa por la ruta Predeterminado."
   ],
+  "Choose one of the available marks.": [
+    "Escolha uma das marcas disponíveis.",
+    "Elige una de las marcas disponibles."
+  ],
   "Choose one of the listed assistants.": [
     "Escolha um dos assistentes da lista.",
     "Elige uno de los asistentes de la lista."
@@ -3730,6 +3782,10 @@
   "Choose the Prim or Kruskal maze algorithm.": [
     "Escolha o algoritmo de labirinto Prim ou Kruskal.",
     "Elige el algoritmo de laberinto Prim o Kruskal."
+  ],
+  "Choose the colors of your interface. Changes apply immediately and are saved in this browser.": [
+    "Escolha as cores da interface. As mudanças são imediatas e ficam salvas neste navegador.",
+    "Elige los colores de la interfaz. Los cambios se aplican al instante y se guardan en este navegador."
   ],
   "Choose the default access and exceptions for each player.": [
     "Defina o acesso padrão e as exceções para cada jogador.",
@@ -3830,6 +3886,10 @@
   "Classic Mode": [
     "Modo clássico",
     "Modo clásico"
+  ],
+  "Classic theme": [
+    "Clássico",
+    "Clásico"
   ],
   "Classification": [
     "Classificação",
@@ -4651,6 +4711,10 @@
     "Conexões",
     "Conexiones"
   ],
+  "Consent, performance of a contract and legitimate interest, as applicable.": [
+    "Consentimento, execução de contrato e legítimo interesse, conforme aplicável.",
+    "Consentimiento, ejecución de un contrato e interés legítimo, según corresponda."
+  ],
   "Constant": [
     "Constante",
     "Constante"
@@ -4767,6 +4831,10 @@
     "Controla a resolução, os efeitos, a taxa de animação e o uso da memória nesse dispositivo.",
     "Controla la resolución, los efectos, la velocidad de animación y el uso de memoria en este dispositivo."
   ],
+  "Cookies and browser storage": [
+    "Cookies e armazenamento no navegador",
+    "Cookies y almacenamiento del navegador"
+  ],
   "Cooldown": [
     "Recarga",
     "Enfriamiento"
@@ -4871,6 +4939,10 @@
     "Não foi possível calcular este campo do PDF. Verifique a fórmula e os valores numéricos.",
     "No se pudo calcular este campo del PDF. Revisa su fórmula y sus valores numéricos."
   ],
+  "Could not calculate what players see. They receive only their own tokens.": [
+    "Não foi possível calcular o que os jogadores veem. Eles recebem só os próprios tokens.",
+    "No se pudo calcular lo que ven los jugadores. Solo reciben sus propias fichas."
+  ],
   "Could not change handout access.": [
     "Não foi possível alterar o acesso ao material compartilhado.",
     "No se pudo cambiar el acceso a la entrega."
@@ -4878,6 +4950,10 @@
   "Could not change the card. Refreshing the scene…": [
     "Não foi possível alterar a carta. Atualizando a cena…",
     "No se pudo cambiar la carta. Actualizando la escena…"
+  ],
+  "Could not change the death marker.": [
+    "Não foi possível alterar o marcador de morte.",
+    "No se pudo cambiar el marcador de muerte."
   ],
   "Could not change the language. Please try again.": [
     "Não foi possível alterar o idioma. Tente novamente.",
@@ -5351,6 +5427,10 @@
     "Prévia da imagem de capa",
     "Vista previa de la imagen de cubierta"
   ],
+  "Cracked skull": [
+    "Caveira rachada",
+    "Calavera agrietada"
+  ],
   "Crates": [
     "Caixotes",
     "Cajas"
@@ -5603,6 +5683,14 @@
     "Halo carmesim com pontas radiais, gotas e pulsação agressiva.",
     "Halo carmesí con púas radiales, gotas y un pulso agresivo."
   ],
+  "Cross mark": [
+    "Marca de X",
+    "Marca de X"
+  ],
+  "Crossed bones": [
+    "Ossos cruzados",
+    "Huesos cruzados"
+  ],
   "Crossing wave caustics with small concentric ripples.": [
     "Reflexos luminosos de ondas que se cruzam, com pequenas ondulações concêntricas.",
     "Cáusticas de ondas cruzadas con pequeñas ondas concéntricas."
@@ -5723,6 +5811,10 @@
     "Fogo escuro entremeado de carvão e brasas vermelhas.",
     "Fuego oscuro atravesado por carbón y brasas rojas."
   ],
+  "Dark green and sage": [
+    "Verde escuro e sálvia",
+    "Verde oscuro y salvia"
+  ],
   "Dark plates separated by moving incandescent veins.": [
     "Placas escuras separadas por veios incandescentes em movimento.",
     "Placas oscuras separadas por venas incandescentes en movimiento."
@@ -5737,7 +5829,15 @@
   ],
   "Data controller": [
     "Controlador de dados",
-    "Controlador de datos"
+    "Responsable del tratamiento"
+  ],
+  "Data is kept for as long as needed to operate the service and comply with legal obligations.": [
+    "Os dados são mantidos pelo tempo necessário para operar o serviço e cumprir obrigações legais.",
+    "Los datos se conservan durante el tiempo necesario para operar el servicio y cumplir las obligaciones legales."
+  ],
+  "Data protection officer / privacy contact": [
+    "Encarregado / contato de privacidade",
+    "Delegado / contacto de privacidad"
   ],
   "Data retention": [
     "Retenção de dados",
@@ -5746,6 +5846,10 @@
   "Data subject rights": [
     "Direitos do titular dos dados",
     "Derechos del interesado"
+  ],
+  "Data subjects may request access, correction, portability, withdrawal of consent and deletion of their data.": [
+    "O titular pode solicitar acesso, correção, portabilidade, revogação de consentimento e exclusão de dados.",
+    "La persona titular puede solicitar acceso, rectificación, portabilidad, retirada del consentimiento y eliminación de sus datos."
   ],
   "Database counts and recent administrative operations for this host.": [
     "Contagens de banco de dados e operações administrativas recentes para esse host.",
@@ -5774,6 +5878,18 @@
   "Deactivated": [
     "Desativada",
     "Desactivada"
+  ],
+  "Dead": [
+    "Morto",
+    "Muerto"
+  ],
+  "Death marker": [
+    "Marcador de morte",
+    "Marcador de muerte"
+  ],
+  "Death marker image unavailable.": [
+    "Imagem da marca de morte indisponível.",
+    "Imagen de la marca de muerte no disponible."
   ],
   "Deck": [
     "Baralho",
@@ -5854,6 +5970,10 @@
   "Decrease quantity": [
     "Diminuir quantidade",
     "Disminuir cantidad"
+  ],
+  "Deep blue and cyan": [
+    "Azul profundo e ciano",
+    "Azul profundo y cian"
   ],
   "Deep water": [
     "Água profunda",
@@ -6203,6 +6323,10 @@
     "Densidade",
     "Densidad"
   ],
+  "Describe actual practices and the laws applicable to your operation. This form does not certify legal compliance.": [
+    "Descreva as práticas reais e as leis aplicáveis à sua operação. Este formulário não certifica conformidade legal.",
+    "Describe las prácticas reales y las leyes aplicables a tu operación. Este formulario no certifica el cumplimiento legal."
+  ],
   "Describe an action": [
     "Descrever uma ação",
     "Describir una acción"
@@ -6270,6 +6394,10 @@
   "Detailed action logging": [
     "Registro detalhado de ações",
     "Registro detallado de acciones"
+  ],
+  "Details": [
+    "Detalhes",
+    "Detalles"
   ],
   "Detect walls": [
     "Detectar paredes",
@@ -7487,6 +7615,10 @@
     "Informe dimensões válidas para calcular a capacidade.",
     "Introduce dimensiones válidas para calcular la capacidad."
   ],
+  "Enter your current password to change your email or password.": [
+    "Informe a senha atual para alterar o e-mail ou a senha.",
+    "Introduce tu contraseña actual para cambiar el correo o la contraseña."
+  ],
   "Enter your email to receive password reset instructions.": [
     "Digite seu e-mail para receber instruções de redefinição de senha.",
     "Introduzca su correo electrónico para recibir instrucciones de restablecimiento de contraseña."
@@ -8223,6 +8355,10 @@
     "Cor da pasta",
     "Color de la carpeta"
   ],
+  "Folder configured in .env": [
+    "Pasta configurada no .env",
+    "Carpeta configurada en .env"
+  ],
   "Folder name": [
     "Nome da pasta",
     "Nombre de carpeta"
@@ -8323,6 +8459,10 @@
     "Do computador",
     "Desde el ordenador"
   ],
+  "From the internet, use a tunnel or a reverse proxy, which also provide HTTPS. Pages and connections must come from the same address they were opened at.": [
+    "Pela internet, use um túnel ou um proxy reverso, que também dão HTTPS. Páginas e conexões precisam vir do mesmo endereço em que foram abertas.",
+    "Desde internet, usa un túnel o un proxy inverso, que también dan HTTPS. Las páginas y conexiones deben venir de la misma dirección en que se abrieron."
+  ],
   "Front": [
     "Frente",
     "Anverso"
@@ -8352,7 +8492,7 @@
     "Vista completa"
   ],
   "Full vision": [
-    "Visão completa",
+    "Visão livre",
     "Visión completa"
   ],
   "Fungal": [
@@ -8871,6 +9011,10 @@
     "Mão",
     "Mano"
   ],
+  "Hand-drawn skull": [
+    "Caveira desenhada à mão",
+    "Calavera dibujada a mano"
+  ],
   "Handout": [
     "Material compartilhado",
     "Material compartido"
@@ -9039,6 +9183,10 @@
     "Esconde o que está por trás disso, mas permite a passagem de tokens.",
     "Oculta lo que hay detrás, pero permite que las fichas pasen."
   ],
+  "Hides what is behind it. Players can pass only after it is revealed to them.": [
+    "Oculta o que está atrás dela. Os jogadores só atravessam depois que ela for revelada a eles.",
+    "Oculta lo que hay detrás. Los jugadores solo pueden pasar después de que se les revele."
+  ],
   "Hiding artwork does not change movement, vision, light or sound barriers.": [
     "Ocultar a imagem não muda as barreiras de movimento, visão, luz ou som.",
     "Ocultar la imagen no cambia las barreras de movimiento, visión, luz o sonido."
@@ -9094,6 +9242,10 @@
   "How do you want to remove it?": [
     "Como você quer removê-lo?",
     "¿Cómo quieres quitarlo?"
+  ],
+  "How players connect": [
+    "Como os jogadores se conectam",
+    "Cómo se conectan los jugadores"
   ],
   "How to write formulas": [
     "Como escrever fórmulas",
@@ -9331,6 +9483,10 @@
     "Data no mundo",
     "Fecha en el mundo"
   ],
+  "Inactive entry": [
+    "Inativa",
+    "Inactiva"
+  ],
   "Include": [
     "Incluir",
     "Incluir"
@@ -9471,9 +9627,17 @@
     "Instalar marketplace padrão",
     "Instalar marketplace predeterminado"
   ],
+  "Install from ZIP": [
+    "Instalar de ZIP",
+    "Instalar desde ZIP"
+  ],
   "Install included packs": [
     "Instalar pacotes incluídos",
     "Instalar paquetes incluidos"
+  ],
+  "Install module": [
+    "Instalar módulo",
+    "Instalar módulo"
   ],
   "Install module packs": [
     "Instalar pacotes de módulos",
@@ -9487,9 +9651,17 @@
     "Instalar pacote selecionado",
     "Instalar paquete seleccionado"
   ],
+  "Install system": [
+    "Instalar sistema",
+    "Instalar sistema"
+  ],
   "Install the default Gravewright Marketplace? [y/N]: ": [
     "Instalar o Gravewright Marketplace padrão? [s/N]: ",
     "¿Instalar el Marketplace predeterminado de Gravewright? [y/N]: "
+  ],
+  "Install update": [
+    "Instalar atualização",
+    "Instalar actualización"
   ],
   "Installation": [
     "Instalação",
@@ -9546,6 +9718,10 @@
   "Installed package changed": [
     "O pacote instalado foi alterado",
     "El paquete instalado ha cambiado"
+  ],
+  "Installed packages": [
+    "Instalados",
+    "Instalados"
   ],
   "Installed version": [
     "Versão instalada",
@@ -9634,6 +9810,10 @@
   "Interface replacements": [
     "Substituições de interface",
     "Sustitución de interfaces"
+  ],
+  "International transfers": [
+    "Transferências internacionais",
+    "Transferencias internacionales"
   ],
   "Invalid Empty Object.": [
     "Objeto vazio inválido.",
@@ -10675,6 +10855,10 @@
     "Kanban",
     "Kanban"
   ],
+  "Keep a copy of the previous version": [
+    "Manter uma cópia da versão anterior",
+    "Conservar una copia de la versión anterior"
+  ],
   "Keep channels synchronized": [
     "Manter canais sincronizados",
     "Mantenga los canales sincronizados"
@@ -10730,6 +10914,10 @@
   "Keep this window open. Press Ctrl+C to stop the Runner.": [
     "Mantenha esta janela aberta. Pressione Ctrl+C para encerrar o Runner.",
     "Mantén esta ventana abierta. Pulsa Ctrl+C para detener Runner."
+  ],
+  "Keep unseen tokens on the server": [
+    "Manter no servidor os tokens que o jogador não vê",
+    "Mantener en el servidor las fichas que el jugador no ve"
   ],
   "Keyboard shortcuts": [
     "Atalhos do teclado",
@@ -10915,6 +11103,10 @@
     "Fluxo de compatibilidade com versões antigas. Prefira códigos de entrada para novos jogadores.",
     "Flujo de compatibilidad legado. Prefiere un código de entrada para nuevos jugadores."
   ],
+  "Legal bases for each purpose": [
+    "Bases legais para cada finalidade",
+    "Bases jurídicas para cada finalidad"
+  ],
   "Legal basis": [
     "Base jurídica",
     "Fundamento jurídico"
@@ -11090,6 +11282,10 @@
   "Lines marked − exist only in the earlier version; lines marked + exist only in the current document.": [
     "Linhas marcadas com − existem só na versão anterior; linhas marcadas com + existem só no documento atual.",
     "Las líneas marcadas con − solo existen en la versión anterior; las marcadas con + solo existen en el documento actual."
+  ],
+  "Lines you can delete from .env": [
+    "Linhas que você pode apagar do .env",
+    "Líneas que puedes borrar del .env"
   ],
   "Link": [
     "Vincular",
@@ -11702,6 +11898,10 @@
   "Mark a single cell of similar size at each step.": [
     "Marque uma célula de tamanho semelhante em cada etapa.",
     "Marcar una sola celda de tamaño similar en cada paso."
+  ],
+  "Mark as dead": [
+    "Marcar como morto",
+    "Marcar como muerto"
   ],
   "Mark as defeated": [
     "Marcar como derrotado",
@@ -12408,7 +12608,7 @@
     "NFD"
   ],
   "NPC": [
-    "PNJ",
+    "NPC",
     "PNJ"
   ],
   "NaN": [
@@ -12438,6 +12638,10 @@
   "Narrow blue jet with a white core and fast oscillation.": [
     "Jato azul estreito com núcleo branco e oscilação rápida.",
     "Chorro azul estrecho con núcleo blanco y oscilación rápida."
+  ],
+  "Narrow skull": [
+    "Caveira estreita",
+    "Calavera estrecha"
   ],
   "Narrower, straighter tunnels with mining props.": [
     "Túneis mais estreitos e retos, com objetos de mineração.",
@@ -12666,6 +12870,10 @@
   "New topic": [
     "Novo tópico",
     "Nuevo tema"
+  ],
+  "New version available": [
+    "Nova versão disponível",
+    "Nueva versión disponible"
   ],
   "Newer than this channel": [
     "Mais recente que este canal",
@@ -13087,6 +13295,10 @@
     "Nenhum mapa mental disponível.",
     "No hay mapas mentales disponibles."
   ],
+  "No network address was found on this computer.": [
+    "Nenhum endereço de rede foi encontrado neste computador.",
+    "No se encontró ninguna dirección de red en este equipo."
+  ],
   "No newer release is available in your channel.": [
     "Não há uma versão mais recente disponível no seu canal.",
     "No hay una versión más reciente disponible en tu canal."
@@ -13202,6 +13414,10 @@
   "No registered user was found with this email.": [
     "Nenhum usuário registrado foi encontrado neste e-mail.",
     "No se encontró ningún usuario registrado con este email."
+  ],
+  "No release notes are available for this version.": [
+    "Não há notas disponíveis para esta versão.",
+    "No hay notas disponibles para esta versión."
   ],
   "No release notes.": [
     "Sem notas de versão.",
@@ -13378,6 +13594,10 @@
   "Not evaluated. Reserve another map and mark at least two samples of each class.": [
     "Ainda não avaliado. Reserve outro mapa e marque pelo menos duas amostras de cada classe.",
     "Sin evaluar. Reserva otro mapa y marca al menos dos muestras de cada clase."
+  ],
+  "Not installed": [
+    "Não instalados",
+    "No instalados"
   ],
   "Not ready": [
     "Ainda não estou pronto",
@@ -13591,6 +13811,10 @@
     "Ocupada executa quando o primeiro token entra. Vazia executa quando o último sai.",
     "Ocupada se ejecuta cuando entra el primer token. Vacía se ejecuta cuando sale el último."
   ],
+  "Ocean": [
+    "Oceano",
+    "Océano"
+  ],
   "Ocean Abyss": [
     "Abismo oceânico",
     "Abismo oceánico"
@@ -13602,6 +13826,10 @@
   "Off": [
     "Desativado",
     "Desactivado"
+  ],
+  "Official references": [
+    "Referências oficiais",
+    "Referencias oficiales"
   ],
   "Offline": [
     "Desconectado",
@@ -13779,6 +14007,10 @@
     "Apenas regiões de presença podem ter um Blueprint.",
     "Solo las regiones de presencia pueden tener un Blueprint."
   ],
+  "Only the GM can change death markers.": [
+    "Só o mestre pode alterar marcadores de morte.",
+    "Solo el GM puede cambiar los marcadores de muerte."
+  ],
   "Only the GM can change the combat.": [
     "Somente o mestre pode mudar o combate.",
     "Sólo el GM puede cambiar el combate."
@@ -13874,6 +14106,10 @@
   "Only the GM can update PDF document metadata.": [
     "Somente o mestre pode atualizar os metadados do documento PDF.",
     "Solo el GM puede actualizar los metadatos del documento PDF."
+  ],
+  "Only the GM sees the result.": [
+    "Só o mestre vê o resultado.",
+    "Solo el director de juego ve el resultado."
   ],
   "Only the base floor is required. Uncheck any other feature to leave it out.": [
     "Somente o piso básico é obrigatório. Desmarque qualquer outro elemento para removê-lo.",
@@ -14250,6 +14486,10 @@
   "Outline width": [
     "Espessura do contorno",
     "Grosor del contorno"
+  ],
+  "Outlined skull": [
+    "Caveira em contorno",
+    "Calavera en contorno"
   ],
   "Overgrown": [
     "Tomadas pelo mato",
@@ -14695,6 +14935,10 @@
     "Penumbra, brilho colorido, chamas animadas e filtros. Pesado.",
     "Penumbra, brillo de colores, llama animada y filtros. Pesado."
   ],
+  "Per page": [
+    "Por página",
+    "Por página"
+  ],
   "Per-light UVTT shadow settings are not supported.": [
     "Configurações de sombra por luz UVTT não são compatíveis.",
     "No se admiten los ajustes de sombra de cada luz UVTT."
@@ -14730,6 +14974,10 @@
   "Persistent node preview": [
     "Prévia dos nós persistentes",
     "Vista previa de nodos persistentes"
+  ],
+  "Personal data collected": [
+    "Dados pessoais coletados",
+    "Datos personales recopilados"
   ],
   "Pews": [
     "Bancos de igreja",
@@ -15239,6 +15487,10 @@
     "Jogadores podem trancar ou destrancar",
     "Los jugadores pueden bloquear o desbloquear"
   ],
+  "Players on this network can open:": [
+    "Jogadores nesta rede podem abrir:",
+    "Los jugadores de esta red pueden abrir:"
+  ],
   "Players only see what their tokens and lights reach. Walls block vision.": [
     "Os jogadores veem apenas o que seus tokens e luzes alcançam. As paredes bloqueiam a visão.",
     "Los jugadores solo ven lo que alcanzan sus fichas y luces. Las paredes bloquean la visión."
@@ -15246,6 +15498,10 @@
   "Players only see what tokens and lights reach. Walls block sight.": [
     "Os jogadores veem apenas o que está ao alcance dos tokens e das luzes. Paredes bloqueiam a visão.",
     "Los jugadores sólo ven qué tokens y luces alcanzan."
+  ],
+  "Players receive tokens they cannot see: the protection is off in Settings.": [
+    "Os jogadores recebem tokens que não veem: a proteção está desligada nas Configurações.",
+    "Los jugadores reciben fichas que no ven: la protección está desactivada en Ajustes."
   ],
   "Players see the clue only when every step is complete and its visibility allows players. GM notes always stay private.": [
     "Jogadores veem a pista somente quando todas as etapas estão completas e a visibilidade permite. As notas do mestre ficam sempre privadas.",
@@ -15287,6 +15543,10 @@
     "Aguarde…",
     "Por favor, espera..."
   ],
+  "Plum and lavender": [
+    "Ameixa e lavanda",
+    "Ciruela y lavanda"
+  ],
   "Plus": [
     "Plus",
     "Más"
@@ -15301,7 +15561,7 @@
   ],
   "Policy title": [
     "Título da política",
-    "Título normativo"
+    "Título de la política"
   ],
   "Polygon": [
     "Polígono",
@@ -15623,6 +15883,10 @@
     "Política de privacidade",
     "Política de privacidad"
   ],
+  "Privacy contact email": [
+    "E-mail de contato para privacidade",
+    "Correo de contacto de privacidad"
+  ],
   "Privacy policy saved.": [
     "Política de privacidade salva.",
     "Política de privacidad guardada."
@@ -15803,6 +16067,10 @@
     "Miasma roxo",
     "Miasma púrpura"
   ],
+  "Purposes of processing": [
+    "Finalidades do tratamento",
+    "Finalidades del tratamiento"
+  ],
   "PushPin": [
     "PushPin",
     "PushPin"
@@ -15894,6 +16162,10 @@
   "Queue a named signal for an element or matching listeners in this scene.": [
     "Envie um sinal nomeado a um elemento ou aos receptores desta cena.",
     "Envía una señal con nombre a un elemento o a los receptores de esta escena."
+  ],
+  "Quick controls": [
+    "Controles rápidos",
+    "Controles rápidos"
   ],
   "Quote": [
     "Citação",
@@ -16091,6 +16363,10 @@
     "Recentes",
     "Recientes"
   ],
+  "Recent activity": [
+    "Atividade recente",
+    "Actividad reciente"
+  ],
   "Recently used": [
     "Usados recentemente",
     "Usados recientemente"
@@ -16271,6 +16547,10 @@
     "Canal de lançamento",
     "Canal de liberación"
   ],
+  "Release notes": [
+    "Notas da versão",
+    "Notas de la versión"
+  ],
   "Release the token to finish this movement segment.": [
     "Solte o token para concluir este trecho do movimento.",
     "Libera el token para terminar este segmento de movimiento."
@@ -16313,7 +16593,7 @@
   ],
   "Remove ": [
     "Remover ",
-    "Quitar "
+    "Eliminar "
   ],
   "Remove asset": [
     "Remover asset",
@@ -16342,6 +16622,10 @@
   "Remove connection": [
     "Remover conexão",
     "Eliminar conexión"
+  ],
+  "Remove death marker": [
+    "Remover marcador de morte",
+    "Quitar marcador de muerte"
   ],
   "Remove deck": [
     "Remover baralho",
@@ -16518,6 +16802,10 @@
   "Remove {0} drawings from this layer? You can undo this action.": [
     "Limpar os desenhos desta camada ({0})? Você pode desfazer esta ação.",
     "¿Borrar los dibujos de esta capa ({0})? Puedes deshacer esta acción."
+  ],
+  "Remove {count} selected object(s)?": [
+    "Remover {count} objeto(s) selecionado(s)?",
+    "¿Eliminar {count} objeto(s) seleccionado(s)?"
   ],
   "Remove {deck}? All its cards in hands, discard and table will be deleted.": [
     "Remover {deck}? Todas as suas cartas nas mãos, no descarte e na mesa serão excluídas.",
@@ -16791,6 +17079,10 @@
     "Retomar automação",
     "Reanudar automatización"
   ],
+  "Retention and deletion": [
+    "Retenção e exclusão",
+    "Conservación y eliminación"
+  ],
   "Retry": [
     "Tentar novamente",
     "Reintentar"
@@ -16918,6 +17210,10 @@
   "Right": [
     "Direita",
     "Derecha"
+  ],
+  "Rights and how to submit requests": [
+    "Direitos e como apresentar solicitações",
+    "Derechos y cómo presentar solicitudes"
   ],
   "Ring a bell and notify the chosen players, with a short cooldown.": [
     "Toque um sino e avise os jogadores escolhidos, com um intervalo curto entre ativações.",
@@ -17479,6 +17775,10 @@
     "Salvar privacidade",
     "Guardar privacidad"
   ],
+  "Save privacy policy": [
+    "Salvar política de privacidade",
+    "Guardar política de privacidad"
+  ],
   "Save project": [
     "Salvar projeto",
     "Guardar proyecto"
@@ -17654,6 +17954,10 @@
   "Scene lights": [
     "Luzes de cena",
     "Luces de escena"
+  ],
+  "Scene lights off": [
+    "Luzes da cena apagadas",
+    "Luces de la escena apagadas"
   ],
   "Scene mixer": [
     "Mixer de cenas",
@@ -17843,6 +18147,10 @@
     "Pesquisar elementos e eventos",
     "Buscar elementos y eventos"
   ],
+  "Search events": [
+    "Buscar eventos",
+    "Buscar eventos"
+  ],
   "Search failed.": [
     "A busca falhou.",
     "La búsqueda falló."
@@ -17872,8 +18180,8 @@
     "Buscar revistas"
   ],
   "Search modules": [
-    "Pesquisar módulos",
-    "Módulos de búsqueda"
+    "Buscar módulos",
+    "Buscar módulos"
   ],
   "Search modules or versions": [
     "Pesquisar módulos ou versões",
@@ -17914,6 +18222,10 @@
   "Search sheets, items, journals and scenes": [
     "Buscar fichas, itens, diários e cenas",
     "Buscar fichas, objetos, diarios y escenas"
+  ],
+  "Search systems": [
+    "Buscar sistemas",
+    "Buscar sistemas"
   ],
   "Search tables": [
     "Pesquisar mesas",
@@ -18007,6 +18319,10 @@
     "Selecionar (V) · Shift-clique ou arraste para selecionar vários objetos.",
     "Seleccionar (V) · Mayús-clic o arrastra para seleccionar varios objetos."
   ],
+  "Select 1 to 100 tokens.": [
+    "Selecione de 1 a 100 tokens.",
+    "Selecciona de 1 a 100 tokens."
+  ],
   "Select a ZIP file.": [
     "Selecione um arquivo ZIP.",
     "Selecciona un archivo ZIP."
@@ -18014,6 +18330,10 @@
   "Select a category to see its assets.": [
     "Selecione uma categoria para ver os assets.",
     "Selecciona una categoría para ver sus recursos."
+  ],
+  "Select a local ZIP package. Its code runs with the same privileges as the interface; install only files you trust.": [
+    "Selecione um pacote ZIP local. O código do pacote será executado com os mesmos privilégios da interface; instale apenas arquivos em que você confia.",
+    "Selecciona un paquete ZIP local. Su código se ejecutará con los mismos privilegios que la interfaz; instala solo archivos de confianza."
   ],
   "Select a module to view its settings.": [
     "Selecione um módulo para visualizar suas configurações.",
@@ -18347,6 +18667,10 @@
     "Configurações movidas do .env para o VTT: {names}",
     "Configuración trasladada de .env al VTT: {names}"
   ],
+  "Settings of this installation. Changes apply right away, without restarting.": [
+    "Configurações desta instalação. As mudanças valem na hora, sem reiniciar.",
+    "Configuración de esta instalación. Los cambios se aplican al instante, sin reiniciar."
+  ],
   "Settings provided by modules active in this table.": [
     "Configurações fornecidas pelos módulos ativos nesta mesa.",
     "Configuración proporcionada por los módulos activos en esta tabla."
@@ -18466,6 +18790,10 @@
   "Shared with players": [
     "Compartilhado com jogadores",
     "Compartido con jugadores"
+  ],
+  "Sharing, providers and sale of data": [
+    "Compartilhamento, fornecedores e venda de dados",
+    "Destinatarios, proveedores y venta de datos"
   ],
   "Sheet diagnostics": [
     "Diagnóstico das fichas",
@@ -18814,6 +19142,18 @@
   "Skipped": [
     "Pulada",
     "Omitida"
+  ],
+  "Skull": [
+    "Caveira",
+    "Calavera"
+  ],
+  "Skull biting a bone": [
+    "Caveira mordendo um osso",
+    "Calavera mordiendo un hueso"
+  ],
+  "Skull over crossed bones": [
+    "Caveira sobre ossos cruzados",
+    "Calavera sobre huesos cruzados"
   ],
   "Slicing tiles…": [
     "Gerando blocos de imagem…",
@@ -19815,6 +20155,10 @@
     "A imagem Universal VTT não corresponde à resolução informada.",
     "La imagen Universal VTT no coincide con la resolución indicada."
   ],
+  "The VTT listens on every network interface, port": [
+    "O VTT escuta em todas as interfaces de rede, porta",
+    "El VTT escucha en todas las interfaces de red, puerto"
+  ],
   "The ZIP exceeds the 64 MiB package limit.": [
     "O ZIP ultrapassa o limite de 64 MiB por pacote.",
     "El ZIP supera el límite de 64 MiB por paquete."
@@ -19962,6 +20306,18 @@
   "The data directory must be separate from the project root.": [
     "A pasta de dados deve ser diferente da raiz do projeto.",
     "El directorio de datos debe estar separado de la raíz del proyecto."
+  ],
+  "The death marker grayscale option must be true or false.": [
+    "A opção de cinza do marcador de morte deve ser verdadeira ou falsa.",
+    "La opción de gris del marcador de muerte debe ser verdadera o falsa."
+  ],
+  "The death marker label must have 1 to 80 characters.": [
+    "O texto do marcador de morte deve ter de 1 a 80 caracteres.",
+    "El texto del marcador de muerte debe tener de 1 a 80 caracteres."
+  ],
+  "The death marker scale must be between 0.2 and 1.": [
+    "A escala do marcador de morte deve ficar entre 0,2 e 1.",
+    "La escala del marcador de muerte debe estar entre 0,2 y 1."
   ],
   "The deck accepts up to 500 cards.": [
     "O baralho aceita até 500 cartas.",
@@ -20599,6 +20955,10 @@
     "Não foi possível concluir a operação com o modelo.",
     "No se pudo completar la operación con la plantilla."
   ],
+  "The theme was applied, but this browser could not save your choice.": [
+    "O tema foi aplicado, mas o navegador não conseguiu salvar sua escolha.",
+    "El tema se aplicó, pero el navegador no pudo guardar tu elección."
+  ],
   "The trash is empty.": [
     "A lixeira está vazia.",
     "La papelera está vacía."
@@ -20678,6 +21038,10 @@
   "These prerequisites would create a cycle.": [
     "Esses pré-requisitos criariam um ciclo.",
     "Estos requisitos previos crearían un ciclo."
+  ],
+  "These settings now live here or no longer do anything. Deleting them from the .env file changes nothing.": [
+    "Estas configurações agora ficam aqui ou não fazem mais nada. Apagá-las do arquivo .env não muda nada.",
+    "Estos ajustes ahora están aquí o ya no hacen nada. Borrarlos del archivo .env no cambia nada."
   ],
   "Thick hedges on grass.": [
     "Cercas-vivas grossas sobre a grama.",
@@ -21031,6 +21395,14 @@
     "Este módulo está sendo usado nas seguintes mesas:",
     "Este módulo se usa en estas mesas:"
   ],
+  "This module requires another system, or another version of this table's system.": [
+    "Este módulo exige outro sistema, ou outra versão do sistema desta mesa.",
+    "Este módulo requiere otro sistema, u otra versión del sistema de esta mesa."
+  ],
+  "This module's compendiums use document types that this table's system does not register.": [
+    "Os compêndios deste módulo usam tipos de documento que o sistema desta mesa não registra.",
+    "Los compendios de este módulo usan tipos de documento que el sistema de esta mesa no registra."
+  ],
   "This native object change cannot be represented in the map builder. Keep its original object type and geometry.": [
     "Essa alteração do objeto nativo não pode ser representada no MapBuilder. Mantenha o tipo e a geometria originais do objeto.",
     "Este cambio del objeto nativo no se puede representar en MapBuilder. Mantén el tipo y la geometría originales del objeto."
@@ -21198,6 +21570,10 @@
   "This system does not roll initiative.": [
     "Este sistema não usa rolagens de iniciativa.",
     "Este sistema no da impulso a la iniciativa."
+  ],
+  "This system is not active in the campaign.": [
+    "Este sistema não está ativo na campanha.",
+    "Este sistema no está activo en la campaña."
   ],
   "This system is used by these tables:": [
     "Este sistema está sendo usado nas seguintes mesas:",
@@ -21446,6 +21822,10 @@
   "Tombs": [
     "Túmulos",
     "Tumbas"
+  ],
+  "Tombstone": [
+    "Lápide",
+    "Lápida"
   ],
   "Too many attempts. Wait a few minutes and try again.": [
     "Muitas tentativas. Espere alguns minutos e tente novamente.",
@@ -21723,6 +22103,10 @@
     "Girar o mecanismo e acender a chama são ações independentes. Dê dois cliques na tocha para editar seu comportamento.",
     "Girar el mecanismo y encender la llama son acciones independientes. Haz doble clic en la antorcha para editar su comportamiento."
   ],
+  "Turning this off keeps your saved text.": [
+    "Desativar mantém o texto salvo.",
+    "Desactivar conserva el texto guardado."
+  ],
   "Turns": [
     "Turnos",
     "Turnos"
@@ -21999,9 +22383,17 @@
     "Propriedade da ficha de personagem desconhecida.",
     "Propiedad de la ficha de personaje desconocida."
   ],
+  "Unknown combatant": [
+    "Combatente desconhecido",
+    "Combatiente desconocido"
+  ],
   "Unknown command.": [
     "Comando desconhecido.",
     "Orden desconocida."
+  ],
+  "Unknown death marker option.": [
+    "Opção de marcador de morte desconhecida.",
+    "Opción de marcador de muerte desconocida."
   ],
   "Unknown domain or late registration": [
     "Domínio desconhecido ou registro tardio",
@@ -22215,9 +22607,17 @@
     "Status da atualização",
     "Actualizar estado"
   ],
+  "Update the container image while preserving its data volume.": [
+    "Atualize a imagem do contêiner preservando o volume de dados.",
+    "Actualiza la imagen del contenedor conservando su volumen de datos."
+  ],
   "Update this table's presentation details.": [
     "Atualize os detalhes da apresentação desta mesa.",
     "Actualizar los detalles de la presentación de esta tabla."
+  ],
+  "Updated on": [
+    "Atualizada em",
+    "Actualizada el"
   ],
   "Updates": [
     "Atualizações",
@@ -22755,6 +23155,10 @@
     "Versão",
     "Versión"
   ],
+  "Version history": [
+    "Histórico de versões",
+    "Historial de versiones"
+  ],
   "Version {0}": [
     "Versão {0}",
     "Versión {0}"
@@ -22806,6 +23210,10 @@
   "View modules": [
     "Ver módulos",
     "Ver módulos"
+  ],
+  "View progress": [
+    "Ver andamento",
+    "Ver progreso"
   ],
   "View scene": [
     "Ver cena",
@@ -22870,6 +23278,10 @@
   "Vision enabled": [
     "Visão ativada",
     "Vision activada"
+  ],
+  "Vision mode": [
+    "Modo de visão",
+    "Modo de visión"
   ],
   "Vision radius (cells)": [
     "Raio de visão (células)",
@@ -23134,6 +23546,14 @@
   "What do you want to delete?": [
     "O que você quer excluir?",
     "¿Qué quieres eliminar?"
+  ],
+  "When off, tokens behind walls or in the dark reach every player's browser.": [
+    "Quando desligado, tokens atrás de paredes ou no escuro chegam ao navegador de todos os jogadores.",
+    "Si se desactiva, las fichas tras paredes o a oscuras llegan al navegador de todos los jugadores."
+  ],
+  "Where applicable, explain access, correction, deletion, portability, objection, restriction, withdrawal of consent and options concerning sale, sharing or sensitive data. Identify the request channel and applicable response periods.": [
+    "Quando aplicável, explique acesso, correção, exclusão, portabilidade, oposição, restrição, revogação de consentimento e opções sobre venda, compartilhamento ou dados sensíveis. Informe o canal de solicitação e os prazos aplicáveis.",
+    "Cuando corresponda, explica acceso, rectificación, eliminación, portabilidad, oposición, limitación, retirada del consentimiento y opciones sobre venta, intercambio o datos sensibles. Indica el canal de solicitud y los plazos aplicables."
   ],
   "Where used": [
     "Onde é usado",
@@ -23527,6 +23947,10 @@
     "Z",
     "Z"
   ],
+  "ZIP file": [
+    "Arquivo ZIP",
+    "Archivo ZIP"
+  ],
   "Zero-range UVTT lights start disabled.": [
     "Luzes UVTT com alcance zero começam desativadas.",
     "Las luces UVTT con alcance cero comienzan desactivadas."
@@ -23670,6 +24094,10 @@
   "comma, separated, tags": [
     "marcadores, separados, por vírgulas",
     "comas, separadas, etiquetas"
+  ],
+  "copy": [
+    "cópia",
+    "copia"
   ],
   "d10": [
     "d10",

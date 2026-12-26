@@ -498,6 +498,9 @@
     "gravewright/accounts/messages.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Account and security": [
+    "gravewright/accounts/jinja2/gravewright_accounts/settings/account.html"
+  ],
   "Accounts": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -526,6 +529,9 @@
   "Action not found in this ruleset.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Action, package or details…": [
+    "gravewright/web/jinja2/gravewright_web/inside/administration.html"
   ],
   "Actions": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -1019,6 +1025,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Add to initiative": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
+  ],
   "Add to scene": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -1098,6 +1107,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Additional policy information": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Adicionar": [
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
@@ -1492,6 +1504,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Already drawn": [
+    "gravewright/journals/static/gravewright_journals/types.js"
+  ],
   "Already used": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -1552,6 +1567,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
+  ],
+  "Amethyst": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
   ],
   "Amount": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -1720,6 +1738,9 @@
   "Appearance in this state": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Applicable laws and regions": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Application name": [
     "gravewright/table/tool_messages.json"
@@ -2352,6 +2373,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Available themes": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
+  ],
   "Available version": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -2916,6 +2940,9 @@
     "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Broken skull": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Broken walls and rubble": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -3464,6 +3491,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Categories": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
+  ],
   "Category": [
     "gravewright/maps/frontend/features/effects/model/legacy-labels.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/legacy-labels.js",
@@ -3753,6 +3783,9 @@
     "gravewright/table/static/gravewright_table/command-palette.js",
     "gravewright/table/static/gravewright_table/compendiums.js",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
+  ],
+  "Charcoal and gold": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
   ],
   "Chat": [
     "gravewright/maps/frontend/features/cards/ui/CardHand.native.js",
@@ -4157,6 +4190,9 @@
   "Choose a progress clue from this campaign and scene.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose a project icon or an asset from this campaign.": [
+    "gravewright/tokens/death_markers.py"
   ],
   "Choose a quest": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
@@ -4564,6 +4600,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose one of the available marks.": [
+    "gravewright/tokens/death_markers.py",
+    "gravewright/tokens/views.py"
+  ],
   "Choose one of the listed assistants.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -4583,6 +4623,9 @@
   "Choose the Prim or Kruskal maze algorithm.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose the colors of your interface. Changes apply immediately and are saved in this browser.": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
   ],
   "Choose the default access and exceptions for each player.": [
     "gravewright/table/static/gravewright_table/permissions.js"
@@ -4701,6 +4744,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/entry-preferences.js",
     "gravewright/table/tool_messages.json"
+  ],
+  "Classic theme": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
   ],
   "Classification": [
     "gravewright/table/tool_messages.json"
@@ -5726,6 +5772,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
   ],
+  "Consent, performance of a contract and legitimate interest, as applicable.": [
+    "gravewright/administration/preferences.py"
+  ],
   "Constant": [
     "gravewright/table/tool_messages.json"
   ],
@@ -5865,6 +5914,9 @@
   ],
   "Controls resolution, effects, animation rate, and memory use on this device.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Cookies and browser storage": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Cooldown": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -6013,6 +6065,9 @@
     "gravewright/pdf_system/frontend/formulas.js",
     "gravewright/pdf_system/static/gravewright_pdf_system/controller.js"
   ],
+  "Could not calculate what players see. They receive only their own tokens.": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
+  ],
   "Could not change handout access.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -6022,6 +6077,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Could not change the death marker.": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
   ],
   "Could not change the language. Please try again.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -6601,6 +6659,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/inside_messages.json"
   ],
+  "Cracked skull": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Crates": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -6888,6 +6949,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Cross mark": [
+    "gravewright/tokens/death_markers.py"
+  ],
+  "Crossed bones": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Crossing wave caustics with small concentric ripples.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -7049,6 +7116,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Dark green and sage": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
+  ],
   "Dark plates separated by moving incandescent veins.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -7069,12 +7139,21 @@
   "Data controller": [
     "gravewright/table/tool_messages.json"
   ],
+  "Data is kept for as long as needed to operate the service and comply with legal obligations.": [
+    "gravewright/administration/preferences.py"
+  ],
+  "Data protection officer / privacy contact": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
+  ],
   "Data retention": [
     "gravewright/table/tool_messages.json"
   ],
   "Data subject rights": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Data subjects may request access, correction, portability, withdrawal of consent and deletion of their data.": [
+    "gravewright/administration/preferences.py"
   ],
   "Database counts and recent administrative operations for this host.": [
     "scripts/reviewed.json"
@@ -7109,7 +7188,15 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Dead": [
-    "gravewright/table/static/gravewright_table/shortcuts-model.js"
+    "gravewright/table/static/gravewright_table/shortcuts-model.js",
+    "gravewright/tokens/static/gravewright_tokens/death-marker-art.js"
+  ],
+  "Death marker": [
+    "gravewright/table/jinja2/gravewright_table/house.html",
+    "gravewright/tokens/static/gravewright_tokens/death-marker-art.js"
+  ],
+  "Death marker image unavailable.": [
+    "gravewright/tokens/static/gravewright_tokens/death-marker-art.js"
   ],
   "Deck": [
     "gravewright/table/static/gravewright_table/media-workspace.js",
@@ -7198,6 +7285,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Deep blue and cyan": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
   ],
   "Deep water": [
     "gravewright/modules/locale_overrides/es.json",
@@ -7651,6 +7741,9 @@
   "Descargar": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "Describe actual practices and the laws applicable to your operation. This form does not certify legal compliance.": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy.html"
+  ],
   "Describe an action": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -7745,6 +7838,9 @@
   "Detailed action logging": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Details": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Detect walls": [
     "gravewright/maps/jinja2/gravewright_maps/wall_training.html",
@@ -9318,6 +9414,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Enter your current password to change your email or password.": [
+    "gravewright/accounts/jinja2/gravewright_accounts/settings/account.html"
+  ],
   "Enter your email to receive password reset instructions.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -10334,6 +10433,9 @@
   "Folder color": [
     "gravewright/table/tool_messages.json"
   ],
+  "Folder configured in .env": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
+  ],
   "Folder name": [
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -10446,6 +10548,9 @@
   ],
   "From computer": [
     "gravewright/web/inside_messages.json"
+  ],
+  "From the internet, use a tunnel or a reverse proxy, which also provide HTTPS. Pages and connections must come from the same address they were opened at.": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
   ],
   "Front": [
     "gravewright/modules/locale_overrides/es.json",
@@ -11075,6 +11180,9 @@
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/table/tool_messages.json"
   ],
+  "Hand-drawn skull": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Handout": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-templates.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -11281,6 +11389,11 @@
     "gravewright/maps/static/gravewright_maps/walls/model/walls.js",
     "gravewright/maps/static/gravewright_maps/walls/ui/walls.js"
   ],
+  "Hides what is behind it. Players can pass only after it is revealed to them.": [
+    "gravewright/maps/frontend/features/walls/model/walls.js",
+    "gravewright/maps/static/gravewright_maps/walls/model/walls.js",
+    "gravewright/maps/static/gravewright_maps/walls/ui/walls.js"
+  ],
   "Hiding artwork does not change movement, vision, light or sound barriers.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -11353,6 +11466,9 @@
   ],
   "How do you want to remove it?": [
     "gravewright/maps/jinja2/gravewright_maps/workspace.html"
+  ],
+  "How players connect": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
   ],
   "How to write formulas": [
     "gravewright/modules/locale_overrides/es.json",
@@ -11645,6 +11761,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Inactive entry": [
+    "gravewright/journals/static/gravewright_journals/types.js"
+  ],
   "Include": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/jinja2/gravewright_web/inside/administration.html"
@@ -11834,10 +11953,16 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/jinja2/gravewright_table/house.html"
   ],
+  "Install from ZIP": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
+  ],
   "Install included packs": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Install module": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Install module packs": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -11855,8 +11980,14 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Install system": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
+  ],
   "Install the default Gravewright Marketplace? [y/N]: ": [
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Install update": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
   ],
   "Installation": [
     "gravewright/table/tool_messages.json",
@@ -11914,6 +12045,9 @@
   "Installed package changed": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Installed packages": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Installed version": [
     "gravewright/modules/locale_overrides/es.json",
@@ -12031,6 +12165,9 @@
   ],
   "Interface replacements": [
     "scripts/reviewed.json"
+  ],
+  "International transfers": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Invalid Empty Object.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13199,6 +13336,9 @@
   "Kanban": [
     "gravewright/journals/static/gravewright_journals/types.js"
   ],
+  "Keep a copy of the previous version": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
+  ],
   "Keep channels synchronized": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -13265,6 +13405,9 @@
   ],
   "Keep this window open. Press Ctrl+C to stop the Runner.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Keep unseen tokens on the server": [
+    "gravewright/administration/preferences.py"
   ],
   "Keyboard shortcuts": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13480,6 +13623,9 @@
   "Legacy compatibility flow. Prefer an entry code for new players.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Legal bases for each purpose": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Legal basis": [
     "gravewright/table/tool_messages.json"
@@ -13729,6 +13875,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "Lines you can delete from .env": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
   ],
   "Link": [
     "gravewright/journals/static/gravewright_journals/quest-board.js",
@@ -14428,6 +14577,9 @@
     "gravewright/maps/frontend/calibration.js",
     "gravewright/maps/static/gravewright_maps/calibration-model.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mark as dead": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
   ],
   "Mark as defeated": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -15363,6 +15515,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Narrow skull": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Narrower, straighter tunnels with mining props.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -15641,6 +15796,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
+  ],
+  "New version available": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
   ],
   "Newer than this channel": [
     "scripts/reviewed.json"
@@ -16096,6 +16254,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
   ],
+  "No network address was found on this computer.": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
+  ],
   "No newer release is available in your channel.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -16222,6 +16383,9 @@
   ],
   "No registered user was found with this email.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "No release notes are available for this version.": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
   ],
   "No release notes.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -16436,6 +16600,9 @@
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Not installed": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Not ready": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -16702,6 +16869,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Ocean": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
+  ],
   "Ocean Abyss": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -16719,6 +16889,9 @@
   "Off": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Official references": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy.html"
   ],
   "Offline": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -16925,6 +17098,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Only the GM can change death markers.": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Only the GM can change the combat.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -17023,6 +17199,9 @@
   "Only the GM can update PDF document metadata.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Only the GM sees the result.": [
+    "gravewright/journals/jinja2/gravewright_journals/types.html"
   ],
   "Only the base floor is required. Uncheck any other feature to leave it out.": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -17460,6 +17639,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/text-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Outlined skull": [
+    "gravewright/tokens/death_markers.py"
   ],
   "Overgrown": [
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
@@ -18013,6 +18195,9 @@
   "Penumbra, coloured glow, animated flame and filters. Heavy.": [
     "gravewright/table/tool_messages.json"
   ],
+  "Per page": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
+  ],
   "Per-light UVTT shadow settings are not supported.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -18065,6 +18250,9 @@
   "Personagens": [
     "gravewright/table/static/gravewright_table/command-palette.js",
     "gravewright/table/static/gravewright_table/compendiums.js"
+  ],
+  "Personal data collected": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Personalizar": [
     "gravewright/modules/static/gravewright_modules/workspace.js"
@@ -18706,6 +18894,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Players on this network can open:": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
+  ],
   "Players only see what their tokens and lights reach. Walls block vision.": [
     "gravewright/maps/static/gravewright_maps/visibility-panel.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -18714,6 +18905,9 @@
   "Players only see what tokens and lights reach. Walls block sight.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Players receive tokens they cannot see: the protection is off in Settings.": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
   ],
   "Players see the clue only when every step is complete and its visibility allows players. GM notes always stay private.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -18761,6 +18955,9 @@
   "Please wait…": [
     "gravewright/accounts/messages.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Plum and lavender": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
   ],
   "Plus": [
     "gravewright/maps/static/gravewright_maps/workspace.js"
@@ -19172,6 +19369,9 @@
   "Privacy Policy": [
     "gravewright/table/tool_messages.json"
   ],
+  "Privacy contact email": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
+  ],
   "Privacy policy saved.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -19388,6 +19588,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Purposes of processing": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
+  ],
   "PushPin": [
     "scripts/reviewed.json"
   ],
@@ -19521,6 +19724,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Quick controls": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
   ],
   "Quote": [
     "gravewright/journals/static/gravewright_journals/editor.js",
@@ -19768,6 +19974,9 @@
   "Recent": [
     "gravewright/table/static/gravewright_table/command-palette.js"
   ],
+  "Recent activity": [
+    "gravewright/web/jinja2/gravewright_web/inside/administration.html"
+  ],
   "Recentes": [
     "gravewright/table/static/gravewright_table/command-palette.js"
   ],
@@ -20007,6 +20216,9 @@
   "Release channel": [
     "scripts/reviewed.json"
   ],
+  "Release notes": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
+  ],
   "Release the token to finish this movement segment.": [
     "gravewright/maps/frontend/features/tokens/ui/controller.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -20104,6 +20316,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
+  ],
+  "Remove death marker": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
   ],
   "Remove deck": [
     "gravewright/maps/frontend/features/cards/ui/CardHand.native.js",
@@ -20308,6 +20523,9 @@
   "Remove {0} drawings from this layer? You can undo this action.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Remove {count} selected object(s)?": [
+    "gravewright/maps/frontend/features/selection/ui/selection-workspace.js"
   ],
   "Remove {deck}? All its cards in hands, discard and table will be deleted.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -20641,6 +20859,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Retention and deletion": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
+  ],
   "Retry": [
     "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -20808,6 +21029,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/text-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Rights and how to submit requests": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Ring a bell and notify the chosen players, with a short cooldown.": [
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
@@ -21528,6 +21752,9 @@
   "Save privacy": [
     "gravewright/table/tool_messages.json"
   ],
+  "Save privacy policy": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy.html"
+  ],
   "Save project": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -21736,6 +21963,9 @@
   ],
   "Scene lights": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Scene lights off": [
+    "gravewright/maps/jinja2/gravewright_maps/forms.html"
   ],
   "Scene mixer": [
     "scripts/reviewed.json"
@@ -21947,6 +22177,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Search events": [
+    "gravewright/web/jinja2/gravewright_web/inside/administration.html"
+  ],
   "Search failed.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -22027,6 +22260,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/references.js"
+  ],
+  "Search systems": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Search tables": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -22149,6 +22385,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Select 1 to 100 tokens.": [
+    "gravewright/tokens/death_markers.py"
+  ],
   "Select a ZIP file.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -22156,6 +22395,9 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Select a local ZIP package. Its code runs with the same privileges as the interface; install only files you trust.": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Select a module to view its settings.": [
     "gravewright/table/tool_messages.json"
@@ -22552,6 +22794,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Settings of this installation. Changes apply right away, without restarting.": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
+  ],
   "Settings provided by modules active in this table.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -22699,6 +22944,9 @@
   ],
   "Shared with players": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Sharing, providers and sale of data": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
   "Sheet diagnostics": [
     "gravewright/modules/locale_overrides/es.json",
@@ -23107,6 +23355,15 @@
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Skull": [
+    "gravewright/tokens/static/gravewright_tokens/workspace.js"
+  ],
+  "Skull biting a bone": [
+    "gravewright/tokens/death_markers.py"
+  ],
+  "Skull over crossed bones": [
+    "gravewright/tokens/death_markers.py"
   ],
   "Slicing tiles…": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -24366,6 +24623,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The VTT listens on every network interface, port": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
+  ],
   "The ZIP exceeds the 64 MiB package limit.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -24510,6 +24770,15 @@
   ],
   "The data directory must be separate from the project root.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The death marker grayscale option must be true or false.": [
+    "gravewright/tokens/death_markers.py"
+  ],
+  "The death marker label must have 1 to 80 characters.": [
+    "gravewright/tokens/death_markers.py"
+  ],
+  "The death marker scale must be between 0.2 and 1.": [
+    "gravewright/tokens/death_markers.py"
   ],
   "The deck accepts up to 500 cards.": [
     "gravewright/maps/frontend/features/table-library/ui/DeckUpload.native.js",
@@ -25156,6 +25425,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The theme was applied, but this browser could not save your choice.": [
+    "gravewright/web/jinja2/gravewright_web/inside/theme.html"
+  ],
   "The trash is empty.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -25229,6 +25501,9 @@
   "These prerequisites would create a cycle.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "These settings now live here or no longer do anything. Deleting them from the .env file changes nothing.": [
+    "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
   ],
   "Thick hedges on grass.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -25630,6 +25905,12 @@
   "This module is used by these tables:": [
     "gravewright/modules/static/gravewright_modules/package-actions.js"
   ],
+  "This module requires another system, or another version of this table's system.": [
+    "gravewright/modules/static/gravewright_modules/table-packages.js"
+  ],
+  "This module's compendiums use document types that this table's system does not register.": [
+    "gravewright/modules/static/gravewright_modules/table-packages.js"
+  ],
   "This native object change cannot be represented in the map builder. Keep its original object type and geometry.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -25802,6 +26083,9 @@
   "This system does not roll initiative.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "This system is not active in the campaign.": [
+    "gravewright/tokens/death_markers.py"
   ],
   "This system is used by these tables:": [
     "gravewright/modules/static/gravewright_modules/package-actions.js"
@@ -26111,6 +26395,9 @@
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Tombstone": [
+    "gravewright/tokens/death_markers.py"
   ],
   "Too many attempts. Wait a few minutes and try again.": [
     "gravewright/table/tool_messages.json"
@@ -26465,6 +26752,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Turning this off keeps your saved text.": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy.html"
+  ],
   "Turno": [
     "gravewright/table/static/gravewright_table/combat-panel.js"
   ],
@@ -26791,9 +27081,15 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Unknown combatant": [
+    "gravewright/table/static/gravewright_table/combat-panel.js"
+  ],
   "Unknown command.": [
     "gravewright/maps/frontend/native/table-modules.js",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Unknown death marker option.": [
+    "gravewright/tokens/death_markers.py"
   ],
   "Unknown domain or late registration": [
     "gravewright/modules/static/gravewright_modules/module-runtime.js"
@@ -27037,9 +27333,15 @@
   "Update status": [
     "gravewright/table/tool_messages.json"
   ],
+  "Update the container image while preserving its data volume.": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
+  ],
   "Update this table's presentation details.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/inside_messages.json"
+  ],
+  "Updated on": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy-policy.html"
   ],
   "Updates": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -27648,6 +27950,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Version history": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
+  ],
   "Version {0}": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -27702,6 +28007,9 @@
   ],
   "View modules": [
     "scripts/reviewed.json"
+  ],
+  "View progress": [
+    "gravewright/web/jinja2/gravewright_web/inside/updates.html"
   ],
   "View scene": [
     "gravewright/maps/static/gravewright_maps/workspace.js",
@@ -27796,6 +28104,9 @@
   "Vision enabled": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/jinja2/gravewright_tokens/workspace.html"
+  ],
+  "Vision mode": [
+    "gravewright/maps/jinja2/gravewright_maps/forms.html"
   ],
   "Vision radius (cells)": [
     "gravewright/maps/static/gravewright_maps/builder/player-test.js",
@@ -28132,6 +28443,12 @@
   ],
   "What do you want to delete?": [
     "gravewright/table/tool_messages.json"
+  ],
+  "When off, tokens behind walls or in the dark reach every player's browser.": [
+    "gravewright/administration/preferences.py"
+  ],
+  "Where applicable, explain access, correction, deletion, portability, objection, restriction, withdrawal of consent and options concerning sale, sharing or sensitive data. Identify the request channel and applicable response periods.": [
+    "gravewright/web/jinja2/gravewright_web/inside/privacy.html"
   ],
   "Where used": [
     "gravewright/modules/locale_overrides/es.json",
@@ -28553,6 +28870,9 @@
     "scripts/reviewed.json"
   ],
   "Z → A": [
+    "gravewright/web/jinja2/gravewright_web/inside/modules.html"
+  ],
+  "ZIP file": [
     "gravewright/web/jinja2/gravewright_web/inside/modules.html"
   ],
   "Zero-range UVTT lights start disabled.": [

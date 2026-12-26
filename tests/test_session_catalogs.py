@@ -25,3 +25,22 @@ class SessionCatalogTests(unittest.TestCase):
                     self.assertNotEqual(catalog[key], key)
             # The presentation caption follows the selected interface language.
             self.assertEqual(catalog['Show Players'], 'Revelar' if locale == 'pt-BR' else 'Mostrar a los jugadores')
+
+    def test_host_texts_without_built_in_translations_are_covered(self):
+        root = Path(__file__).resolve().parents[1]
+        inventory = json.loads((root / 'source-inventory.json').read_text())
+        for index, locale in enumerate(('pt-BR', 'es')):
+            catalog = json.loads((root / f'gravewright_translator/catalogs/{locale}.json').read_text())
+            for key in ('Install module', 'Not installed', 'Vision mode', 'Quick controls', 'Death marker',
+                        'Release notes', 'Save privacy policy', 'Official references'):
+                with self.subTest(locale=locale, key=key):
+                    self.assertIn(key, inventory)
+                    self.assertNotEqual(catalog[key], key)
+            # One English word, two meanings: each has its own source text.
+            for key, expected in {
+                'Installed': ('Instalado', 'Instalado'), 'Installed packages': ('Instalados', 'Instalados'),
+                'Classic': ('Clássica', 'Clásica'), 'Classic theme': ('Clássico', 'Clásico'),
+                'NPC': ('NPC', 'PNJ'), 'Data controller': ('Controlador de dados', 'Responsable del tratamiento'),
+            }.items():
+                with self.subTest(locale=locale, key=key):
+                    self.assertEqual(catalog[key], expected[index])

@@ -21,10 +21,15 @@ def inventory(source):
             for item in value:walk(item, origin)
     for path in (source / 'gravewright').rglob('*messages*.json'):
         walk(json.loads(path.read_text(encoding='utf-8')), path.relative_to(source).as_posix())
+    # Text inside a template expression, such as {{ tr('Install') }}, is not literal HTML.
+    template_calls = re.compile(r'''\btr\s*\(\s*((?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'))''')
     for path in (source / 'gravewright').rglob('*.html'):
         if 'node_modules' in path.parts or 'vendor' in path.parts or not path.is_file():continue
         parser = StaticText(); parser.feed(path.read_text(encoding='utf-8')); parser.close()
         for text in parser.strings:add(text, path.relative_to(source).as_posix())
+        for match in template_calls.finditer(path.read_text(encoding='utf-8')):
+            try:add(ast.literal_eval(match[1]), path.relative_to(source).as_posix())
+            except (ValueError, SyntaxError):continue
     quoted = re.compile(r'"((?:\\.|[^"\\])*)"|\x27((?:\\.|[^\x27\\])*)\x27')
     calls = re.compile(r'''\b(?:gwText|modalText|text|label|t)\s*\(\s*((?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'))''')
     for path in (source / 'gravewright').rglob('*.js'):
