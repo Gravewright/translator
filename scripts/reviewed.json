@@ -345,7 +345,7 @@
   ],
   "A roll is already in progress.": [
     "Uma rolagem já está em andamento.",
-    "Un rollo ya está en marcha."
+    "Ya hay una tirada en curso."
   ],
   "A rota foi bloqueada por uma parede.": [
     "A rota foi bloqueada por uma parede.",
@@ -385,7 +385,7 @@
   ],
   "A token in this movement is no longer in the scene.": [
     "Um token nesse movimento não está mais em cena.",
-    "Un símbolo en este movimiento ya no está en la escena."
+    "Un token de este movimiento ya no está en la escena."
   ],
   "A topic can contain at most 16 resource links.": [
     "Um tópico pode conter no máximo 16 links de recursos.",
@@ -457,7 +457,7 @@
   ],
   "Access your tables, sheets, scenes, and campaigns.": [
     "Acesse suas mesas, fichas, cenas e campanhas.",
-    "Acceda a sus mesas, sábanas, escenas y campañas."
+    "Accede a tus mesas, fichas, escenas y campañas."
   ],
   "Account and security": [
     "Conta e segurança",
@@ -733,7 +733,7 @@
   ],
   "Add at least one character or NPC sheet.": [
     "Adicione pelo menos uma ficha de personagem ou de NPC.",
-    "Añadir al menos un carácter o hoja NPC."
+    "Añade al menos una ficha de personaje o PNJ."
   ],
   "Add at least three points to finish the polygon.": [
     "Adicione ao menos três pontos para concluir o polígono.",
@@ -949,7 +949,7 @@
   ],
   "Add to turn order": [
     "Adicionar à ordem de turnos",
-    "Añadir al orden de giro"
+    "Añadir al orden de turnos"
   ],
   "Add track": [
     "Adicionar faixa",
@@ -1005,7 +1005,7 @@
   ],
   "Add-on removed.": [
     "Complemento removido.",
-    "Retirada del complemento."
+    "Complemento eliminado."
   ],
   "Add-ons": [
     "Complementos",
@@ -1053,7 +1053,7 @@
   ],
   "Administrative history": [
     "Histórico administrativo",
-    "Antecedentes administrativos"
+    "Historial administrativo"
   ],
   "Administrator authenticated": [
     "Administrador autenticado",
@@ -1837,7 +1837,7 @@
   ],
   "Assistant GM": [
     "Mestre assistente",
-    "Auxiliar del MM"
+    "GM asistente"
   ],
   "Assistant and model": [
     "Assistente e modelo",
@@ -1973,7 +1973,7 @@
   ],
   "Available handouts": [
     "Materiais disponíveis",
-    "Folletos disponibles"
+    "Material disponible"
   ],
   "Available in a future delivery": [
     "Disponível em uma entrega futura",
@@ -2177,7 +2177,7 @@
   ],
   "Before the next session": [
     "Antes da próxima sessão",
-    "Antes del próximo período de sesiones"
+    "Antes de la próxima sesión"
   ],
   "Begin my first journey": [
     "Começar minha primeira jornada",
@@ -2353,7 +2353,7 @@
   ],
   "Bonus die (keep the best)": [
     "Dado de bônus (manter o maior resultado)",
-    "Bono morir (mantener el mejor)"
+    "Dado de bonificación (conserva el mejor)"
   ],
   "BookOpenText": [
     "BookOpenText",
@@ -2525,7 +2525,7 @@
   ],
   "Bullet list": [
     "Lista com marcadores",
-    "Lista de destinatarios"
+    "Lista con viñetas"
   ],
   "Bulleted list": [
     "Lista com marcadores",
@@ -2761,11 +2761,11 @@
   ],
   "Card": [
     "Carta",
-    "Tarjeta"
+    "Carta"
   ],
   "Card (back)": [
     "Carta (verso)",
-    "Tarjeta (reverso)"
+    "Carta (reverso)"
   ],
   "Card back": [
     "Verso da carta",
@@ -2781,7 +2781,7 @@
   ],
   "Card fronts": [
     "Frentes das cartas",
-    "Frentes de cartas"
+    "Anversos de las cartas"
   ],
   "Card image not found.": [
     "Imagem da carta não encontrada.",
@@ -2821,7 +2821,7 @@
   ],
   "Card {count}": [
     "Carta {count}",
-    "Tarjeta {count}"
+    "Carta {count}"
   ],
   "Cards": [
     "Cartas",
@@ -2829,7 +2829,7 @@
   ],
   "Cards request failed.": [
     "A solicitação de cartas falhou.",
-    "La solicitud de tarjetas falló."
+    "Falló la solicitud de cartas."
   ],
   "CaretRight": [
     "CaretRight",
@@ -2925,7 +2925,7 @@
   ],
   "Chance": [
     "Chance",
-    "Oportunidad"
+    "Probabilidad"
   ],
   "Change a door or lever to one of its native states.": [
     "Mudar uma porta ou alavanca para um de seus estados nativos.",
@@ -3065,7 +3065,7 @@
   ],
   "Character name": [
     "Nome do personagem",
-    "Nombre de carácter"
+    "Nombre del personaje"
   ],
   "Character names, values and PDFs are preserved. Token snapshots keep their own layouts.": [
     "Os nomes, valores e PDFs dos personagens são preservados. Cópias independentes dos tokens mantêm seus próprios mapeamentos.",
@@ -3461,7 +3461,7 @@
   ],
   "Choose a participant: /w Name message.": [
     "Escolha um participante: /w Nome mensagem.",
-    "Elija un participante: /w Mensaje de nombre."
+    "Elige un participante: /w Nombre mensaje."
   ],
   "Choose a player": [
     "Escolher um jogador",
@@ -3533,7 +3533,7 @@
   ],
   "Choose a quest...": [
     "Selecionar missão…",
-    "Elige una búsqueda..."
+    "Elige una misión…"
   ],
   "Choose a resource": [
     "Escolha um recurso",
@@ -3589,7 +3589,7 @@
   ],
   "Choose a table with gravewright.forTable(tableId).": [
     "Escolha uma mesa com gravewright.forTable(tableId).",
-    "Elija una mesa con smarewright.forTable(tableId)."
+    "Elige una mesa con gravewright.forTable(tableId)."
   ],
   "Choose a target topic.": [
     "Escolha um tópico de destino.",
@@ -3997,7 +3997,7 @@
   ],
   "Chunk size": [
     "Tamanho do bloco",
-    "Tamaño del trozo"
+    "Tamaño del bloque"
   ],
   "Chunk was not found.": [
     "Bloco não encontrado.",
@@ -4061,7 +4061,7 @@
   ],
   "Clear all lights from this scene?": [
     "Remover todas as luzes desta cena?",
-    "¿Limpiar todas las luces de esta escena?"
+    "¿Borrar todas las luces de esta escena?"
   ],
   "Clear all scene effects": [
     "Limpar todos os efeitos da cena",
@@ -4077,11 +4077,11 @@
   ],
   "Clear all walls and doors in this scene?": [
     "Remover todas as paredes e portas desta cena?",
-    "¿Despejar todas las paredes y puertas de esta escena?"
+    "¿Borrar todas las paredes y puertas de esta escena?"
   ],
   "Clear board markers": [
     "Limpar marcadores do tabuleiro",
-    "Limpiar marcadores de tablero"
+    "Borrar marcadores del tablero"
   ],
   "Clear chat history": [
     "Limpar histórico do chat",
@@ -4117,7 +4117,7 @@
   ],
   "Clear scene lights": [
     "Limpar luzes da cena",
-    "Luces claras"
+    "Borrar luces de la escena"
   ],
   "Clear scene {0}": [
     "Limpar {0} da cena",
@@ -4129,7 +4129,7 @@
   ],
   "Clear walls": [
     "Limpar paredes",
-    "Muros despejados"
+    "Borrar paredes"
   ],
   "Clearing": [
     "Clareira",
@@ -4329,7 +4329,7 @@
   ],
   "Clone campaign": [
     "Clonar campanha",
-    "Campaña de clones"
+    "Clonar campaña"
   ],
   "Close": [
     "Fechar",
@@ -4509,11 +4509,11 @@
   ],
   "Color burn": [
     "Superexposição de cor",
-    "Quema de color"
+    "Subexponer color"
   ],
   "Color dodge": [
     "Subexposição de cor",
-    "Color esquivar"
+    "Sobreexponer color"
   ],
   "Color over the page": [
     "Cor sobre a página",
@@ -4533,11 +4533,11 @@
   ],
   "Colour burn": [
     "Superexposição de cor",
-    "Quemadura de color"
+    "Subexponer color"
   ],
   "Colour dodge": [
     "Subexposição de cor",
-    "Color esquivar"
+    "Sobreexponer color"
   ],
   "Columns": [
     "Colunas",
@@ -4805,7 +4805,7 @@
   ],
   "Confirm delete": [
     "Confirmar exclusão",
-    "Confirmar borrar"
+    "Confirmar eliminación"
   ],
   "Confirm deletion": [
     "Confirmar exclusão",
@@ -4821,7 +4821,7 @@
   ],
   "Confirm remove template": [
     "Confirmar remoção do modelo",
-    "Confirmar la plantilla de eliminación"
+    "Confirmar eliminación de la plantilla"
   ],
   "Confirm undo": [
     "Confirmar desfazer",
@@ -4873,7 +4873,7 @@
   ],
   "Connect to the table before rolling.": [
     "Conecte-se à mesa antes de rolar.",
-    "Conectar a la mesa antes de rodar."
+    "Conéctate a la mesa antes de tirar."
   ],
   "Connect to the table before saving.": [
     "Conecte-se à mesa antes de salvar.",
@@ -4881,7 +4881,7 @@
   ],
   "Connect to the table to search.": [
     "Conecte-se à mesa para pesquisar.",
-    "Conéctese a la tabla para buscar."
+    "Conéctate a la mesa para buscar."
   ],
   "Connect topics": [
     "Conectar tópicos",
@@ -4909,7 +4909,7 @@
   ],
   "Constrained by walls and doors": [
     "Limitado por paredes e portas",
-    "Resistente a paredes y puertas"
+    "Limitado por paredes y puertas"
   ],
   "Contact email": [
     "E-mail de contato",
@@ -5089,7 +5089,7 @@
   ],
   "Core channel": [
     "Canal do Gravewright Core",
-    "Canal básico"
+    "Canal del núcleo"
   ],
   "Correct walls: {0}/{1}. Correct non-walls: {2}/{3}. Maps awaiting both classes: {4}.": [
     "Paredes corretas: {0}/{1}. Não paredes corretas: {2}/{3}. Mapas aguardando ambas as classes: {4}.",
@@ -5133,7 +5133,7 @@
   ],
   "Could not change handout access.": [
     "Não foi possível alterar o acesso ao material compartilhado.",
-    "No se pudo cambiar el acceso a la entrega."
+    "No se pudo cambiar el acceso al material."
   ],
   "Could not change the card. Refreshing the scene…": [
     "Não foi possível alterar a carta. Atualizando a cena…",
@@ -5353,7 +5353,7 @@
   ],
   "Could not load your cards.": [
     "Não foi possível carregar suas cartas.",
-    "No se pudo cargar sus tarjetas."
+    "No se pudieron cargar tus cartas."
   ],
   "Could not move the image. Refreshing the scene…": [
     "Não foi possível mover a imagem. Atualizando a cena…",
@@ -5429,7 +5429,7 @@
   ],
   "Could not roll.": [
     "Não foi possível rolar.",
-    "No podía rodar."
+    "No se pudo tirar."
   ],
   "Could not run the test.": [
     "Não foi possível executar o teste.",
@@ -5549,7 +5549,7 @@
   ],
   "Could not update the lobby.": [
     "Não foi possível atualizar o lobby.",
-    "No se pudo actualizar el vestíbulo."
+    "No se pudo actualizar la sala de espera."
   ],
   "Could not update the scene image.": [
     "Não foi possível atualizar a imagem da cena.",
@@ -5617,15 +5617,15 @@
   ],
   "Cover image": [
     "Imagem da capa",
-    "Imagen de la cubierta"
+    "Imagen de portada"
   ],
   "Cover image URL": [
     "URL da imagem da capa",
-    "URL de la imagen de cubierta"
+    "URL de la imagen de portada"
   ],
   "Cover image preview": [
     "Prévia da imagem de capa",
-    "Vista previa de la imagen de cubierta"
+    "Vista previa de la portada"
   ],
   "Cracked skull": [
     "Caveira rachada",
@@ -5649,15 +5649,15 @@
   ],
   "Create Item": [
     "Criar item",
-    "Crear elemento"
+    "Crear objeto"
   ],
   "Create Journal": [
     "Criar diário",
-    "Crear revista"
+    "Crear diario"
   ],
   "Create a character": [
     "Criar personagem",
-    "Crear un carácter"
+    "Crear un personaje"
   ],
   "Create a clock in this campaign first.": [
     "Crie um relógio nesta campanha primeiro.",
@@ -5801,15 +5801,15 @@
   ],
   "Create quest": [
     "Criar missão",
-    "Crear búsqueda"
+    "Crear misión"
   ],
   "Create quest board": [
     "Criar quadro de missões",
-    "Crear un tablero de búsqueda"
+    "Crear tablón de misiones"
   ],
   "Create roll table": [
     "Criar tabela de rolagem",
-    "Crear mesa de rollos"
+    "Crear tabla de tiradas"
   ],
   "Create scene": [
     "Criar cena",
@@ -5825,7 +5825,7 @@
   ],
   "Create streamer link": [
     "Criar link para transmissão",
-    "Crear enlace de secuencia"
+    "Crear enlace para streamer"
   ],
   "Create subfolder": [
     "Criar subpasta",
@@ -5909,7 +5909,7 @@
   ],
   "Current": [
     "Atual",
-    "Corriente"
+    "Actual"
   ],
   "Current campaign": [
     "Campanha atual",
@@ -5957,7 +5957,7 @@
   ],
   "Custom shader": [
     "Shader personalizado",
-    "Sombreador personalizado"
+    "Shader personalizado"
   ],
   "Customize": [
     "Personalizar",
@@ -6021,7 +6021,7 @@
   ],
   "Darken": [
     "Escurecer",
-    "Oscuro"
+    "Oscurecer"
   ],
   "Darkness": [
     "Escuridão",
@@ -6097,11 +6097,11 @@
   ],
   "Deck created.": [
     "Baralho criado.",
-    "Deck creado."
+    "Mazo creado."
   ],
   "Deck creation failed.": [
     "Não foi possível criar o baralho.",
-    "La creación de cubierta falló."
+    "No se pudo crear el mazo."
   ],
   "Deck definition not found.": [
     "Definição de baralho não encontrada.",
@@ -6113,15 +6113,15 @@
   ],
   "Deck is empty.": [
     "O baralho está vazio.",
-    "La cubierta está vacía."
+    "El mazo está vacío."
   ],
   "Deck is no longer available.": [
     "O baralho não está mais disponível.",
-    "La cubierta ya no está disponible."
+    "El mazo ya no está disponible."
   ],
   "Deck name": [
     "Nome do baralho",
-    "Nombre de la cubierta"
+    "Nombre del mazo"
   ],
   "Deck not found.": [
     "Baralho não encontrado.",
@@ -6133,11 +6133,11 @@
   ],
   "Deck removed.": [
     "Baralho removido.",
-    "Deck removido."
+    "Mazo eliminado."
   ],
   "Deck shuffled.": [
     "Baralho embaralhado.",
-    "Baraja barajada."
+    "Mazo barajado."
   ],
   "Deck “{0}” created and available at the table.": [
     "Baralho “{0}” criado e disponível na mesa.",
@@ -6153,7 +6153,7 @@
   ],
   "Decks in play": [
     "Baralhos em jogo",
-    "Decks en juego"
+    "Mazos en juego"
   ],
   "Decline": [
     "Recusar",
@@ -6293,7 +6293,7 @@
   ],
   "Delete asset": [
     "Excluir arquivo",
-    "Suprimir el activo"
+    "Eliminar recurso"
   ],
   "Delete at most 32 objects with On destroy handlers at a time.": [
     "Exclua no máximo 32 objetos com eventos Ao destruir por vez.",
@@ -6305,7 +6305,7 @@
   ],
   "Delete block “{name}” and all of its content?": [
     "Excluir o bloco “{name}” e todo o seu conteúdo?",
-    "Suprímase el bloque “{name}” y todo su contenido?"
+    "¿Eliminar el bloque “{name}” y todo su contenido?"
   ],
   "Delete board markers": [
     "Excluir marcadores do tabuleiro",
@@ -6357,7 +6357,7 @@
   ],
   "Delete item": [
     "Excluir item",
-    "Eliminar elemento"
+    "Eliminar objeto"
   ],
   "Delete journal": [
     "Excluir diário",
@@ -6697,7 +6697,7 @@
   ],
   "Difference": [
     "Diferença",
-    "Variación"
+    "Diferencia"
   ],
   "Difficulty per die": [
     "Dificuldade por dado",
@@ -6833,7 +6833,7 @@
   ],
   "Dismiss checklist": [
     "Dispensar lista de preparação",
-    "Lista de verificación de retirada"
+    "Ocultar la lista de preparación"
   ],
   "Display": [
     "Visualização",
@@ -6845,7 +6845,7 @@
   ],
   "Disposition": [
     "Disposição",
-    "Medidas adoptadas"
+    "Actitud"
   ],
   "Dispositions": [
     "Disposições",
@@ -6853,7 +6853,7 @@
   ],
   "Distance falloff": [
     "Atenuação por distância",
-    "Fallo a distancia"
+    "Atenuación por distancia"
   ],
   "Distribute fields": [
     "Distribuir campos",
@@ -7053,7 +7053,7 @@
   ],
   "Drag an image onto the map to place it.": [
     "Arraste uma imagem para o mapa para posicioná-la.",
-    "Arrastre una imagen al mapa para colocarlo."
+    "Arrastra una imagen al mapa para colocarla."
   ],
   "Drag an output into empty space to choose a node, or onto an input to connect it.": [
     "Arraste uma saída para um espaço vazio para escolher um nó, ou até uma entrada para conectá-la.",
@@ -7157,7 +7157,7 @@
   ],
   "Drag to resize": [
     "Arraste para redimensionar",
-    "Arrastre para redimensionar"
+    "Arrastra para cambiar el tamaño"
   ],
   "Drag to select · Shift separates an endpoint · Double-click splits": [
     "Arraste para selecionar · Shift separa uma extremidade · Clique duplo divide o segmento",
@@ -7165,7 +7165,7 @@
   ],
   "Drag to table": [
     "Arraste para a mesa",
-    "Arrastre a la tabla"
+    "Arrastrar a la mesa"
   ],
   "Drag to the scene or to a folder": [
     "Arraste para a cena ou para uma pasta",
@@ -7193,11 +7193,11 @@
   ],
   "Draw and reveal in chat": [
     "Comprar e revelar no chat",
-    "Dibujar y revelar en chat"
+    "Robar y revelar en el chat"
   ],
   "Draw cards": [
     "Comprar cartas",
-    "Dibujar cartas"
+    "Robar cartas"
   ],
   "Draw door: in play, left click opens and closes; right click (GM) locks and unlocks": [
     "Desenhar porta: durante o jogo, o botão esquerdo abre e fecha; o botão direito permite ao mestre trancar e destrancar",
@@ -7253,11 +7253,11 @@
   ],
   "Drop highest": [
     "Descartar o maior resultado",
-    "Bajar más alto"
+    "Descartar el mayor"
   ],
   "Drop lowest": [
     "Descartar o menor resultado",
-    "Bajar más bajo"
+    "Descartar el menor"
   ],
   "Drop zone not found on this sheet.": [
     "Área de destino não encontrada nesta ficha.",
@@ -7449,7 +7449,7 @@
   ],
   "Edit character": [
     "Editar personagem",
-    "Editar carácter"
+    "Editar personaje"
   ],
   "Edit clock": [
     "Editar relógio",
@@ -7501,7 +7501,7 @@
   ],
   "Edit table": [
     "Editar mesa",
-    "Editar la tabla"
+    "Editar mesa"
   ],
   "Edit template": [
     "Editar modelo",
@@ -7681,7 +7681,7 @@
   ],
   "Empty shader": [
     "Shader vazio",
-    "Sombreador vacío"
+    "Shader vacío"
   ],
   "Enable": [
     "Ativar",
@@ -7769,7 +7769,7 @@
   ],
   "Enter Gravewright": [
     "Entrar no Gravewright",
-    "Introduzca Gravewright"
+    "Entrar en Gravewright"
   ],
   "Enter a dice expression.": [
     "Digite uma expressão de dados.",
@@ -8149,7 +8149,7 @@
   ],
   "Explode on maximum": [
     "Explodir no valor máximo",
-    "Explotar al máximo"
+    "Explotar con el máximo"
   ],
   "Exploding dice": [
     "Dados explosivos",
@@ -8177,7 +8177,7 @@
   ],
   "Export campaign": [
     "Exportar campanha",
-    "Campaña de exportación"
+    "Exportar campaña"
   ],
   "Export current mapping": [
     "Exportar mapeamento atual",
@@ -8369,7 +8369,7 @@
   ],
   "File and grid": [
     "Arquivo e grade",
-    "Archivo y rejilla"
+    "Archivo y cuadrícula"
   ],
   "File folders": [
     "Pastas de arquivos",
@@ -8429,7 +8429,7 @@
   ],
   "Filter by system": [
     "Filtrar por sistema",
-    "Filtro por sistema"
+    "Filtrar por sistema"
   ],
   "Filter by type": [
     "Filtrar por tipo",
@@ -8441,7 +8441,7 @@
   ],
   "Filter quests": [
     "Filtrar missões",
-    "Filtrar búsquedas"
+    "Filtrar misiones"
   ],
   "Filter recent events": [
     "Filtrar eventos recentes",
@@ -8549,11 +8549,11 @@
   ],
   "Flip selected cards": [
     "Virar cartas selecionadas",
-    "Voltear las tarjetas seleccionadas"
+    "Voltear las cartas seleccionadas"
   ],
   "Flip to back": [
     "Virar para o verso",
-    "Voltear hacia atrás"
+    "Mostrar el reverso"
   ],
   "Floating spectral silhouettes with tails and glowing eyes.": [
     "Silhuetas espectrais flutuantes com caudas e olhos brilhantes.",
@@ -8625,7 +8625,7 @@
   ],
   "Fog changed in the meantime. Reapply your brush.": [
     "A névoa foi alterada. Aplique o pincel novamente.",
-    "La niebla cambió mientras tanto."
+    "La niebla cambió mientras tanto. Vuelve a aplicar el pincel."
   ],
   "Fog of war (F)": [
     "Névoa de guerra (F)",
@@ -8705,7 +8705,7 @@
   ],
   "Forgot password": [
     "Esqueci minha senha",
-    "Olvidé la contraseña"
+    "Olvidé mi contraseña"
   ],
   "Format version": [
     "Versão do formato",
@@ -8785,7 +8785,7 @@
   ],
   "Full sight": [
     "Visão completa",
-    "Vista completa"
+    "Visión completa"
   ],
   "Full vision": [
     "Visão livre",
@@ -8837,7 +8837,7 @@
   ],
   "GM getting started": [
     "Primeiros passos do mestre",
-    "GM empieza"
+    "Primeros pasos del GM"
   ],
   "GM note": [
     "Nota do mestre",
@@ -8877,7 +8877,7 @@
   ],
   "GM-only area": [
     "Área exclusiva do mestre",
-    "Zona exclusivamente GM"
+    "Zona solo para el GM"
   ],
   "GM-only tools will be added here.": [
     "Ferramentas exclusivas do mestre serão adicionadas aqui.",
@@ -8941,7 +8941,7 @@
   ],
   "Generate a join code": [
     "Gerar código de entrada",
-    "Generar un código de unión"
+    "Generar un código de acceso"
   ],
   "Generate a new private scene or update the scene linked to this project. Your project stays editable.": [
     "Gere uma nova cena privada ou atualize a cena vinculada a este projeto. O projeto continua editável.",
@@ -9085,7 +9085,7 @@
   ],
   "Grant access": [
     "Conceder acesso",
-    "Acceso a la subvención"
+    "Dar acceso"
   ],
   "Graph grammar · BSP": [
     "Gramática de grafos · BSP",
@@ -9217,7 +9217,7 @@
   ],
   "Grid calibration": [
     "Calibração da grade",
-    "Calibración de la rejilla"
+    "Calibración de la cuadrícula"
   ],
   "Grid cells": [
     "Células da grade",
@@ -9229,7 +9229,7 @@
   ],
   "Grid mapping": [
     "Mapeamento de grade",
-    "Cartografía de cuadrícula"
+    "Ajuste de la cuadrícula"
   ],
   "Grid opacity": [
     "Opacidade da grade",
@@ -9329,19 +9329,19 @@
   ],
   "Handout access removed": [
     "Acesso ao material removido",
-    "Acceso de distribución eliminado"
+    "Acceso al material retirado"
   ],
   "Handout presented at the table": [
     "Material apresentado na mesa",
-    "Folleto presentado en la mesa"
+    "Material presentado en la mesa"
   ],
   "Handout shared with players": [
     "Material compartilhado com os jogadores",
-    "Entrega compartida con los jugadores"
+    "Material compartido con los jugadores"
   ],
   "Handout type": [
     "Tipo de material",
-    "Tipo de folleto"
+    "Tipo de material"
   ],
   "Hard light": [
     "Luz dura",
@@ -9349,7 +9349,7 @@
   ],
   "Hard-edged cut, no halo or animated flame. Light.": [
     "Bordas nítidas, sem halo ou chama animada. Leve.",
-    "Corte de filo duro, no halo ni llama animada."
+    "Corte de borde duro, sin halo ni llama animada. Ligero."
   ],
   "Has triggering token": [
     "Possui token de origem",
@@ -9425,7 +9425,7 @@
   ],
   "Hidden card": [
     "Carta oculta",
-    "Tarjeta oculta"
+    "Carta oculta"
   ],
   "Hidden controls keep their keyboard shortcuts. Settings always remain available from the table logo.": [
     "Os controles ocultos mantêm seus atalhos. As configurações continuam disponíveis pelo logotipo da mesa.",
@@ -9577,7 +9577,7 @@
   ],
   "I am ready": [
     "Estou pronto",
-    "Estoy listo."
+    "Estoy listo"
   ],
   "Ice": [
     "Gelo",
@@ -9705,7 +9705,7 @@
   ],
   "Import asset package": [
     "Importar pacote de arquivos",
-    "Paquete de activos de importación"
+    "Importar paquete de recursos"
   ],
   "Import assets": [
     "Importar assets",
@@ -9713,7 +9713,7 @@
   ],
   "Import campaign": [
     "Importar campanha",
-    "Campaña de importación"
+    "Importar campaña"
   ],
   "Import creates a new GM-only scene. The background image cannot be split back into Builder tiles or layers.": [
     "A importação cria uma nova cena exclusiva do GM. A imagem de fundo não pode ser separada em tiles ou camadas do Builder.",
@@ -9721,7 +9721,7 @@
   ],
   "Import everything into table": [
     "Importar tudo na mesa",
-    "Importar todo en la tabla"
+    "Importar todo en la mesa"
   ],
   "Import interrupted. Imported images: {count}. Retry to continue from the remaining images.": [
     "Importação interrompida. Imagens importadas: {count}. Tente novamente para continuar com as imagens restantes.",
@@ -9729,7 +9729,7 @@
   ],
   "Import into table": [
     "Importar para a mesa",
-    "Importar en el cuadro"
+    "Importar en la mesa"
   ],
   "Import mapping JSON": [
     "Importar mapeamento JSON",
@@ -9841,7 +9841,7 @@
   ],
   "Independent rolls": [
     "Rolagens independentes",
-    "Rollos independientes"
+    "Tiradas independientes"
   ],
   "Individual mixer": [
     "Mixer individual",
@@ -11017,7 +11017,7 @@
   ],
   "Invitation accepted. The table was added to your list.": [
     "Convite aceito. A mesa foi adicionada à sua lista.",
-    "Invitación aceptada. La tabla fue añadida a su lista."
+    "Invitación aceptada. La mesa se añadió a tu lista."
   ],
   "Invitation code": [
     "Código de convite",
@@ -11097,7 +11097,7 @@
   ],
   "Item name": [
     "Nome do item",
-    "Nombre del elemento"
+    "Nombre del objeto"
   ],
   "Item name is required.": [
     "Informe o nome do item.",
@@ -11113,11 +11113,11 @@
   ],
   "Item type": [
     "Tipo de item",
-    "Tipo de elemento"
+    "Tipo de objeto"
   ],
   "Item types": [
     "Tipos de itens",
-    "Tipos de elementos"
+    "Tipos de objetos"
   ],
   "Items": [
     "Itens",
@@ -11125,7 +11125,7 @@
   ],
   "Items changed": [
     "Itens alterados",
-    "Elementos modificados"
+    "Objetos modificados"
   ],
   "Items must use the table's assigned ruleset.": [
     "Os itens devem usar o sistema de regras atribuído pela mesa.",
@@ -11145,11 +11145,11 @@
   ],
   "Join a table": [
     "Entrar em uma mesa",
-    "Únete a una mesa"
+    "Unirse a una mesa"
   ],
   "Join campaign": [
     "Entrar na campanha",
-    "Únete a la campaña"
+    "Unirse a la campaña"
   ],
   "Join codes": [
     "Códigos de entrada",
@@ -11157,7 +11157,7 @@
   ],
   "Join table": [
     "Entrar na mesa",
-    "Únete a la mesa"
+    "Unirse a la mesa"
   ],
   "Journal": [
     "Diário",
@@ -11209,7 +11209,7 @@
   ],
   "Journals and quest links": [
     "Diários e links de missão",
-    "Revistas y enlaces de búsqueda"
+    "Diarios y enlaces de misiones"
   ],
   "Journals and quests": [
     "Diários e missões",
@@ -11305,7 +11305,7 @@
   ],
   "Kind": [
     "Tipo",
-    "Amable"
+    "Tipo"
   ],
   "Kitchen": [
     "Cozinha",
@@ -11545,7 +11545,7 @@
   ],
   "Light buffer": [
     "Buffer de iluminação",
-    "Buffer ligero"
+    "Búfer de luz"
   ],
   "Light color": [
     "Cor da luz",
@@ -11613,7 +11613,7 @@
   ],
   "Lighten": [
     "Clarear",
-    "Aligerar"
+    "Aclarar"
   ],
   "Lighting": [
     "Iluminação",
@@ -11705,7 +11705,7 @@
   ],
   "Linked to actor": [
     "Vinculado ao personagem",
-    "Vinculado con el actor"
+    "Vinculado al personaje"
   ],
   "Links": [
     "Links",
@@ -11737,7 +11737,7 @@
   ],
   "Live at the table": [
     "Em uso na mesa",
-    "Vive en la mesa"
+    "En directo en la mesa"
   ],
   "Living arcane eye with an iris, vertical pupil, and pulsing veins.": [
     "Olho arcano vivo com íris, pupila vertical e veias pulsantes.",
@@ -11789,7 +11789,7 @@
   ],
   "Lobby and ready check": [
     "Sala de espera e confirmação de presença",
-    "Lobby y comprobación lista"
+    "Sala de espera y comprobación de listos"
   ],
   "Local package installed from ZIP.": [
     "Pacote local instalado do ZIP.",
@@ -11817,7 +11817,7 @@
   ],
   "Location": [
     "Localização",
-    "Zona"
+    "Lugar"
   ],
   "Lock": [
     "Bloquear",
@@ -11833,7 +11833,7 @@
   ],
   "Lock movement": [
     "Bloquear movimento",
-    "Movimiento de bloqueo"
+    "Bloquear movimiento"
   ],
   "Lock or unlock editing": [
     "Bloquear ou desbloquear edição",
@@ -11885,7 +11885,7 @@
   ],
   "Loop continuously": [
     "Repetir continuamente",
-    "Bucle continuamente"
+    "Repetir sin parar"
   ],
   "Loop playlist": [
     "Repetir lista",
@@ -12001,7 +12001,7 @@
   ],
   "Manage table": [
     "Gerenciar mesa",
-    "Administrar la tabla"
+    "Gestionar mesa"
   ],
   "Manage token conditions": [
     "Gerenciar condições dos tokens",
@@ -12145,7 +12145,7 @@
   ],
   "Map grid": [
     "Grade do mapa",
-    "Red de mapas"
+    "Cuadrícula del mapa"
   ],
   "Map image": [
     "Imagem do mapa",
@@ -12461,7 +12461,7 @@
   ],
   "Measurement visibility seconds": [
     "Duração da medição na tela (segundos)",
-    "Segmentos de visibilidad de la medición"
+    "Segundos de visibilidad de la medición"
   ],
   "Mechanism": [
     "Mecanismo",
@@ -12473,7 +12473,7 @@
   ],
   "Media": [
     "Mídia",
-    "Medios de comunicación"
+    "Multimedia"
   ],
   "Medieval": [
     "Medieval",
@@ -12541,7 +12541,7 @@
   ],
   "Message… (/ for commands)": [
     "Mensagem... (/ para comandos)",
-    "Mensaje... (/ para comandos)"
+    "Mensaje… (/ para comandos)"
   ],
   "Metallic surface with specular ridges and liquid interference.": [
     "Superfície metálica com cristas reflexivas e ondulações sobrepostas.",
@@ -12677,7 +12677,7 @@
   ],
   "Module cleanup timed out": [
     "O tempo limite para encerrar o módulo foi excedido",
-    "Tiempo de limpieza del módulo"
+    "El cierre del módulo tardó demasiado"
   ],
   "Module image packs": [
     "Pacotes de imagens de módulos",
@@ -12857,7 +12857,7 @@
   ],
   "Move out of folder": [
     "Mover para fora da pasta",
-    "Mover de la carpeta"
+    "Sacar de la carpeta"
   ],
   "Move quest to": [
     "Mover missão para",
@@ -12889,7 +12889,7 @@
   ],
   "Move to composition": [
     "Mover para composição",
-    "Pasar a la composición"
+    "Mover a la composición"
   ],
   "Move to folder": [
     "Mover para pasta",
@@ -13005,7 +13005,7 @@
   ],
   "My roll": [
     "Minha rolagem",
-    "Mi rollo"
+    "Mi tirada"
   ],
   "N": [
     "N",
@@ -13097,7 +13097,7 @@
   ],
   "Navigate without loading for the table": [
     "Navegar sem ativar para a mesa",
-    "Navegar sin carga para la mesa"
+    "Navegar sin cargarla para la mesa"
   ],
   "Navigating": [
     "Em navegação",
@@ -13153,7 +13153,7 @@
   ],
   "New character": [
     "Novo personagem",
-    "Nuevo carácter"
+    "Personaje nuevo"
   ],
   "New checklist entry": [
     "Novo item do checklist",
@@ -13245,7 +13245,7 @@
   ],
   "New role": [
     "Nova função",
-    "Nueva función"
+    "Nuevo rol"
   ],
   "New scene": [
     "Nova cena",
@@ -13273,7 +13273,7 @@
   ],
   "New table": [
     "Nova mesa",
-    "Nuevo cuadro"
+    "Nueva mesa"
   ],
   "New text page": [
     "Nova página de texto",
@@ -13361,7 +13361,7 @@
   ],
   "No active asset packages.": [
     "Nenhum pacote de arquivos ativo.",
-    "No hay paquetes activos."
+    "No hay paquetes de recursos activos."
   ],
   "No active content package.": [
     "Nenhum pacote de conteúdo ativo.",
@@ -13449,7 +13449,7 @@
   ],
   "No character": [
     "Nenhum personagem",
-    "Sin carácter"
+    "Sin personaje"
   ],
   "No characters are visible to this player.": [
     "Nenhum personagem está visível para este jogador.",
@@ -13517,7 +13517,7 @@
   ],
   "No deck available": [
     "Nenhum baralho disponível",
-    "No hay cubierta disponible"
+    "No hay ningún mazo disponible"
   ],
   "No deck in play.": [
     "Nenhum baralho em jogo.",
@@ -13629,11 +13629,11 @@
   ],
   "No items in this table.": [
     "Não há itens nesta mesa.",
-    "No hay elementos en esta tabla."
+    "No hay objetos en esta mesa."
   ],
   "No items yet.": [
     "Ainda não há itens.",
-    "Aún no hay artículos."
+    "Aún no hay objetos."
   ],
   "No journal entries are available. Add an entry in the journal first.": [
     "Nenhum diário disponível. Crie uma entrada no diário primeiro.",
@@ -13645,7 +13645,7 @@
   ],
   "No journals have been created yet.": [
     "Nenhum diário criado ainda.",
-    "Todavía no se han creado revistas."
+    "Aún no se ha creado ningún diario."
   ],
   "No layers yet. Create a named layer to start building.": [
     "Ainda não há camadas. Crie uma camada com nome para começar a montar o mapa.",
@@ -13765,7 +13765,7 @@
   ],
   "No player found to whisper to.": [
     "Nenhum jogador disponível para receber uma mensagem privada.",
-    "Ningún jugador se encontró a quien susurrar."
+    "No se encontró ningún jugador a quien susurrar."
   ],
   "No players at this table.": [
     "Nenhum jogador nesta mesa.",
@@ -13869,7 +13869,7 @@
   ],
   "No ruleset provides a sheet for this table.": [
     "Nenhum sistema de regras fornece uma ficha para esta mesa.",
-    "Ninguna regla proporciona una hoja para esta tabla."
+    "Ningún sistema de reglas ofrece una ficha para esta mesa."
   ],
   "No rulesets available.": [
     "Nenhum sistema de regras disponível.",
@@ -13941,11 +13941,11 @@
   ],
   "No tables available": [
     "Nenhuma mesa disponível",
-    "No hay cuadros disponibles"
+    "No hay mesas disponibles"
   ],
   "No tables match your search.": [
     "Nenhuma mesa corresponde à sua pesquisa.",
-    "Ninguna tabla coincide con tu búsqueda."
+    "Ninguna mesa coincide con tu búsqueda."
   ],
   "No tables yet.": [
     "Nenhuma mesa ainda.",
@@ -14129,7 +14129,7 @@
   ],
   "Now Playing": [
     "Em reprodução",
-    "Ahora jugando"
+    "Reproduciendo"
   ],
   "Number": [
     "Número",
@@ -14381,7 +14381,7 @@
   ],
   "One shot": [
     "Uma vez",
-    "Un disparo"
+    "Una sola vez"
   ],
   "Online": [
     "Conectado",
@@ -14561,7 +14561,7 @@
   ],
   "Only the GM can manage targeted handouts.": [
     "Somente o mestre pode gerenciar materiais compartilhados com jogadores específicos.",
-    "Sólo el MM puede gestionar las donaciones específicas."
+    "Solo el GM puede gestionar el material para jugadores concretos."
   ],
   "Only the GM can manage the streamer link.": [
     "Somente o mestre pode gerenciar o link do streamer.",
@@ -14629,7 +14629,7 @@
   ],
   "Only the current combatant can hold their turn.": [
     "Somente o combatente atual pode adiar seu turno.",
-    "Sólo el combatiente actual puede mantener su turno."
+    "Solo el combatiente actual puede retrasar su turno."
   ],
   "Only the game master can change what this table runs.": [
     "Somente o mestre do jogo pode alterar o que esta mesa executa.",
@@ -14789,7 +14789,7 @@
   ],
   "Open item": [
     "Abrir item",
-    "Abrir elemento"
+    "Abrir objeto"
   ],
   "Open journal": [
     "Abrir diário",
@@ -14833,7 +14833,7 @@
   ],
   "Open sheet": [
     "Abrir ficha",
-    "Abrir la hoja"
+    "Abrir ficha"
   ],
   "Open the Audio layer to place a source on the map.": [
     "Abra a camada de áudio para colocar uma fonte no mapa.",
@@ -15341,7 +15341,7 @@
   ],
   "Particles and shaders. They light nothing.": [
     "Partículas e shaders. Não emitem luz.",
-    "Partículas y sombras."
+    "Partículas y shaders. No iluminan nada."
   ],
   "Pass": [
     "Liberar",
@@ -15361,11 +15361,11 @@
   ],
   "Password reset.": [
     "Senha redefinida.",
-    "Reiniciar contraseña."
+    "Contraseña restablecida."
   ],
   "Password reset. You can now sign in.": [
     "Senha redefinida. Você já pode entrar.",
-    "Reiniciar contraseña. Ahora puede iniciar sesión."
+    "Contraseña restablecida. Ya puedes iniciar sesión."
   ],
   "Past events": [
     "Eventos passados",
@@ -15409,11 +15409,11 @@
   ],
   "Patron's image": [
     "Imagem do contratante",
-    "Imagen del patrón"
+    "Imagen de quien da la misión"
   ],
   "Pattern & motion": [
     "Padrão e movimento",
-    "& Movimiento del patrón"
+    "Patrón y movimiento"
   ],
   "Pattern and motion": [
     "Padrão e movimento",
@@ -15813,7 +15813,7 @@
   ],
   "Ping the board": [
     "Sinalizar no tabuleiro",
-    "Ping el tablero"
+    "Señalar en el tablero"
   ],
   "Pinned": [
     "Fixada",
@@ -15841,7 +15841,7 @@
   ],
   "Place Spatial Sound": [
     "Posicionar som espacial",
-    "Sonido espacial"
+    "Colocar sonido espacial"
   ],
   "Place an Empty Object": [
     "Colocar um objeto vazio",
@@ -15853,7 +15853,7 @@
   ],
   "Place in Scene": [
     "Posicionar na cena",
-    "Lugar en escena"
+    "Colocar en la escena"
   ],
   "Place light": [
     "Posicionar luz",
@@ -15961,7 +15961,7 @@
   ],
   "Player joined the table": [
     "O jogador entrou na mesa",
-    "Jugador se unió a la mesa"
+    "Un jugador se unió a la mesa"
   ],
   "Player left the table": [
     "O jogador deixou a mesa",
@@ -15989,7 +15989,7 @@
   ],
   "Player-visible area": [
     "Área visível aos jogadores",
-    "Área visible para jugadores"
+    "Zona visible para los jugadores"
   ],
   "Players": [
     "Jogadores",
@@ -16049,7 +16049,7 @@
   ],
   "Playing": [
     "Em reprodução",
-    "Jugar"
+    "Reproduciendo"
   ],
   "Playing card…": [
     "Jogando carta…",
@@ -16393,7 +16393,7 @@
   ],
   "Previous role": [
     "Função anterior",
-    "Función anterior"
+    "Rol anterior"
   ],
   "Previous round": [
     "Rodada anterior",
@@ -16485,7 +16485,7 @@
   ],
   "Progress": [
     "Progresso",
-    "Progresos"
+    "Progreso"
   ],
   "Progress clock not found or access denied.": [
     "Relógio de progresso não encontrado ou acesso negado.",
@@ -16581,7 +16581,7 @@
   ],
   "Public policy": [
     "Política pública",
-    "Orden público"
+    "Política pública"
   ],
   "Publish this artwork separately so behaviors can change its material or visibility during play.": [
     "Gere esta imagem separadamente para que os comportamentos possam mudar seu material ou sua visibilidade durante o jogo.",
@@ -16673,7 +16673,7 @@
   ],
   "Quest description": [
     "Descrição da missão",
-    "Descripción de la búsqueda"
+    "Descripción de la misión"
   ],
   "Quest giver": [
     "Contratante",
@@ -16693,11 +16693,11 @@
   ],
   "Quest title": [
     "Título da missão",
-    "Título de búsqueda"
+    "Título de la misión"
   ],
   "Quest to add": [
     "Missão a adicionar",
-    "Búsqueda para añadir"
+    "Misión que añadir"
   ],
   "Quests": [
     "Missões",
@@ -16733,7 +16733,7 @@
   ],
   "Radii are in grid cells. Walls block the light.": [
     "Os raios estão em células de grade. As paredes bloqueiam a luz.",
-    "Los radios están en las celdas."
+    "Los radios se miden en celdas. Las paredes bloquean la luz."
   ],
   "Radii use grid cells. Walls block light.": [
     "Os raios usam células da grade. Paredes bloqueiam a luz.",
@@ -16785,7 +16785,7 @@
   ],
   "Range (units)": [
     "Alcance (unidades)",
-    "Intervalo (unidades)"
+    "Alcance (unidades)"
   ],
   "Range is in grid cells. 0 sees as far as the walls allow.": [
     "Alcance em células da grade. Zero permite enxergar até onde as paredes permitirem.",
@@ -16793,7 +16793,7 @@
   ],
   "Raster tile size": [
     "Tamanho dos blocos de imagem",
-    "Tamaño de la baldosa"
+    "Tamaño de los mosaicos"
   ],
   "Reached": [
     "Atingido",
@@ -16857,7 +16857,7 @@
   ],
   "Read-only streamer link": [
     "Link de transmissão somente de leitura",
-    "Enlace de serpentín de solo lectura"
+    "Enlace para streamer de solo lectura"
   ],
   "Readable book": [
     "Livro interativo",
@@ -16885,7 +16885,7 @@
   ],
   "Ready check": [
     "Confirmação de presença",
-    "Comprobación lista"
+    "Comprobación de listos"
   ],
   "Ready check is disabled.": [
     "A verificação de prontidão está desativada.",
@@ -17001,7 +17001,7 @@
   ],
   "Reduced motion, light blur, and essential shadows.": [
     "Menos animações, desfoque leve e sombras essenciais.",
-    "Movimiento reducido, borroso de luz y sombras esenciales."
+    "Movimiento reducido, desenfoque ligero y sombras esenciales."
   ],
   "Reeds": [
     "Juncos",
@@ -17185,7 +17185,7 @@
   ],
   "Remove deck": [
     "Remover baralho",
-    "Eliminar baraja"
+    "Eliminar mazo"
   ],
   "Remove defeated": [
     "Remover derrota",
@@ -17193,7 +17193,7 @@
   ],
   "Remove die": [
     "Remover dado",
-    "Eliminar morir"
+    "Quitar dado"
   ],
   "Remove entry": [
     "Remover entrada",
@@ -17221,7 +17221,7 @@
   ],
   "Remove from table": [
     "Remover da mesa",
-    "Eliminar de la tabla"
+    "Quitar de la mesa"
   ],
   "Remove from table (discard)": [
     "Remover da mesa (descartar)",
@@ -17309,7 +17309,7 @@
   ],
   "Remove table": [
     "Remover mesa",
-    "Eliminar tabla"
+    "Eliminar mesa"
   ],
   "Remove template": [
     "Remover modelo",
@@ -17501,7 +17501,7 @@
   ],
   "Reset password": [
     "Redefinir senha",
-    "Reiniciar contraseña"
+    "Restablecer contraseña"
   ],
   "Reset test": [
     "Reiniciar teste",
@@ -17553,7 +17553,7 @@
   ],
   "Resource or grant not found.": [
     "Recurso ou permissão não encontrado.",
-    "No se han encontrado recursos o subvenciones."
+    "No se encontró el recurso o el permiso."
   ],
   "Resource type": [
     "Tipo de recurso",
@@ -17613,11 +17613,11 @@
   ],
   "Restore point created": [
     "Ponto de restauração criado",
-    "Restaurar el punto creado"
+    "Punto de restauración creado"
   ],
   "Restore point deleted": [
     "Ponto de restauração excluído",
-    "Restaurar el punto eliminado"
+    "Punto de restauración eliminado"
   ],
   "Restore this version": [
     "Restaurar esta versão",
@@ -17673,7 +17673,7 @@
   ],
   "Return to tables": [
     "Voltar às mesas",
-    "Volver a tablas"
+    "Volver a las mesas"
   ],
   "Return torch": [
     "Retornar tocha",
@@ -17749,15 +17749,15 @@
   ],
   "Revoke code": [
     "Revogar código",
-    "Código de revocación"
+    "Revocar código"
   ],
   "Revoke streamer link": [
     "Revogar link para transmissão",
-    "Revocar enlace de serpentina"
+    "Revocar enlace para streamer"
   ],
   "Revoke this code? It will stop working immediately.": [
     "Revogar este código? Ele deixará de funcionar imediatamente.",
-    "¿Revocar este código?"
+    "¿Revocar este código? Dejará de funcionar de inmediato."
   ],
   "Revoked": [
     "Revogado",
@@ -17805,7 +17805,7 @@
   ],
   "Role: {role}": [
     "Função: {role}",
-    "Función: {role}"
+    "Rol: {role}"
   ],
   "Roll": [
     "Rolar",
@@ -17813,11 +17813,11 @@
   ],
   "Roll 2d20 and keep the highest.": [
     "Role 2d20 e mantenha o maior resultado.",
-    "Rodar 2d20 y mantener el más alto."
+    "Tira 2d20 y conserva el mayor."
   ],
   "Roll 2d20 and keep the lowest.": [
     "Role 2d20 e mantenha o menor resultado.",
-    "Rodar 2d20 y mantener el más bajo."
+    "Tira 2d20 y conserva el menor."
   ],
   "Roll 4d6 and drop the lowest die for each repetition.": [
     "Role 4d6 e descarte o menor dado em cada repetição.",
@@ -17825,7 +17825,7 @@
   ],
   "Roll breakdown": [
     "Detalhamento da rolagem",
-    "Desglose por rollos"
+    "Desglose de la tirada"
   ],
   "Roll details": [
     "Detalhes da rolagem",
@@ -17881,7 +17881,7 @@
   ],
   "Roll saved action": [
     "Rolar ação salva",
-    "Lanzar acción guardada"
+    "Tirar acción guardada"
   ],
   "Roll sent to chat.": [
     "Rolagem enviada ao chat.",
@@ -17909,7 +17909,7 @@
   ],
   "Roll {0}": [
     "Rolar {0}",
-    "Lanzar {0}"
+    "Tirar {0}"
   ],
   "Rolling…": [
     "Rolando…",
@@ -18101,7 +18101,7 @@
   ],
   "Ruleset changed": [
     "Sistema de regras alterado",
-    "Cambio del conjunto de reglas"
+    "Sistema de reglas cambiado"
   ],
   "Ruleset disabled.": [
     "Sistema de regras desativado.",
@@ -18677,7 +18677,7 @@
   ],
   "Search Gravewright": [
     "Pesquisar no Gravewright",
-    "Buscar Gravewright"
+    "Buscar en Gravewright"
   ],
   "Search Items": [
     "Pesquisar itens",
@@ -18689,7 +18689,7 @@
   ],
   "Search actors": [
     "Pesquisar personagens",
-    "Agentes de búsqueda"
+    "Buscar personajes"
   ],
   "Search actors, items, journals, scenes and compendiums": [
     "Pesquisar personagens, itens, diários, cenas e compêndios",
@@ -18697,7 +18697,7 @@
   ],
   "Search actors...": [
     "Pesquisar personagens…",
-    "Buscar actores..."
+    "Buscar personajes…"
   ],
   "Search ambient sounds": [
     "Pesquisar sons ambientes",
@@ -18725,7 +18725,7 @@
   ],
   "Search campaign": [
     "Pesquisar campanha",
-    "Campaña de búsqueda"
+    "Buscar en la campaña"
   ],
   "Search campaign resources": [
     "Buscar recursos da campanha",
@@ -18733,7 +18733,7 @@
   ],
   "Search characters": [
     "Pesquisar personagens",
-    "Buscar caracteres"
+    "Buscar personajes"
   ],
   "Search compendiums": [
     "Pesquisar compêndios",
@@ -18769,11 +18769,11 @@
   ],
   "Search items": [
     "Pesquisar itens",
-    "Buscar elementos"
+    "Buscar objetos"
   ],
   "Search journals": [
     "Pesquisar diários",
-    "Buscar revistas"
+    "Buscar diarios"
   ],
   "Search modules": [
     "Buscar módulos",
@@ -18789,7 +18789,7 @@
   ],
   "Search pages": [
     "Pesquisar páginas",
-    "Páginas de búsqueda"
+    "Buscar páginas"
   ],
   "Search pages…": [
     "Pesquisar páginas…",
@@ -18825,7 +18825,7 @@
   ],
   "Search tables": [
     "Pesquisar mesas",
-    "Buscar tablas"
+    "Buscar mesas"
   ],
   "Search the table library": [
     "Pesquisar na biblioteca da mesa",
@@ -18861,7 +18861,7 @@
   ],
   "Secret roll": [
     "Rolagem secreta",
-    "Rollo secreto"
+    "Tirada secreta"
   ],
   "Secret roll, only the GM sees it": [
     "Rolagem secreta: somente o mestre vê o resultado",
@@ -18877,7 +18877,7 @@
   ],
   "Section level": [
     "Nível de seção",
-    "Categoría de sección"
+    "Nivel de la sección"
   ],
   "Section name": [
     "Nome de seção",
@@ -19045,7 +19045,7 @@
   ],
   "Selected items": [
     "Itens selecionados",
-    "Elementos seleccionados"
+    "Objetos seleccionados"
   ],
   "Selected material": [
     "Material selecionado",
@@ -19113,7 +19113,7 @@
   ],
   "Send to back": [
     "Enviar para trás",
-    "Enviar a la espalda"
+    "Enviar al fondo"
   ],
   "Send to everyone": [
     "Enviar a todos",
@@ -19165,7 +19165,7 @@
   ],
   "Session snapshots": [
     "Pontos de restauração da sessão",
-    "Snapshots de sesión"
+    "Instantáneas de sesión"
   ],
   "Session step": [
     "Etapa da sessão",
@@ -19325,7 +19325,7 @@
   ],
   "Shader presets": [
     "Predefinições de shader",
-    "Preajustes de sombra"
+    "Preajustes de shader"
   ],
   "Shader preview compilation failed": [
     "Falha ao compilar a prévia do shader",
@@ -19377,7 +19377,7 @@
   ],
   "Share as a targeted handout": [
     "Compartilhar com jogadores específicos",
-    "Compartir como folleto específico"
+    "Compartir con jugadores concretos"
   ],
   "Share my pointer": [
     "Compartilhar meu ponteiro",
@@ -19409,7 +19409,7 @@
   ],
   "Sheet layout is missing a body.": [
     "O layout da ficha não tem corpo.",
-    "Le falta un cuerpo."
+    "Al diseño de la ficha le falta el cuerpo."
   ],
   "Sheet layout is nested too deeply.": [
     "O layout da ficha está muito aninhado.",
@@ -19529,7 +19529,7 @@
   ],
   "Show front": [
     "Mostrar frente",
-    "Mostrar delante"
+    "Mostrar el anverso"
   ],
   "Show game masters": [
     "Mostrar mestres",
@@ -19765,7 +19765,7 @@
   ],
   "Slicing tiles…": [
     "Gerando blocos de imagem…",
-    "Rebanando azulejos..."
+    "Dividiendo el mapa en mosaicos…"
   ],
   "Slopes": [
     "Encostas",
@@ -19813,11 +19813,11 @@
   ],
   "Snapshot created.": [
     "Ponto de restauração criado.",
-    "Snapshot creado."
+    "Instantánea creada."
   ],
   "Snapshot deleted.": [
     "Ponto de restauração excluído.",
-    "Snapshot eliminado."
+    "Instantánea eliminada."
   ],
   "Snapshot integrity validation failed.": [
     "Falha na verificação de integridade do ponto de restauração.",
@@ -19833,7 +19833,7 @@
   ],
   "Snapshot operation failed.": [
     "A operação com o ponto de restauração falhou.",
-    "Falló la operación instantánea."
+    "Falló la operación con la instantánea."
   ],
   "Snapshot restored. A safety snapshot was created first.": [
     "Ponto de restauração aplicado. Um ponto de segurança foi criado antes da restauração.",
@@ -19889,7 +19889,7 @@
   ],
   "Something went wrong. Try again.": [
     "Algo deu errado. Tente novamente.",
-    "Algo salió mal."
+    "Algo salió mal. Inténtalo de nuevo."
   ],
   "Somewhere, a heavy door grinds open.": [
     "Em algum lugar, uma porta pesada se abre rangendo.",
@@ -19941,7 +19941,7 @@
   ],
   "Soundscape": [
     "Paisagem sonora",
-    "Sonorización"
+    "Paisaje sonoro"
   ],
   "Soundscape not found.": [
     "Paisagem sonora não encontrada.",
@@ -19965,7 +19965,7 @@
   ],
   "Source campaign": [
     "Campanha de origem",
-    "Campaña de fuentes"
+    "Campaña de origen"
   ],
   "Source installations are updated from the official repository. Back up the database and uploaded files, update the checkout, run uv sync and python manage.py migrate, then restart the server.": [
     "Instalações a partir do código-fonte são atualizadas pelo repositório oficial. Faça backup do banco de dados e dos arquivos enviados, atualize o código, execute uv sync e python manage.py migrate e reinicie o servidor.",
@@ -19973,7 +19973,7 @@
   ],
   "Source too long": [
     "Fonte muito longa",
-    "Fuente demasiado tiempo"
+    "El código es demasiado largo"
   ],
   "South": [
     "Sul",
@@ -20049,7 +20049,7 @@
   ],
   "Spread": [
     "Páginas lado a lado",
-    "Extender"
+    "Apertura"
   ],
   "Spread (°)": [
     "Abertura (°)",
@@ -20241,11 +20241,11 @@
   ],
   "Streamer": [
     "Transmissor",
-    "Espectador"
+    "Streamer"
   ],
   "Streamer link": [
     "Link para transmissão",
-    "Enlace de transmisión"
+    "Enlace para streamer"
   ],
   "Streamer view is read-only. Chat and table controls are disabled.": [
     "A visualização do Streamer é somente leitura. Os controles de chat e de mesa são desativados.",
@@ -20305,7 +20305,7 @@
   ],
   "Subtract": [
     "Subtrair",
-    "Resta"
+    "Restar"
   ],
   "Success pool": [
     "Parada de sucessos",
@@ -20397,7 +20397,7 @@
   ],
   "Table and access": [
     "Mesa e acesso",
-    "Cuadro y acceso"
+    "Mesa y acceso"
   ],
   "Table and realtime": [
     "Mesa e tempo real",
@@ -20405,7 +20405,7 @@
   ],
   "Table assets": [
     "Arquivos da mesa",
-    "Activos del cuadro"
+    "Recursos de la mesa"
   ],
   "Table compendiums": [
     "Comp?ndios da mesa",
@@ -20417,11 +20417,11 @@
   ],
   "Table details": [
     "Detalhes da mesa",
-    "Detalles de la tabla"
+    "Detalles de la mesa"
   ],
   "Table exported": [
     "Mesa exportada",
-    "Cuadro exportado"
+    "Mesa exportada"
   ],
   "Table imported": [
     "Mesa importada",
@@ -20457,7 +20457,7 @@
   ],
   "Table options": [
     "Opções da mesa",
-    "Opciones de tabla"
+    "Opciones de la mesa"
   ],
   "Table panels": [
     "Painéis da mesa",
@@ -20473,7 +20473,7 @@
   ],
   "Table restored to a saved point": [
     "Mesa restaurada para um ponto salvo",
-    "Tabla restaurada a un punto guardado"
+    "Mesa restaurada a un punto guardado"
   ],
   "Table settings": [
     "Configurações da mesa",
@@ -20485,7 +20485,7 @@
   ],
   "Table shaders": [
     "Shaders da mesa",
-    "Sombreadores de mesa"
+    "Shaders de la mesa"
   ],
   "Table system": [
     "Sistema da mesa",
@@ -20501,7 +20501,7 @@
   ],
   "Table unreachable": [
     "Não foi possível conectar à mesa",
-    "Cuadro inalcanzable"
+    "No se puede acceder a la mesa"
   ],
   "Tables": [
     "Mesas",
@@ -20525,7 +20525,7 @@
   ],
   "Take a seat at the table and await the first contract.": [
     "Sente-se à mesa e aguarde o primeiro contrato.",
-    "Tome asiento en la mesa y espere el primer contrato."
+    "Toma asiento en la mesa y espera el primer contrato."
   ],
   "Tannery": [
     "Curtume",
@@ -20573,11 +20573,11 @@
   ],
   "Targeted handouts": [
     "Materiais para jogadores específicos",
-    "Ayudas específicas"
+    "Material para jugadores concretos"
   ],
   "Targeted handouts are disabled.": [
     "O compartilhamento com jogadores específicos está desativado.",
-    "Los folletos dirigidos están desactivados."
+    "El material para jugadores concretos está desactivado."
   ],
   "Targets": [
     "Alvos",
@@ -21173,7 +21173,7 @@
   ],
   "The lobby is disabled.": [
     "A sala de espera está desativada.",
-    "El vestíbulo está deshabilitado."
+    "La sala de espera está desactivada."
   ],
   "The main GM has full control of the table and cannot be limited from this screen.": [
     "O mestre principal tem controle total da mesa e não pode ser limitado a partir dessa tela.",
@@ -21193,7 +21193,7 @@
   ],
   "The map could not be rendered.": [
     "O mapa não pôde ser renderizado.",
-    "El mapa no pudo ser representado."
+    "No se pudo mostrar el mapa."
   ],
   "The map dynamic surfaces are too complex.": [
     "As superfícies dinâmicas do mapa são complexas demais.",
@@ -21529,7 +21529,7 @@
   ],
   "The secure form expired. Try again.": [
     "O formulário expirou. Tente novamente.",
-    "El formulario seguro expiró."
+    "El formulario seguro caducó. Inténtalo de nuevo."
   ],
   "The selected audience is invalid.": [
     "O público selecionado é inválido.",
@@ -21557,7 +21557,7 @@
   ],
   "The server could not be reached.": [
     "O servidor não pôde ser alcançado.",
-    "No se pudo llegar al servidor."
+    "No se pudo conectar con el servidor."
   ],
   "The server could not complete the request.": [
     "O servidor não conseguiu concluir a solicitação.",
@@ -21625,7 +21625,7 @@
   ],
   "The table could not be found.": [
     "A mesa não pôde ser encontrada.",
-    "No se pudo encontrar la tabla."
+    "No se encontró la mesa."
   ],
   "The table is quiet": [
     "A mesa está em silêncio",
@@ -21701,7 +21701,7 @@
   ],
   "The whole map is visible to everyone. Nothing hides anything.": [
     "Todo o mapa é visível para todos. Nada esconde nada.",
-    "Todo el mapa es visible para todos."
+    "Todo el mapa es visible para todos. Nada oculta nada."
   ],
   "The whole map is visible to everyone. Nothing is hidden.": [
     "Todo o mapa é visível para todos. Nada fica oculto.",
@@ -21721,7 +21721,7 @@
   ],
   "There are no available results in this table.": [
     "Não há resultados disponíveis nesta tabela.",
-    "No hay resultados disponibles en este cuadro."
+    "No hay resultados disponibles en esta tabla."
   ],
   "There are not enough cards in this deck.": [
     "Não há cartas suficientes neste baralho.",
@@ -21889,7 +21889,7 @@
   ],
   "This character cannot be selected.": [
     "Esse personagem não pode ser selecionado.",
-    "Este carácter no puede ser seleccionado."
+    "Este personaje no se puede seleccionar."
   ],
   "This checklist tracks table setup without blocking your work. Progress updates automatically.": [
     "Esta lista acompanha a preparação da mesa sem interromper seu trabalho. O progresso é atualizado automaticamente.",
@@ -21965,7 +21965,7 @@
   ],
   "This diary is still blank. The first page is always the hardest.": [
     "Este diário ainda está em branco. A primeira página é sempre a mais difícil.",
-    "La primera página es siempre la más difícil."
+    "Este diario sigue en blanco. La primera página siempre es la más difícil."
   ],
   "This document changed. Close this comparison and compare again before restoring.": [
     "Este documento mudou. Feche esta comparação e compare novamente antes de restaurar.",
@@ -21989,7 +21989,7 @@
   ],
   "This door is locked.": [
     "Esta porta está trancada.",
-    "Esta puerta está cerrada."
+    "Esta puerta está cerrada con llave."
   ],
   "This door no longer exists; actions using it are skipped.": [
     "Esta porta não existe mais; as ações que a usam são puladas.",
@@ -22001,7 +22001,7 @@
   ],
   "This drop zone does not accept that item.": [
     "Esta área não aceita este item.",
-    "Esta zona de caída no acepta ese elemento."
+    "Esta zona no acepta ese objeto."
   ],
   "This element": [
     "Este elemento",
@@ -22261,7 +22261,7 @@
   ],
   "This role cannot be changed.": [
     "Essa função não pode ser alterada.",
-    "Este papel no puede cambiar."
+    "Este rol no se puede cambiar."
   ],
   "This ruleset is not compatible with this Gravewright version.": [
     "Este sistema de regras não é compatível com esta versão Gravewright.",
@@ -22337,7 +22337,7 @@
   ],
   "This system does not roll initiative.": [
     "Este sistema não usa rolagens de iniciativa.",
-    "Este sistema no da impulso a la iniciativa."
+    "Este sistema no tira iniciativa."
   ],
   "This system is not active in the campaign.": [
     "Este sistema não está ativo na campanha.",
@@ -22353,7 +22353,7 @@
   ],
   "This table does not have a description.": [
     "Esta mesa não tem uma descrição.",
-    "Este cuadro no tiene una descripción."
+    "Esta mesa no tiene descripción."
   ],
   "This table does not have an attached system yet. Attach a system to unlock actor and item creation.": [
     "Esta mesa ainda não tem um sistema vinculado. Vincule um sistema para criar personagens e itens.",
@@ -22505,7 +22505,7 @@
   ],
   "Toggle GM / player view": [
     "Alternar visão do mestre / jogador",
-    "Conmutar la vista GM / reproductor"
+    "Alternar vista de GM / jugador"
   ],
   "Toggle a linked door from an interactive object.": [
     "Abra ou feche uma porta vinculada por meio de um objeto interativo.",
@@ -22605,7 +22605,7 @@
   ],
   "Token vision": [
     "Visão do token",
-    "Visión token"
+    "Visión del token"
   ],
   "Tokens": [
     "Tokens",
@@ -22637,11 +22637,11 @@
   ],
   "Too many attempts. Wait a few minutes and try again.": [
     "Muitas tentativas. Espere alguns minutos e tente novamente.",
-    "Espera unos minutos y vuelve a intentarlo."
+    "Demasiados intentos. Espera unos minutos e inténtalo de nuevo."
   ],
   "Too many attempts. Wait before trying again.": [
     "Muitas tentativas. Espere antes de tentar novamente.",
-    "Espera antes de intentarlo de nuevo."
+    "Demasiados intentos. Espera antes de intentarlo de nuevo."
   ],
   "Too many conditions.": [
     "Condições demais.",
@@ -22649,7 +22649,7 @@
   ],
   "Too many messages. Please wait a moment and try again.": [
     "Muitas mensagens. Aguarde um momento e tente novamente.",
-    "Por favor, espere un momento y vuelva a intentarlo."
+    "Demasiados mensajes. Espera un momento e inténtalo de nuevo."
   ],
   "Too many pending blueprint delays.": [
     "Há esperas pendentes demais no Blueprint.",
@@ -22957,11 +22957,11 @@
   ],
   "Type DELETE to confirm": [
     "Digite DELETE para confirmar",
-    "Tipo DELETE para confirmar"
+    "Escribe DELETE para confirmar"
   ],
   "Type RESTORE to confirm": [
     "Digite RESTORE para confirmar",
-    "Tipo RESTORE para confirmar"
+    "Escribe RESTORE para confirmar"
   ],
   "Type and click the map": [
     "Digite e clique no mapa",
@@ -23345,7 +23345,7 @@
   ],
   "Unsupported file. Send an image (JPEG/PNG/WebP) or a PDF.": [
     "Arquivo não suportado. Envie uma imagem (JPEG/PNG/WebP) ou um PDF.",
-    "Enviar una imagen (JPEG/PNG/WebP) o un PDF."
+    "Archivo no compatible. Envía una imagen (JPEG/PNG/WebP) o un PDF."
   ],
   "Unsupported format.": [
     "Formato sem suporte.",
@@ -23417,7 +23417,7 @@
   ],
   "Update check failed": [
     "Falha ao verificar atualizações",
-    "Falló la comprobación de actualización"
+    "Falló la búsqueda de actualizaciones"
   ],
   "Update complete": [
     "Atualização concluída",
@@ -23453,7 +23453,7 @@
   ],
   "Update status": [
     "Status da atualização",
-    "Actualizar estado"
+    "Estado de la actualización"
   ],
   "Update the container image while preserving its data volume.": [
     "Atualize a imagem do contêiner preservando o volume de dados.",
@@ -23497,15 +23497,15 @@
   ],
   "Upload a package": [
     "Enviar pacote",
-    "Cargar un paquete"
+    "Subir un paquete"
   ],
   "Upload a ruleset": [
     "Enviar sistema de regras",
-    "Cargar un conjunto de reglas"
+    "Subir un sistema de reglas"
   ],
   "Upload and install": [
     "Enviar e instalar",
-    "Cargar e instalar"
+    "Subir e instalar"
   ],
   "Upload assets": [
     "Enviar assets",
@@ -23577,11 +23577,11 @@
   ],
   "Uploading": [
     "Enviando",
-    "Subir"
+    "Subiendo"
   ],
   "Uploading card assets...": [
     "Enviando imagens das cartas…",
-    "Subir los activos de la tarjeta..."
+    "Subiendo las imágenes de las cartas…"
   ],
   "Uploading card back…": [
     "Enviando verso da carta…",
@@ -23589,7 +23589,7 @@
   ],
   "Uploading file…": [
     "Enviando arquivo…",
-    "Cargando archivo..."
+    "Subiendo archivo…"
   ],
   "Uploading…": [
     "Enviando…",
@@ -23597,7 +23597,7 @@
   ],
   "Uploading… {percent}%": [
     "Enviando… {percent}%",
-    "Cargando... {percent}%"
+    "Subiendo… {percent}%"
   ],
   "Uploads": [
     "Envios",
@@ -24065,7 +24065,7 @@
   ],
   "View card": [
     "Ver carta",
-    "Tarjeta de vista"
+    "Ver carta"
   ],
   "View chat": [
     "Ver chat",
@@ -24085,7 +24085,7 @@
   ],
   "View mode": [
     "Modo de visualização",
-    "Modo de vista"
+    "Modo de visualización"
   ],
   "View modules": [
     "Ver módulos",
@@ -24101,7 +24101,7 @@
   ],
   "View settings": [
     "Ver configurações",
-    "Configuración de la vista"
+    "Ver configuración"
   ],
   "View systems": [
     "Ver sistemas",
@@ -24113,7 +24113,7 @@
   ],
   "Viewing": [
     "Visualizando",
-    "Ver"
+    "Viendo"
   ],
   "Violet Portal": [
     "Portal violeta",
@@ -24121,7 +24121,7 @@
   ],
   "Virtual Tabletop": [
     "Mesa virtual",
-    "Tabla virtual"
+    "Mesa virtual"
   ],
   "Visibility": [
     "Visibilidade",
@@ -24313,7 +24313,7 @@
   ],
   "Wall, door, or scene not found.": [
     "Parede, porta ou cena não encontrada.",
-    "Muralla, puerta o escena no encontrada."
+    "No se encontró la pared, la puerta o la escena."
   ],
   "Walls": [
     "Paredes",
@@ -24573,11 +24573,11 @@
   ],
   "Write, or type '/' for commands…": [
     "Escreva ou digite '/' para comandos...",
-    "Escriba o escriba '/' para órdenes..."
+    "Escribe, o pulsa '/' para ver los comandos…"
   ],
   "Writing chunks…": [
     "Salvando blocos…",
-    "Escribir trozos..."
+    "Escribiendo bloques…"
   ],
   "X": [
     "X",
@@ -24625,11 +24625,11 @@
   ],
   "You cannot ban the GM.": [
     "Você não pode banir o mestre.",
-    "No puedes prohibir el GM."
+    "No puedes expulsar al GM."
   ],
   "You cannot ban yourself.": [
     "Você não pode banir a si mesmo.",
-    "No puedes prohibirte."
+    "No puedes expulsarte a ti mismo."
   ],
   "You cannot delete the last owner.": [
     "Você não pode excluir o último proprietário.",
@@ -24673,7 +24673,7 @@
   ],
   "You do not have access to this item.": [
     "Você não tem acesso a esse item.",
-    "Usted no tiene acceso a este artículo."
+    "No tienes acceso a este objeto."
   ],
   "You do not have access to this note.": [
     "Você não tem acesso a essa nota.",
@@ -24697,7 +24697,7 @@
   ],
   "You do not own this sheet.": [
     "Você não possui essa ficha.",
-    "No eres dueño de esta hoja."
+    "Esta ficha no es tuya."
   ],
   "You have entered a new area.": [
     "Você entrou em uma nova área.",
@@ -24757,7 +24757,7 @@
   ],
   "Your hand is empty. Draw a card.": [
     "Sua mão está vazia. Compre uma carta.",
-    "Tu mano está vacía."
+    "Tu mano está vacía. Roba una carta."
   ],
   "Your library": [
     "Sua biblioteca",
@@ -24781,7 +24781,7 @@
   ],
   "Your role": [
     "Sua função",
-    "Tu papel"
+    "Tu rol"
   ],
   "Your rolls will appear here.": [
     "Suas rolagens aparecerão aqui.",
@@ -24805,11 +24805,11 @@
   ],
   "Your session expired. Sign in again.": [
     "Sua sessão expirou. Entre novamente.",
-    "Su sesión expiró."
+    "Tu sesión caducó. Inicia sesión de nuevo."
   ],
   "Your session expired. Try again.": [
     "Sua sessão expirou. Tente novamente.",
-    "Su sesión expiró."
+    "Tu sesión caducó. Inténtalo de nuevo."
   ],
   "Your session is no longer valid. Sign in again to load table modules.": [
     "Sua sessão não é mais válida. Entre novamente para carregar os módulos da mesa.",
@@ -24821,11 +24821,11 @@
   ],
   "Your table is created and ready to configure.": [
     "Sua mesa foi criada e está pronta para configurar.",
-    "Su tabla está creada y lista para configurar."
+    "Tu mesa está creada y lista para configurar."
   ],
   "Your table is ready to be forged.": [
     "Sua mesa está pronta para ser forjada.",
-    "Su mesa está lista para ser forjada."
+    "Tu mesa está lista para forjarse."
   ],
   "Yours alone: everyone at the table picks their own.": [
     "Uma escolha só sua: cada pessoa na mesa define a própria preferência.",
@@ -25161,7 +25161,7 @@
   ],
   "heartbeat timeout": [
     "Horários com batimentos cardíacos",
-    "tiempo fuera del corazón"
+    "conexión sin respuesta"
   ],
   "hit targets remain the same size on screen as zoom changes": [
     "Os alvos atingidos permanecem do mesmo tamanho na tela, pois as alterações no zoom do zoom permanecem no mesmo tamanho da tela, à medida que as alterações de zoom.",
@@ -25189,7 +25189,7 @@
   ],
   "left table": [
     "saiu da mesa",
-    "mesa izquierda"
+    "dejó la mesa"
   ],
   "legacy waves change to diamonds for focus, preserving size at any zoom": [
     "As ondas legadas mudam para diamantes para se concentrarem, preservando o tamanho em qualquer zoom de zoom.",
@@ -25349,7 +25349,7 @@
   ],
   "this deck": [
     "Este baralho",
-    "esta cubierta"
+    "este mazo"
   ],
   "tile urls fill the template and always name a webp": [
     "As urlas de azulejos preenchem o modelo e sempre nomeiam um webp",
@@ -25505,7 +25505,7 @@
   ],
   "{author} rolled {expr} = {total}": [
     "{author} rolou {expr} = {total}",
-    "{author} enrollado {expr} = {total}"
+    "{author} tiró {expr} = {total}"
   ],
   "{author}: {label}: {total}": [
     "{author}: {label}: {total}",
@@ -25521,7 +25521,7 @@
   ],
   "{count} assets imported.": [
     "{count} arquivos importados.",
-    "{count} activos importados."
+    "{count} recursos importados."
   ],
   "{count} assets uploaded.": [
     "{count} assets enviados.",
@@ -25529,7 +25529,7 @@
   ],
   "{count} available": [
     "{count} disponíveis",
-    "{count} disponible"
+    "{count} disponibles"
   ],
   "{count} campaigns": [
     "{count} campanhas",

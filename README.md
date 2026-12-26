@@ -24,6 +24,9 @@ tokens, tables whose result is for the GM) and 224 server errors that people can
 cause, such as permissions, limits, conflicts and dice expressions. Errors that
 only a malformed request produces remain in English.
 
+The review corrected 295 Spanish translations that had the wrong meaning or lost
+part of the sentence, starting with buttons, titles, filters and menus.
+
 Words that need two translations now have two source texts, such as **Installed**
 and **Installed packages**. Brazilian Portuguese uses **NPC**; Spanish keeps **PNJ**.
 The extractor also reads text inside template expressions.

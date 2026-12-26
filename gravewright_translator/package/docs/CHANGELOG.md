@@ -13,6 +13,8 @@
   continuam em inglês.
 - Textos de origem separados quando a mesma palavra pede duas traduções, como
   **Installed** e **Installed packages**.
+- 295 traduções em espanhol corrigidas: botões, títulos, filtros, menus e avisos que
+  tinham sentido errado ou perdiam parte da frase.
 - **NPC** em português; **PNJ** continua em espanhol.
 - O extrator também lê textos dentro de expressões de template.
 
