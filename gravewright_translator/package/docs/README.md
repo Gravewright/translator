@@ -1,24 +1,17 @@
-# Translator 0.1.7
+# Translator 0.1.8
 
 O Translator fornece os catálogos de idioma do Gravewright VTT. Inglês é o idioma
-de origem; esta versão contém 6.078 entradas por idioma, com português do Brasil
+de origem; esta versão contém 6.409 entradas por idioma, com português do Brasil
 (`pt-BR`) e espanhol (`es`).
 
-Esta revisão reúne os textos recentes de permissões da mesa, apresentação de
-documentos, seleção de edição do sistema e avisos de atualização de módulos e
-sistemas. Completa mensagens de instalação de pacotes, progresso de atualização,
-ferramentas de mapa e diagnósticos que ainda apareciam em inglês no espanhol.
-O inventário e as revisões de autoria preservam as traduções nas reconstruções.
-O botão de apresentação usa **Show Players** em inglês, **Revelar** em português
-e **Mostrar a los jugadores** em espanhol.
+Esta versão reúne os textos que o VTT traduzia por conta própria, as novidades do
+VTT 0.4.6 e os erros do servidor que uma pessoa pode provocar. A partir do VTT
+0.4.6, o núcleo traz só inglês e todo outro idioma vem de pacotes como este.
 
-O gerenciador de pacotes e a janela de atualização do host atualizado consultam o
-adaptador oficial do Translator. Traduções próprias de extensões continuam nos
-respectivos sistemas ou módulos, integradas à API de idiomas. Documentos autorais,
-nomes de imagens e avisos legais permanecem intactos.
-
-Os controles novos pertencem ao Gravewright VTT 0.4.5; o pacote de idiomas não
-atualiza o VTT. Veja [o histórico](CHANGELOG.md).
+Traduções próprias de extensões continuam nos respectivos sistemas ou módulos,
+integradas à API de idiomas. Documentos autorais, nomes de imagens e avisos legais
+permanecem intactos. O pacote de idiomas não atualiza o VTT. Veja
+[o histórico](CHANGELOG.md).
 
 ## Documentação
 

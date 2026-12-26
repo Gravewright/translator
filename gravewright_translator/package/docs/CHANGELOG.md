@@ -1,5 +1,24 @@
 # Histórico
 
+## 0.1.8
+
+- 331 novas entradas por idioma, totalizando 6.409.
+- Textos que o Gravewright VTT até a 0.4.5 traduzia por conta própria: instalação
+  de pacotes, privacidade, temas, atualizações, iluminação da cena e controles de
+  tokens. O VTT passa a trazer só inglês; os demais idiomas vêm de pacotes.
+- Novidades do VTT 0.4.6: marcador de morte, proteção de tokens fora da visão e
+  tabelas com resultado só para o mestre.
+- 224 erros do servidor que uma pessoa pode provocar: permissões, limites,
+  conflitos e expressões de dados. Erros que só um comando malformado gera
+  continuam em inglês.
+- Textos de origem separados quando a mesma palavra pede duas traduções, como
+  **Installed** e **Installed packages**.
+- **NPC** em português; **PNJ** continua em espanhol.
+- O extrator também lê textos dentro de expressões de template.
+
+Este pacote também funciona em versões anteriores do VTT, que mantêm uma cópia
+própria de parte dos textos.
+
 ## 0.1.7
 
 - 6.078 entradas por idioma, com as mesmas chaves e parâmetros em inglês,
