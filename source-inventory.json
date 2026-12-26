@@ -195,6 +195,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "A copy of version {version} is kept.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "A crown of petals and runes with a shimmering interior.": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -677,6 +680,9 @@
   "Active image": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Active in: {tables}.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Active layer": [
     "gravewright/maps/static/gravewright_maps/builder/layer-controller.js",
@@ -3715,6 +3721,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Change: {count}": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "Changed": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -3723,6 +3732,9 @@
   ],
   "Changed elements": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js"
+  ],
+  "Changes": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Changes apply to the live scene.": [
     "gravewright/maps/static/gravewright_maps/scene-controls.js",
@@ -5634,6 +5646,9 @@
   ],
   "Compatible": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Compatible version: {version}": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Compendium": [
     "gravewright/table/static/gravewright_table/compendiums.js",
@@ -12243,6 +12258,9 @@
   "Install update": [
     "gravewright/web/jinja2/gravewright_web/inside/updates.html"
   ],
+  "Install version {version}": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "Installation": [
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
@@ -14965,6 +14983,9 @@
     "gravewright/modules/static/gravewright_modules/workspace.js",
     "gravewright/web/inside_messages.json"
   ],
+  "Marketplace unavailable": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "Mask (range and walls)": [
     "gravewright/maps/frontend/features/effects/model/legacy-labels.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/legacy-labels.js",
@@ -15011,6 +15032,12 @@
   "Maximum volume": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "May stop": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "May stop: {count}": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Maze": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16129,6 +16156,9 @@
   "Newer than this channel": [
     "scripts/reviewed.json"
   ],
+  "Newer version: {version}": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "Next": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -16345,6 +16375,9 @@
   "No compatible packages of this type are available.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "No compatible version": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "No connected nodes ran.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -16485,6 +16518,9 @@
   "No images in this folder.": [
     "gravewright/table/tool_messages.json"
   ],
+  "No installed module is affected.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "No items are visible to this player.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -16589,6 +16625,9 @@
   "No newer release is available in your channel.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No newer version": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "No newer version available": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -16932,6 +16971,9 @@
   ],
   "Not a member of this table.": [
     "gravewright/dice/preferences.py"
+  ],
+  "Not active in any table.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Not checked yet": [
     "gravewright/table/tool_messages.json",
@@ -24425,9 +24467,18 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Stop: {count}": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
   "Stopped by the blueprint timer.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Stopped working": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "Stops working": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Store a typed value for this element or the scene.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -25495,6 +25546,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The installed modules could not be checked.": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
   "The layer cannot be duplicated here. Keep its contents inside the map and avoid overlapping doors.": [
     "gravewright/maps/static/gravewright_maps/builder/layer-controller.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -25503,6 +25557,12 @@
   "The legacy door does not fit its wall.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The list of changes of version {version} could not be downloaded.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "The list of changes of version {version} is invalid.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "The lobby is disabled.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26967,6 +27027,9 @@
   "Token exited": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Token image": [
+    "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
   ],
   "Token is locked or not controlled.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -28671,6 +28734,9 @@
   ],
   "Version {version}": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Version {version} did not publish the list of changes.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "Version {version} is installed. Remove it before installing {target}.": [
     "gravewright/maps/blueprints.py",
@@ -30684,6 +30750,30 @@
   ],
   "{name} requires a table using the system {system}.": [
     "gravewright"
+  ],
+  "{name} {version} stopped working.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version} stops working.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version} uses changed APIs: {api}.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version} uses removed APIs: {api}.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version} uses {api}, changed in {release}.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version} uses {api}, removed in {release}.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version}: 1 text stays in English.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
+  ],
+  "{name} {version}: {count} texts stay in English.": [
+    "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
   "{rooms} rooms do not fit in a {columns} × {rows} map. Use fewer rooms or a larger map.": [
     "gravewright/modules/locale_overrides/es.json",

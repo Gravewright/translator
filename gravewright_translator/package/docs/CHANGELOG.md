@@ -2,12 +2,13 @@
 
 ## 0.1.8
 
-- 337 novas entradas por idioma, totalizando 6.415.
+- 367 novas entradas por idioma, totalizando 6.445.
 - Textos que o Gravewright VTT até a 0.4.5 traduzia por conta própria: instalação
   de pacotes, privacidade, temas, atualizações, iluminação da cena e controles de
   tokens. O VTT passa a trazer só inglês; os demais idiomas vêm de pacotes.
 - Novidades do VTT 0.4.6: marcador de morte, proteção de tokens fora da visão e
-  tabelas com resultado só para o mestre.
+  tabelas com resultado só para o mestre e a lista do que uma atualização quebra
+  ou muda.
 - 224 erros do servidor que uma pessoa pode provocar: permissões, limites,
   conflitos e expressões de dados. Erros que só um comando malformado gera
   continuam em inglês.

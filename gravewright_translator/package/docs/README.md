@@ -1,7 +1,7 @@
 # Translator 0.1.8
 
 O Translator fornece os catálogos de idioma do Gravewright VTT. Inglês é o idioma
-de origem; esta versão contém 6.409 entradas por idioma, com português do Brasil
+de origem; esta versão contém 6.445 entradas por idioma, com português do Brasil
 (`pt-BR`) e espanhol (`es`).
 
 Esta versão reúne os textos que o VTT traduzia por conta própria, as novidades do

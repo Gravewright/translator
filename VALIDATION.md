@@ -4,7 +4,7 @@
 
 - All 11 authoring tests passed, including byte-identical builds, matching
   versions, complete reviewed entries and placeholders.
-- All three catalogs contain 6,415 matching keys, 337 more than 0.1.7. The
+- All three catalogs contain 6,445 matching keys, 367 more than 0.1.7. The
   review changed 295 existing Spanish translations and seven others. Historical keys remain available.
 - The host's `scripts/audit_translations.py` reported zero catalog errors and
   zero missing explicit translation calls against the prepared VTT source.
@@ -13,7 +13,7 @@
 - VTT 0.4.5 and earlier apply their own copy over this package, so the
   changed translations appear only once the host stops shipping that copy.
 - Local ZIP SHA-256:
-  `cc7c0439f753934aeda0b78b31d658d57d3f2ea5c89b7737f77b0d7c262f1d40`.
+  `fad1d045607d1d4724c21fe185de981641778721128539a15924b475b82e018f`.
 
 ## 0.1.7 — release validation, 2026-12-20
 

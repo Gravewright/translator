@@ -1,7 +1,7 @@
 # Translator 0.1.8
 
 Translator supplies language catalogs for Gravewright VTT.
-English is the source language; version 0.1.8 contains 6,415 catalog
+English is the source language; version 0.1.8 contains 6,445 catalog
 entries for Brazilian Portuguese and Spanish. Users choose their personal interface language
 inside a table's **Settings → Preferences**. The choice is saved to their account;
 switching language reloads the page while preserving the table URL.
@@ -14,13 +14,13 @@ required at runtime.
 
 ## Changes in 0.1.8
 
-The catalogs add 337 entries per language. They cover the texts that Gravewright
+The catalogs add 367 entries per language. They cover the texts that Gravewright
 VTT 0.4.5 and earlier translated by themselves: package installation, privacy,
 themes, updates, scene lighting and token controls. The VTT now ships only
 English, and every other language comes from packages such as this one.
 
 They also cover the VTT 0.4.6 additions (death markers, the protection of unseen
-tokens, tables whose result is for the GM) and 224 server errors that people can
+tokens, tables whose result is for the GM, the list of what an update breaks) and 224 server errors that people can
 cause, such as permissions, limits, conflicts and dice expressions. Errors that
 only a malformed request produces remain in English.
 

@@ -187,6 +187,10 @@
     "Uma família escolhida não tem imagens desse tipo neste projeto.",
     "Una familia elegida no tiene imágenes de ese tipo en este proyecto."
   ],
+  "A copy of version {version} is kept.": [
+    "Uma cópia da versão {version} fica guardada.",
+    "Se guarda una copia de la versión {version}."
+  ],
   "A crown of petals and runes with a shimmering interior.": [
     "Coroa de pétalas e runas com interior cintilante.",
     "Corona de pétalos y runas con un interior resplandeciente."
@@ -602,6 +606,10 @@
   "Active image": [
     "Imagem ativa",
     "Imagen activa"
+  ],
+  "Active in: {tables}.": [
+    "Ativo em: {tables}.",
+    "Activo en: {tables}."
   ],
   "Active layer": [
     "Camada ativa",
@@ -2995,6 +3003,10 @@
     "Mudar volume",
     "Cambiar volumen"
   ],
+  "Change: {count}": [
+    "Mudam: {count}",
+    "Cambian: {count}"
+  ],
   "Changed": [
     "Alterado",
     "Modificado"
@@ -3002,6 +3014,10 @@
   "Changed elements": [
     "Elementos alterados",
     "Elementos modificados"
+  ],
+  "Changes": [
+    "Muda",
+    "Cambia"
   ],
   "Changes apply to the live scene.": [
     "As alterações são aplicadas à cena em jogo.",
@@ -4654,6 +4670,10 @@
   "Compatible": [
     "Compatível",
     "Compatible"
+  ],
+  "Compatible version: {version}": [
+    "Versão compatível: {version}",
+    "Versión compatible: {version}"
   ],
   "Compendium": [
     "Compêndio",
@@ -9995,6 +10015,10 @@
     "Instalar atualização",
     "Instalar actualización"
   ],
+  "Install version {version}": [
+    "Instalar a versão {version}",
+    "Instalar la versión {version}"
+  ],
   "Installation": [
     "Instalação",
     "Instalación"
@@ -12375,6 +12399,10 @@
     "Marketplace",
     "Marketplace"
   ],
+  "Marketplace unavailable": [
+    "Marketplace indisponível",
+    "Marketplace no disponible"
+  ],
   "Mask (range and walls)": [
     "Máscara (alcance e paredes)",
     "Máscara (rango y paredes)"
@@ -12418,6 +12446,14 @@
   "Maximum volume": [
     "Volume máximo",
     "Volumen máximo"
+  ],
+  "May stop": [
+    "Pode parar",
+    "Puede dejar de funcionar"
+  ],
+  "May stop: {count}": [
+    "Podem parar: {count}",
+    "Pueden dejar de funcionar: {count}"
   ],
   "Maze": [
     "Labirinto",
@@ -13307,6 +13343,10 @@
     "Mais recente que este canal",
     "Más reciente que este canal"
   ],
+  "Newer version: {version}": [
+    "Versão mais nova: {version}",
+    "Versión más reciente: {version}"
+  ],
   "Next": [
     "Próximo",
     "Siguiente"
@@ -13507,6 +13547,10 @@
     "Nenhum pacote compatível deste tipo está disponível.",
     "No hay paquetes compatibles de este tipo disponibles."
   ],
+  "No compatible version": [
+    "Nenhuma versão compatível",
+    "Ninguna versión compatible"
+  ],
   "No connected nodes ran.": [
     "Nenhum nó conectado foi executado.",
     "No se ejecutó ningún nodo conectado."
@@ -13635,6 +13679,10 @@
     "Nenhuma imagem nessa pasta.",
     "No hay imágenes en esta carpeta."
   ],
+  "No installed module is affected.": [
+    "Nenhum módulo instalado é afetado.",
+    "Ningún módulo instalado se ve afectado."
+  ],
   "No items are visible to this player.": [
     "Nenhum item está visível para este jogador.",
     "Ningún objeto es visible para este jugador."
@@ -13734,6 +13782,10 @@
   "No newer release is available in your channel.": [
     "Não há uma versão mais recente disponível no seu canal.",
     "No hay una versión más reciente disponible en tu canal."
+  ],
+  "No newer version": [
+    "Nenhuma versão mais nova",
+    "Ninguna versión más reciente"
   ],
   "No newer version available": [
     "Nenhuma versão mais recente disponível",
@@ -14034,6 +14086,10 @@
   "Not a member of this table.": [
     "Você não participa desta mesa.",
     "No perteneces a esta mesa."
+  ],
+  "Not active in any table.": [
+    "Não está ativo em nenhuma mesa.",
+    "No está activo en ninguna mesa."
   ],
   "Not checked yet": [
     "Ainda não foi verificado",
@@ -20235,9 +20291,21 @@
     "Parar temporizador",
     "Detener temporizador"
   ],
+  "Stop: {count}": [
+    "Param: {count}",
+    "Dejan de funcionar: {count}"
+  ],
   "Stopped by the blueprint timer.": [
     "Parado pelo temporizador do Blueprint.",
     "Detenido por el temporizador del Blueprint."
+  ],
+  "Stopped working": [
+    "Pararam de funcionar",
+    "Dejaron de funcionar"
+  ],
+  "Stops working": [
+    "Para de funcionar",
+    "Deja de funcionar"
   ],
   "Store a typed value for this element or the scene.": [
     "Guarde um valor com tipo neste elemento ou na cena.",
@@ -21183,6 +21251,10 @@
     "Os metadados do módulo do Map Builder instalado foram alterados.",
     "Los metadatos del módulo de Map Builder instalado han cambiado."
   ],
+  "The installed modules could not be checked.": [
+    "Não foi possível verificar os módulos instalados.",
+    "No se pudieron comprobar los módulos instalados."
+  ],
   "The layer cannot be duplicated here. Keep its contents inside the map and avoid overlapping doors.": [
     "Não é possível duplicar a camada aqui. Mantenha seu conteúdo dentro do mapa e evite sobrepor portas.",
     "No se puede duplicar la capa aquí. Mantén su contenido dentro del mapa y evita superponer puertas."
@@ -21190,6 +21262,14 @@
   "The legacy door does not fit its wall.": [
     "A porta do formato anterior não cabe na parede.",
     "La puerta del formato anterior no cabe en la pared."
+  ],
+  "The list of changes of version {version} could not be downloaded.": [
+    "Não foi possível baixar a lista de mudanças da versão {version}.",
+    "No se pudo descargar la lista de cambios de la versión {version}."
+  ],
+  "The list of changes of version {version} is invalid.": [
+    "A lista de mudanças da versão {version} é inválida.",
+    "La lista de cambios de la versión {version} no es válida."
   ],
   "The lobby is disabled.": [
     "A sala de espera está desativada.",
@@ -22578,6 +22658,10 @@
   "Token exited": [
     "Token saiu",
     "Salió un token"
+  ],
+  "Token image": [
+    "Imagem do token",
+    "Imagen del token"
   ],
   "Token is locked or not controlled.": [
     "O token está bloqueado ou não pode ser controlado.",
@@ -24062,6 +24146,10 @@
   "Version {version}": [
     "Versão {version}",
     "Versión {version}"
+  ],
+  "Version {version} did not publish the list of changes.": [
+    "A versão {version} não publicou a lista de mudanças.",
+    "La versión {version} no publicó la lista de cambios."
   ],
   "Version {version} is installed. Remove it before installing {target}.": [
     "A versão {version} está instalada. Remova-a antes de instalar a {target}.",
@@ -25642,6 +25730,38 @@
   "{name} requires a table using the system {system}.": [
     "{name} exige uma mesa que use o sistema {system}.",
     "{name} requiere una mesa que use el sistema {system}."
+  ],
+  "{name} {version} stopped working.": [
+    "{name} {version} parou de funcionar.",
+    "{name} {version} dejó de funcionar."
+  ],
+  "{name} {version} stops working.": [
+    "{name} {version} para de funcionar.",
+    "{name} {version} deja de funcionar."
+  ],
+  "{name} {version} uses changed APIs: {api}.": [
+    "{name} {version} usa APIs alteradas: {api}.",
+    "{name} {version} usa API modificadas: {api}."
+  ],
+  "{name} {version} uses removed APIs: {api}.": [
+    "{name} {version} usa APIs removidas: {api}.",
+    "{name} {version} usa API eliminadas: {api}."
+  ],
+  "{name} {version} uses {api}, changed in {release}.": [
+    "{name} {version} usa {api}, alterada na {release}.",
+    "{name} {version} usa {api}, modificada en la {release}."
+  ],
+  "{name} {version} uses {api}, removed in {release}.": [
+    "{name} {version} usa {api}, removida na {release}.",
+    "{name} {version} usa {api}, eliminada en la {release}."
+  ],
+  "{name} {version}: 1 text stays in English.": [
+    "{name} {version}: 1 texto fica em inglês.",
+    "{name} {version}: 1 texto queda en inglés."
+  ],
+  "{name} {version}: {count} texts stay in English.": [
+    "{name} {version}: {count} textos ficam em inglês.",
+    "{name} {version}: {count} textos quedan en inglés."
   ],
   "{rooms} rooms do not fit in a {columns} × {rows} map. Use fewer rooms or a larger map.": [
     "{rooms} salas não cabem num mapa de {columns} × {rows}. Use menos salas ou um mapa maior.",
