@@ -1,5 +1,18 @@
 # Histórico
 
+## 0.2.0
+
+- 201 novas entradas por idioma, totalizando 6.647.
+- Novidades do Gravewright VTT 0.5.0: grades hexagonais, regiões, pontos de
+  interesse, exploração, viagem, encontros, terreno automático, mapas dentro de
+  mapas, mercadores, baús de tesouro e drops de criaturas.
+- Erros do servidor que uma pessoa pode provocar nessas ferramentas. Erros que só
+  um comando malformado gera continuam em inglês.
+- Nenhuma tradução existente mudou.
+
+Este pacote também funciona em versões anteriores do VTT, mas os controles novos
+pertencem à 0.5.0.
+
 ## 0.1.8
 
 - 368 novas entradas por idioma, totalizando 6.446.

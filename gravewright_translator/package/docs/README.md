@@ -1,11 +1,11 @@
-# Translator 0.1.8
+# Translator 0.2.0
 
 O Translator fornece os catálogos de idioma do Gravewright VTT. Inglês é o idioma
-de origem; esta versão contém 6.446 entradas por idioma, com português do Brasil
+de origem; esta versão contém 6.647 entradas por idioma, com português do Brasil
 (`pt-BR`) e espanhol (`es`).
 
-Esta versão reúne os textos que o VTT traduzia por conta própria, as novidades do
-VTT 0.4.6 e os erros do servidor que uma pessoa pode provocar. A partir do VTT
+Esta versão acrescenta as novidades do VTT 0.5.0: mapas hexagonais, hexcrawl,
+viagem, mapas dentro de mapas, mercadores, baús e drops. A partir do VTT
 0.4.6, o núcleo traz só inglês e todo outro idioma vem de pacotes como este.
 
 Traduções próprias de extensões continuam nos respectivos sistemas ou módulos,

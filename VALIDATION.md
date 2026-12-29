@@ -1,5 +1,21 @@
 # Validation
 
+## 0.2.0 — release validation, 2026-12-28
+
+- All 11 authoring tests passed, including byte-identical builds, matching
+  versions, complete reviewed entries and placeholders.
+- All three catalogs contain 6,647 matching keys, 201 more than 0.1.8. No existing
+  translation changed.
+- The host's `scripts/audit_translations.py` reported zero catalog errors and
+  zero missing explicit translation calls against the VTT 0.5.0 development source.
+- `tests/browser_catalogs.py` passed in English, Brazilian Portuguese and Spanish
+  with the candidate ZIP on that source.
+- The new regions, exploration, travel, encounters, merchant, chest and drop screens
+  were opened in Brazilian Portuguese and Spanish, for the GM and a player, and showed
+  no text of this release in English.
+- Local ZIP SHA-256:
+  `1ff592d1a27ddc711f30ac9a6874263f4d430163af1d5a5893a585173be6dfbf`.
+
 ## 0.1.8 — release validation, 2026-12-26
 
 - All 11 authoring tests passed, including byte-identical builds, matching

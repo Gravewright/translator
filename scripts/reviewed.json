@@ -163,6 +163,10 @@
     "Uma campanha pode conter no máximo 64 mapas mentais.",
     "Una campaña puede contener como máximo 64 mapas mentales."
   ],
+  "A campaign can have at most {limit} merchants and chests.": [
+    "Uma campanha pode ter no máximo {limit} mercadores e baús.",
+    "Una campaña puede tener como máximo {limit} mercaderes y cofres."
+  ],
   "A campaign is required for this add-on setting.": [
     "Esta configuração do complemento exige uma campanha.",
     "Se requiere una campaña para esta configuración adicional."
@@ -279,6 +283,10 @@
     "Uma imagem de fundo do mapa está ausente.",
     "Falta una imagen de fondo del mapa."
   ],
+  "A map cannot be a layer of itself.": [
+    "Um mapa não pode ser camada de si mesmo.",
+    "Un mapa no puede ser una capa de sí mismo."
+  ],
   "A mapped field has invalid page bounds: {0}.": [
     "Um campo mapeado tem limites inválidos na página: {0}.",
     "Un campo mapeado tiene límites de página no válidos: {0}."
@@ -338,6 +346,10 @@
   "A region lies outside the map.": [
     "Uma região está fora do mapa.",
     "Una región está fuera del mapa."
+  ],
+  "A region needs one or more cells.": [
+    "Uma região precisa de uma ou mais células.",
+    "Una región necesita una o más celdas."
   ],
   "A required package dependency is not active in this campaign.": [
     "Uma dependência obrigatória do pacote não está ativa nesta campanha.",
@@ -759,6 +771,10 @@
     "Adicionar caso",
     "Añadir caso"
   ],
+  "Add cells": [
+    "Adicionar células",
+    "Añadir celdas"
+  ],
   "Add character": [
     "Adicionar personagem",
     "Añadir personaje"
@@ -867,6 +883,14 @@
     "Adicionar pasta à cena",
     "Añadir carpeta a la escena"
   ],
+  "Add items": [
+    "Adicionar itens",
+    "Añadir objetos"
+  ],
+  "Add journal": [
+    "Adicionar diário",
+    "Añadir diario"
+  ],
   "Add layer": [
     "Adicionar camada",
     "Añadir capa"
@@ -878,6 +902,10 @@
   "Add link": [
     "Adicionar link",
     "Añadir enlace"
+  ],
+  "Add map": [
+    "Adicionar mapa",
+    "Añadir mapa"
   ],
   "Add member": [
     "Adicionar membro",
@@ -898,6 +926,10 @@
   "Add one d{faces}": [
     "Adicionar um d{faces}",
     "Añadir un d{faces}"
+  ],
+  "Add point of interest": [
+    "Adicionar ponto de interesse",
+    "Añadir punto de interés"
   ],
   "Add quest": [
     "Adicionar missão",
@@ -970,6 +1002,10 @@
   "Add wall node": [
     "Adicionar nó à parede",
     "Añadir nodo a la pared"
+  ],
+  "Add {0}": [
+    "Adicionar {0}",
+    "Añadir {0}"
   ],
   "Add-on": [
     "Complemento",
@@ -1939,6 +1975,10 @@
     "Tamanho automático",
     "Tamaño automático"
   ],
+  "Automatic terrain": [
+    "Terreno automático",
+    "Terreno automático"
+  ],
   "Automatic uses libvips when installed and Pillow otherwise.": [
     "Automático usa a libvips quando instalada e o Pillow nos demais casos.",
     "Automático usa libvips si está instalada y Pillow en otro caso."
@@ -2371,6 +2411,10 @@
     "BookOpenText",
     "BookOpenText"
   ],
+  "Bought {0} × {1} for {2}.": [
+    "Comprou {0} × {1} por {2}.",
+    "Compraste {0} × {1} por {2}."
+  ],
   "Branch {0}": [
     "Caminho {0}",
     "Ruta {0}"
@@ -2551,9 +2595,25 @@
     "Arbustos",
     "Arbustos"
   ],
+  "Buy": [
+    "Comprar",
+    "Comprar"
+  ],
+  "Buys at (%)": [
+    "Compra por (%)",
+    "Compra al (%)"
+  ],
   "By URL": [
     "Por URL",
     "Por URL"
+  ],
+  "By map": [
+    "Do mapa",
+    "Del mapa"
+  ],
+  "By terrain": [
+    "Do terreno",
+    "Del terreno"
   ],
   "C": [
     "C",
@@ -2763,6 +2823,10 @@
     "Velas",
     "Velas"
   ],
+  "Cannot be crossed": [
+    "Não pode ser atravessado",
+    "No se puede atravesar"
+  ],
   "Cannot create the assistant folder {path}: {error}.": [
     "Não foi possível criar a pasta do assistente {path}: {error}.",
     "No se pudo crear la carpeta del asistente {path}: {error}."
@@ -2899,9 +2963,17 @@
     "Tamanho da célula (px)",
     "Tamaño de casilla (px)"
   ],
+  "Cell {q}, {r}": [
+    "Célula {q}, {r}",
+    "Celda {q}, {r}"
+  ],
   "Cells": [
     "Células",
     "Celdas"
+  ],
+  "Cells: {count}": [
+    "Células: {count}",
+    "Celdas: {count}"
   ],
   "Cellular automata · flood fill": [
     "Autômatos celulares · flood fill",
@@ -2958,6 +3030,10 @@
   "Change color": [
     "Alterar cor",
     "Cambiar de color"
+  ],
+  "Change image": [
+    "Trocar imagem",
+    "Cambiar imagen"
   ],
   "Change interface layout": [
     "Alterar layout da interface",
@@ -3134,6 +3210,10 @@
   "Chat result": [
     "Resultado no chat",
     "Resultado del chat"
+  ],
+  "Check": [
+    "Verificar",
+    "Comprobar"
   ],
   "Check connection": [
     "Verificar conexão",
@@ -3427,6 +3507,10 @@
     "Escolha primeiro um diário.",
     "Elige primero un diario."
   ],
+  "Choose a journal or a quest.": [
+    "Escolha um diário ou uma missão.",
+    "Elige un diario o una misión."
+  ],
   "Choose a lever.": [
     "Escolha uma alavanca.",
     "Elige una palanca."
@@ -3442,6 +3526,10 @@
   "Choose a location to place the token on the map": [
     "Escolha um local para colocar o token no mapa",
     "Elija una ubicación para colocar el token en el mapa"
+  ],
+  "Choose a map": [
+    "Escolher um mapa",
+    "Elegir un mapa"
   ],
   "Choose a map image before uploading.": [
     "Escolha uma imagem de mapa antes de fazer o upload.",
@@ -3643,6 +3731,10 @@
     "Escolha uma tocha.",
     "Elige una antorcha."
   ],
+  "Choose a type of terrain.": [
+    "Escolha um tipo de terreno.",
+    "Elige un tipo de terreno."
+  ],
   "Choose a valid Universal VTT 0.2 file.": [
     "Escolha um arquivo Universal VTT 0.2 válido.",
     "Elige un archivo Universal VTT 0.2 válido."
@@ -3839,6 +3931,10 @@
     "Escolher outra porta deste mapa para o Alvo de uma ação ou propriedade.",
     "Elegir otra puerta de este mapa para el Objetivo de una acción o propiedad."
   ],
+  "Choose another map": [
+    "Escolher outro mapa",
+    "Elegir otro mapa"
+  ],
   "Choose at least one die from the available types.": [
     "Escolha pelo menos um dos tipos de dado disponíveis.",
     "Elige al menos uno de los tipos de dado disponibles."
@@ -3935,6 +4031,10 @@
     "Escolha uma das opções.",
     "Elige una de las opciones."
   ],
+  "Choose one or more cells.": [
+    "Escolha uma ou mais células.",
+    "Elige una o más celdas."
+  ],
   "Choose region filters from this campaign and scene.": [
     "Escolha filtros de região desta campanha e cena.",
     "Elige filtros de región de esta campaña y escena."
@@ -3962,6 +4062,10 @@
   "Choose the input of the next node.": [
     "Escolha a entrada do próximo nó.",
     "Elige la entrada del siguiente nodo."
+  ],
+  "Choose the party's token.": [
+    "Escolha o token do grupo.",
+    "Elige el token del grupo."
   ],
   "Choose the ruleset used by this campaign.": [
     "Escolha o sistema de regras usado por essa campanha.",
@@ -4439,6 +4543,14 @@
     "Fechada",
     "Cerrada"
   ],
+  "Closed chest": [
+    "Baú fechado",
+    "Cofre cerrado"
+  ],
+  "Closed to players": [
+    "Fechado aos jogadores",
+    "Cerrado a los jugadores"
+  ],
   "Clue": [
     "Pista",
     "Pista"
@@ -4858,6 +4970,10 @@
   "Confirm undo": [
     "Confirmar desfazer",
     "Confirmar deshacer"
+  ],
+  "Confirm?": [
+    "Confirmar?",
+    "¿Confirmar?"
   ],
   "Confirming update": [
     "Confirmando atualização",
@@ -5371,6 +5487,14 @@
     "Não foi possível carregar o editor.",
     "No se pudo cargar el editor."
   ],
+  "Could not load the journey.": [
+    "Não foi possível carregar a viagem.",
+    "No se pudo cargar el viaje."
+  ],
+  "Could not load the map contents.": [
+    "Não foi possível carregar o conteúdo do mapa.",
+    "No se pudo cargar el contenido del mapa."
+  ],
   "Could not load tokens.": [
     "Não foi possível carregar os tokens.",
     "No se pudieron cargar las fichas."
@@ -5819,6 +5943,10 @@
     "Criar mapa",
     "Crear mapa"
   ],
+  "Create map inside": [
+    "Criar mapa dentro",
+    "Crear mapa dentro"
+  ],
   "Create my account": [
     "Criar minha conta",
     "Crear mi cuenta"
@@ -5938,6 +6066,10 @@
   "Cube / rectangle": [
     "Cubo / retângulo",
     "Cubo / rectángulo"
+  ],
+  "Currency": [
+    "Moeda",
+    "Moneda"
   ],
   "Current": [
     "Atual",
@@ -6087,9 +6219,29 @@
     "Contagens de banco de dados e operações administrativas recentes para esse host.",
     "Conteos de bases de datos y operaciones administrativas recientes para este anfitrión."
   ],
+  "Day": [
+    "Dia",
+    "Día"
+  ],
+  "Day {day}": [
+    "Dia {day}",
+    "Día {day}"
+  ],
+  "Day {day}, turn {turn}": [
+    "Dia {day}, turno {turn}",
+    "Día {day}, turno {turn}"
+  ],
+  "Days": [
+    "Dias",
+    "Días"
+  ],
   "Days of administrative history": [
     "Dias de histórico administrativo",
     "Días de historial administrativo"
+  ],
+  "Days: {count}": [
+    "Dias: {count}",
+    "Días: {count}"
   ],
   "Deactivate": [
     "Desativar",
@@ -6347,6 +6499,10 @@
     "Excluir capítulo",
     "Eliminar capítulo"
   ],
+  "Delete chest": [
+    "Excluir baú",
+    "Eliminar cofre"
+  ],
   "Delete clock": [
     "Excluir relógio",
     "Eliminar reloj"
@@ -6407,6 +6563,10 @@
     "Excluir mapas",
     "Eliminar mapas"
   ],
+  "Delete merchant": [
+    "Excluir mercador",
+    "Eliminar mercader"
+  ],
   "Delete message": [
     "Remover mensagem",
     "Eliminar mensaje"
@@ -6439,9 +6599,17 @@
     "Excluir permanentemente",
     "Eliminar permanentemente"
   ],
+  "Delete point of interest": [
+    "Excluir ponto de interesse",
+    "Eliminar punto de interés"
+  ],
   "Delete preset {name}": [
     "Excluir predefinição {name}",
     "Eliminar preajuste {name}"
+  ],
+  "Delete region": [
+    "Excluir região",
+    "Eliminar región"
   ],
   "Delete scenes": [
     "Excluir cenas",
@@ -7223,6 +7391,14 @@
     "Desenhe uma sala maior.",
     "Dibuja una sala más grande."
   ],
+  "Draw a route first.": [
+    "Desenhe uma rota primeiro.",
+    "Dibuja una ruta primero."
+  ],
+  "Draw a route of 1 to {limit} cells.": [
+    "Desenhe uma rota de 1 a {limit} células.",
+    "Dibuja una ruta de 1 a {limit} celdas."
+  ],
   "Draw and reveal in chat": [
     "Comprar e revelar no chat",
     "Robar y revelar en el chat"
@@ -7411,6 +7587,10 @@
     "Cada caso deve ter um valor diferente.",
     "Cada caso debe tener un valor diferente."
   ],
+  "Each cell": [
+    "A cada célula",
+    "En cada celda"
+  ],
   "Each die equal to or above the difficulty counts as a success.": [
     "Cada dado igual ou acima da dificuldade conta como um sucesso.",
     "Cada muerte igual o superior a la dificultad cuenta como un éxito."
@@ -7446,6 +7626,10 @@
   "Each test starts from the current configuration. Nothing is saved or sent to players.": [
     "Cada teste começa com a configuração atual. Nada é salvo ou enviado aos jogadores.",
     "Cada prueba parte de la configuración actual. No se guarda ni se envía nada a los jugadores."
+  ],
+  "Each turn": [
+    "A cada turno",
+    "En cada turno"
   ],
   "Each visit counts once. Reached stays active after the target is met.": [
     "Cada passagem conta uma vez. Atingido continua ativo depois de alcançar a meta.",
@@ -7750,6 +7934,14 @@
   "Encounter": [
     "Encontro",
     "Encuentro"
+  ],
+  "Encounter chance": [
+    "Chance de encontro",
+    "Probabilidad de encuentro"
+  ],
+  "Encounter table": [
+    "Tabela de encontros",
+    "Tabla de encuentros"
   ],
   "Encounters": [
     "Encontros",
@@ -8194,6 +8386,18 @@
   "Exploration": [
     "Exploração",
     "Exploración"
+  ],
+  "Explore all": [
+    "Explorar tudo",
+    "Explorar todo"
+  ],
+  "Explore this map": [
+    "Explorar este mapa",
+    "Explorar este mapa"
+  ],
+  "Explored": [
+    "Explorada",
+    "Explorada"
   ],
   "Export JSON": [
     "Exportar JSON",
@@ -9271,6 +9475,10 @@
     "Tamanho da grade",
     "Tamaño de la cuadrícula"
   ],
+  "Grid type": [
+    "Tipo de grade",
+    "Tipo de cuadrícula"
+  ],
   "Grid view": [
     "Visualização em grade",
     "Vista de cuadrícula"
@@ -9562,6 +9770,10 @@
   "Home": [
     "Início",
     "Inicio"
+  ],
+  "Horizontal hexagons": [
+    "Hexágonos horizontais",
+    "Hexágonos horizontales"
   ],
   "Host controls": [
     "Controles do host",
@@ -10295,6 +10507,10 @@
     "Efeitos ativos inválidos.",
     "Efectos activos no válidos."
   ],
+  "Invalid amount.": [
+    "Valor inválido.",
+    "Importe no válido."
+  ],
   "Invalid artwork visibility.": [
     "Visibilidade da imagem inválida.",
     "Visibilidad de imagen no válida."
@@ -10635,6 +10851,10 @@
     "Duração da condição inválida.",
     "Duración de la condición no válida."
   ],
+  "Invalid day.": [
+    "Dia inválido.",
+    "Día no válido."
+  ],
   "Invalid dice expression.": [
     "Expressão de dados inválida.",
     "Expresión de dados no válida."
@@ -10703,6 +10923,10 @@
     "Configurações de mapa vazio inválidas.",
     "Configuración de mapa vacío no válida."
   ],
+  "Invalid encounter chance.": [
+    "Chance de encontro inválida.",
+    "Probabilidad de encuentro no válida."
+  ],
   "Invalid field name.": [
     "Nome de campo inválido.",
     "Nombre de campo no válido."
@@ -10734,6 +10958,10 @@
   "Invalid folder nesting.": [
     "Esta pasta não pode ficar dentro da outra.",
     "Esta carpeta no puede ir dentro de la otra."
+  ],
+  "Invalid grid type.": [
+    "Tipo de grade inválido.",
+    "Tipo de cuadrícula no válido."
   ],
   "Invalid grid visibility.": [
     "Visibilidade do grid inválida.",
@@ -10863,6 +11091,10 @@
     "Arquivo de módulo inválido",
     "Archivo de módulo no válido"
   ],
+  "Invalid movement per turn.": [
+    "Movimento por turno inválido.",
+    "Movimiento por turno no válido."
+  ],
   "Invalid native map presentation history.": [
     "Histórico de apresentação nativa do mapa inválido.",
     "Historial de presentación nativa del mapa no válido."
@@ -10910,6 +11142,10 @@
   "Invalid public map command.": [
     "Comando da API pública de mapas inválido.",
     "Comando de la API pública de mapas no válido."
+  ],
+  "Invalid quantity.": [
+    "Quantidade inválida.",
+    "Cantidad no válida."
   ],
   "Invalid region enabled state.": [
     "Estado de ativação da região inválido.",
@@ -10963,6 +11199,14 @@
     "Dados da ficha inválidos.",
     "Datos de la hoja no válidos."
   ],
+  "Invalid sight range.": [
+    "Alcance da visão inválido.",
+    "Alcance de la visión no válido."
+  ],
+  "Invalid size.": [
+    "Tamanho inválido.",
+    "Tamaño no válido."
+  ],
   "Invalid system API operation.": [
     "Operação da API do sistema inválida.",
     "Operación de la API del sistema no válida."
@@ -10974,6 +11218,10 @@
   "Invalid system API registration.": [
     "Registro da API do sistema inválido.",
     "Registro de la API del sistema no válido."
+  ],
+  "Invalid terrain settings.": [
+    "Configurações de terreno inválidas.",
+    "Ajustes de terreno no válidos."
   ],
   "Invalid test position.": [
     "Posição de teste inválida.",
@@ -11002,6 +11250,18 @@
   "Invalid torch.": [
     "Tocha inválida.",
     "Antorcha no válida."
+  ],
+  "Invalid travel cost.": [
+    "Custo de viagem inválido.",
+    "Coste de viaje no válido."
+  ],
+  "Invalid turn.": [
+    "Turno inválido.",
+    "Turno no válido."
+  ],
+  "Invalid turns per day.": [
+    "Número de turnos por dia inválido.",
+    "Número de turnos por día no válido."
   ],
   "Invalid value for this add-on setting.": [
     "Valor inválido para essa configuração complementar.",
@@ -11927,6 +12187,10 @@
     "Repetir lista",
     "Repetir lista"
   ],
+  "Loot": [
+    "Saque",
+    "Botín"
+  ],
   "Low": [
     "Baixa",
     "Baja"
@@ -12163,6 +12427,10 @@
     "Mapa aplicado. Desfazer restaura o mapa anterior.",
     "Mapa aplicado. Deshacer restaura el mapa anterior."
   ],
+  "Map contents": [
+    "Conteúdo do mapa",
+    "Contenido del mapa"
+  ],
   "Map dimensions exceed the configured limit.": [
     "As dimensões do mapa passam do limite configurado.",
     "Las dimensiones del mapa superan el límite configurado."
@@ -12202,6 +12470,10 @@
   "Map layer identifiers must be unique.": [
     "Os identificadores das camadas devem ser únicos.",
     "Los identificadores de las capas deben ser únicos."
+  ],
+  "Map layers": [
+    "Camadas do mapa",
+    "Capas del mapa"
   ],
   "Map name": [
     "Nome do mapa",
@@ -12323,6 +12595,10 @@
     "Mapas",
     "Mapas"
   ],
+  "Maps support at most {limit} layers.": [
+    "Os mapas aceitam no máximo {limit} camadas.",
+    "Los mapas admiten como máximo {limit} capas."
+  ],
   "Mark a quest as active and open its journal entry for the chosen players.": [
     "Ative uma missão e abra seu diário para os jogadores escolhidos.",
     "Activa una misión y abre su diario para los jugadores elegidos."
@@ -12334,6 +12610,10 @@
   "Mark a single cell of similar size at each step.": [
     "Marque uma célula de tamanho semelhante em cada etapa.",
     "Marcar una sola celda de tamaño similar en cada paso."
+  ],
+  "Mark as": [
+    "Marcar como",
+    "Marcar como"
   ],
   "Mark as dead": [
     "Marcar como morto",
@@ -12354,6 +12634,10 @@
   "Mark at least five training samples for each class.": [
     "Marque pelo menos cinco amostras de treinamento para cada classe.",
     "Marca al menos cinco muestras de entrenamiento para cada clase."
+  ],
+  "Mark cells": [
+    "Marcar células",
+    "Marcar celdas"
   ],
   "Mark defeated": [
     "Marcar como derrotado",
@@ -12378,6 +12662,10 @@
   "Mark the last cell below and to the right of the first.": [
     "Marque a última célula abaixo e à direita da primeira.",
     "Marque la última celda abajo y a la derecha de la primera."
+  ],
+  "Mark the last cell farther from the first.": [
+    "Marque a última célula mais longe da primeira.",
+    "Marca la última celda más lejos de la primera."
   ],
   "Mark three complete cells.": [
     "Marque três células completas.",
@@ -12542,6 +12830,18 @@
   "Members, invitations, chat, user permissions and module data are excluded. The source stays intact.": [
     "Membros, convites, chat, permissões de usuários e dados do módulo são excluídos. A fonte permanece intacta.",
     "Quedan excluidos los miembros, invitaciones, chat, permisos de usuario y datos del módulo."
+  ],
+  "Merchant or chest not found.": [
+    "Mercador ou baú não encontrado.",
+    "Mercader o cofre no encontrado."
+  ],
+  "Merchants": [
+    "Mercadores",
+    "Mercaderes"
+  ],
+  "Merchants and chests": [
+    "Mercadores e baús",
+    "Mercaderes y cofres"
   ],
   "Mercury": [
     "Mercúrio",
@@ -12759,6 +13059,14 @@
     "Os módulos executam JavaScript no navegador. Instale apenas versões revisadas pelo marketplace configurado. Desativar um módulo interrompe sua execução, mas não recupera dados já compartilhados ou baixados.",
     "Los módulos ejecutan JavaScript en el navegador. Instale sólo versiones revisadas por su mercado configurado. La desactivación detiene el módulo, pero no puede recordar datos ya compartidos o descargados."
   ],
+  "Money": [
+    "Dinheiro",
+    "Dinero"
+  ],
+  "Money split": [
+    "Divisão do dinheiro",
+    "Reparto del dinero"
+  ],
   "Monospace": [
     "Monoespaçada",
     "Monoespaciada"
@@ -12866,6 +13174,10 @@
   "Move indicator": [
     "Mover indicador",
     "Mover indicador"
+  ],
+  "Move into another map": [
+    "Mover para dentro de outro mapa",
+    "Mover dentro de otro mapa"
   ],
   "Move later": [
     "Mover para depois",
@@ -12998,6 +13310,10 @@
   "Movement blocked by a wall.": [
     "Movimento bloqueado por uma parede.",
     "Movimiento bloqueado por una pared."
+  ],
+  "Movement per turn": [
+    "Movimento por turno",
+    "Movimiento por turno"
   ],
   "Moves live objects relative to their current position. One cell follows the scene grid.": [
     "Move objetos em relação à posição atual. Uma célula segue a grade da cena.",
@@ -13207,6 +13523,10 @@
     "Novo item do checklist",
     "Nueva entrada de la lista"
   ],
+  "New chest": [
+    "Novo baú",
+    "Nuevo cofre"
+  ],
   "New clock": [
     "Novo relógio",
     "Nuevo reloj"
@@ -13251,6 +13571,10 @@
     "Nova camada",
     "Nueva capa"
   ],
+  "New merchant": [
+    "Novo mercador",
+    "Nuevo mercader"
+  ],
   "New mind map": [
     "Novo mapa mental",
     "Nuevo mapa mental"
@@ -13290,6 +13614,14 @@
   "New quest board": [
     "Novo quadro de missões",
     "Nuevo tablón de misiones"
+  ],
+  "New region": [
+    "Nova região",
+    "Nueva región"
+  ],
+  "New region…": [
+    "Nova região…",
+    "Nueva región…"
   ],
   "New role": [
     "Nova função",
@@ -13483,6 +13815,10 @@
     "Nenhuma campanha foi criada ainda.",
     "Todavía no se han creado campañas."
   ],
+  "No cell selected.": [
+    "Nenhuma célula selecionada.",
+    "Ninguna celda seleccionada."
+  ],
   "No change": [
     "Não alterar",
     "Sin cambios"
@@ -13510,6 +13846,14 @@
   "No characters found.": [
     "Nenhum personagem encontrado.",
     "No se encontraron personajes."
+  ],
+  "No characters.": [
+    "Nenhum personagem.",
+    "No hay personajes."
+  ],
+  "No chests.": [
+    "Nenhum baú.",
+    "No hay cofres."
   ],
   "No clocks visible.": [
     "Nenhum relógio visível.",
@@ -13683,6 +14027,10 @@
     "Nenhuma imagem nessa pasta.",
     "No hay imágenes en esta carpeta."
   ],
+  "No images.": [
+    "Nenhuma imagem.",
+    "No hay imágenes."
+  ],
   "No installed module is affected.": [
     "Nenhum módulo instalado é afetado.",
     "Ningún módulo instalado se ve afectado."
@@ -13698,6 +14046,10 @@
   "No items yet.": [
     "Ainda não há itens.",
     "Aún no hay objetos."
+  ],
+  "No items.": [
+    "Nenhum item.",
+    "No hay objetos."
   ],
   "No journal entries are available. Add an entry in the journal first.": [
     "Nenhum diário disponível. Crie uma entrada no diário primeiro.",
@@ -13730,6 +14082,10 @@
   "No map has been drawn, no hero has answered the call. There is only the hush before the first line. Begin with the scenes or the characters: every legend needed a first stroke.": [
     "Nenhum mapa foi desenhado, nenhum herói respondeu ao chamado. Há apenas o silêncio antes da primeira linha. Comece pelas cenas ou pelos personagens: toda lenda precisa de um primeiro traço.",
     "Ningún mapa ha sido dibujado, ningún héroe ha respondido a la llamada. Solo queda el silencio antes de la primera línea. Empieza por las escenas o los personajes: toda leyenda necesita un primer trazo."
+  ],
+  "No map is open.": [
+    "Nenhum mapa está aberto.",
+    "No hay ningún mapa abierto."
   ],
   "No mapping problems found.": [
     "Nenhum problema de mapeamento encontrado.",
@@ -13770,6 +14126,10 @@
   "No matching presets.": [
     "Nenhuma predefinição encontrada.",
     "No hay ajustes predefinidos coincidentes."
+  ],
+  "No merchants.": [
+    "Nenhum mercador.",
+    "No hay mercaderes."
   ],
   "No messages have been sent yet.": [
     "Nenhuma mensagem foi enviada ainda.",
@@ -13859,6 +14219,10 @@
     "Não há turno anterior.",
     "No hay turno anterior."
   ],
+  "No price": [
+    "Sem preço",
+    "Sin precio"
+  ],
   "No problems in the recent runs.": [
     "Nenhum problema nas execuções recentes.",
     "Ningún problema en las ejecuciones recientes."
@@ -13902,6 +14266,10 @@
   "No recently used images in this selection.": [
     "Nenhuma imagem usada recentemente nesta seleção.",
     "No hay imágenes usadas recientemente en esta selección."
+  ],
+  "No region": [
+    "Sem região",
+    "Sin región"
   ],
   "No registered user was found with this email.": [
     "Nenhum usuário registrado foi encontrado neste e-mail.",
@@ -13979,6 +14347,10 @@
     "Ainda não há planos de sessão.",
     "Aún no hay planes de sesión."
   ],
+  "No sheet": [
+    "Nenhuma ficha",
+    "Ninguna ficha"
+  ],
   "No sheet problems found.": [
     "Nenhum problema nas fichas.",
     "No se encontraron problemas en las fichas."
@@ -14010,6 +14382,10 @@
   "No system selected": [
     "Nenhum sistema selecionado",
     "Ningún sistema seleccionado"
+  ],
+  "No table": [
+    "Sem tabela",
+    "Sin tabla"
   ],
   "No tables available": [
     "Nenhuma mesa disponível",
@@ -14162,6 +14538,10 @@
   "Nothing here yet. Prepare your first document.": [
     "Ainda não há conteúdo aqui. Prepare seu primeiro documento.",
     "Aún no hay contenido aquí. Prepara tu primer documento."
+  ],
+  "Nothing here.": [
+    "Nada aqui.",
+    "No hay nada."
   ],
   "Nothing is available to add.": [
     "Não há nada disponível para adicionar.",
@@ -14519,6 +14899,10 @@
     "Somente imagens interativas podem ter um Blueprint.",
     "Solo las imágenes interactivas pueden tener un Blueprint."
   ],
+  "Only items can be sold.": [
+    "Só itens podem ser vendidos.",
+    "Solo se pueden vender objetos."
+  ],
   "Only levers can have a blueprint.": [
     "Apenas alavancas podem ter um Blueprint.",
     "Solo las palancas pueden tener un Blueprint."
@@ -14538,6 +14922,10 @@
   "Only the GM can change death markers.": [
     "Só o mestre pode alterar marcadores de morte.",
     "Solo el GM puede cambiar los marcadores de muerte."
+  ],
+  "Only the GM can change merchants and chests.": [
+    "Somente o mestre pode alterar mercadores e baús.",
+    "Solo el GM puede cambiar mercaderes y cofres."
   ],
   "Only the GM can change the combat.": [
     "Somente o mestre pode mudar o combate.",
@@ -14667,6 +15055,10 @@
     "Somente o mestre pode apresentar um diário.",
     "Solo el GM puede presentar un diario."
   ],
+  "Only the GM can read what the party met.": [
+    "Somente o mestre pode ler o que o grupo encontrou.",
+    "Solo el GM puede leer lo que encontró el grupo."
+  ],
   "Only the GM can remove chat messages.": [
     "Somente o mestre pode remover mensagens de chat.",
     "Sólo el GM puede eliminar los mensajes de chat."
@@ -14754,6 +15146,14 @@
   "Only when selected": [
     "Somente ao selecionar",
     "Solo al seleccionar"
+  ],
+  "Only who drew this route can withdraw it.": [
+    "Só quem desenhou esta rota pode retirá-la.",
+    "Solo quien dibujó esta ruta puede retirarla."
+  ],
+  "Only world maps can use hexagons.": [
+    "Somente mapas-múndi podem usar hexágonos.",
+    "Solo los mapamundis pueden usar hexágonos."
   ],
   "Only you and the GM see the result": [
     "Somente você e o mestre veem o resultado",
@@ -14843,6 +15243,10 @@
     "Abrir ficha de personagem",
     "Abrir ficha de personaje"
   ],
+  "Open chest": [
+    "Baú aberto",
+    "Cofre abierto"
+  ],
   "Open document": [
     "Abrir documento",
     "Abrir documento"
@@ -14874,6 +15278,10 @@
   "Open linked resource": [
     "Abrir recurso vinculado",
     "Abrir recurso vinculado"
+  ],
+  "Open map: {name}": [
+    "Abrir mapa: {name}",
+    "Abrir mapa: {name}"
   ],
   "Open mind map": [
     "Abrir mapa mental",
@@ -14926,6 +15334,10 @@
   "Open timeline": [
     "Abrir cronologia",
     "Abrir cronología"
+  ],
+  "Open to players": [
+    "Aberto aos jogadores",
+    "Abierto a los jugadores"
   ],
   "Open {name}": [
     "Abrir {name}",
@@ -15419,9 +15831,21 @@
     "Partículas e shaders. Não emitem luz.",
     "Partículas y shaders. No iluminan nada."
   ],
+  "Party token": [
+    "Token do grupo",
+    "Token del grupo"
+  ],
   "Pass": [
     "Liberar",
     "Dejar pasar"
+  ],
+  "Pass day": [
+    "Passar dia",
+    "Pasar día"
+  ],
+  "Pass turn": [
+    "Passar turno",
+    "Pasar turno"
   ],
   "Passages": [
     "Passagens",
@@ -15939,6 +16363,10 @@
     "Posicionar luz: escolha tocha ou pulso; arraste para mover e pressione Delete para remover",
     "Colocar la luz: elegir la antorcha o el pulso; arrastrar para mover, Eliminar para eliminar"
   ],
+  "Place on map": [
+    "Colocar no mapa",
+    "Colocar en el mapa"
+  ],
   "Place particles": [
     "Posicionar partículas",
     "Colocar partículas"
@@ -16087,6 +16515,10 @@
     "Jogadores podem entrar numa mesa com um código.",
     "Los jugadores pueden unirse a una mesa con un código."
   ],
+  "Players can navigate to this map": [
+    "Jogadores podem navegar até este mapa",
+    "Los jugadores pueden navegar a este mapa"
+  ],
   "Players can view an allowed scene while it is active and visible to players.": [
     "Os jogadores podem ver uma cena permitida enquanto ela estiver ativa e visível para eles.",
     "Los jugadores pueden ver una escena permitida mientras esté activa y visible para ellos."
@@ -16094,6 +16526,10 @@
   "Players choose Roll in the modal. Results use the normal dice chat. The next node runs without waiting for a result.": [
     "Os jogadores escolhem Rolar na modal. Os resultados aparecem no chat de dados. O próximo nó é executado sem esperar pelo resultado.",
     "Los jugadores eligen Tirar en la ventana modal. Los resultados aparecen en el chat de dados. El siguiente nodo se ejecuta sin esperar al resultado."
+  ],
+  "Players explore as they move": [
+    "Os jogadores exploram ao se mover",
+    "Los jugadores exploran al moverse"
   ],
   "Players may lock or unlock": [
     "Jogadores podem trancar ou destrancar",
@@ -16166,6 +16602,14 @@
   "Plus": [
     "Plus",
     "Más"
+  ],
+  "Point of interest not found.": [
+    "Ponto de interesse não encontrado.",
+    "Punto de interés no encontrado."
+  ],
+  "Points of interest": [
+    "Pontos de interesse",
+    "Puntos de interés"
   ],
   "Poison": [
     "Veneno",
@@ -16491,6 +16935,10 @@
     "Versão anterior restaurada",
     "Versión anterior restaurada"
   ],
+  "Price": [
+    "Preço",
+    "Precio"
+  ],
   "Print the address without opening a browser.": [
     "Exibir o endereço sem abrir o navegador.",
     "Mostrar la dirección sin abrir un navegador."
@@ -16627,6 +17075,10 @@
     "Propriedade",
     "Propiedad"
   ],
+  "Propose route": [
+    "Propor rota",
+    "Proponer ruta"
+  ],
   "Props and furniture": [
     "Objetos e mobília",
     "Objetos y muebles"
@@ -16682,6 +17134,10 @@
   "Pulsing toxic cloud with distinct bubbles around its origin.": [
     "Nuvem tóxica pulsante com bolhas distintas ao redor da origem.",
     "Nube tóxica pulsante con burbujas definidas alrededor de su origen."
+  ],
+  "Purchase": [
+    "Compra",
+    "Compra"
   ],
   "Purple": [
     "Roxo",
@@ -17143,6 +17599,10 @@
     "Atualizando biblioteca…",
     "Actualizando biblioteca…"
   ],
+  "Refuse": [
+    "Recusar",
+    "Rechazar"
+  ],
   "Refused before any graph ran.": [
     "Recusada antes de qualquer grafo ser executado.",
     "Rechazada antes de ejecutar cualquier grafo."
@@ -17159,6 +17619,10 @@
     "Nome da região",
     "Nombre de la región"
   ],
+  "Region not found.": [
+    "Região não encontrada.",
+    "Región no encontrada."
+  ],
   "Region occupancy": [
     "Ocupação da região",
     "Ocupación de la región"
@@ -17166,6 +17630,10 @@
   "Region occupancy is computed from token positions.": [
     "A ocupação da região é calculada pela posição dos tokens.",
     "La ocupación de la región se calcula a partir de la posición de los tokens."
+  ],
+  "Regions": [
+    "Regiões",
+    "Regiones"
   ],
   "Regions do not have state images.": [
     "Regiões não possuem imagens de estado.",
@@ -17247,6 +17715,10 @@
     "Remover caso",
     "Eliminar caso"
   ],
+  "Remove cells": [
+    "Remover células",
+    "Quitar celdas"
+  ],
   "Remove character": [
     "Remover personagem",
     "Quitar personaje"
@@ -17290,6 +17762,14 @@
   "Remove from history": [
     "Remover do histórico",
     "Eliminar del historial"
+  ],
+  "Remove from log": [
+    "Remover do registro",
+    "Quitar del registro"
+  ],
+  "Remove from map": [
+    "Remover do mapa",
+    "Quitar del mapa"
   ],
   "Remove from scene": [
     "Remover da cena",
@@ -17394,6 +17874,10 @@
   "Remove term": [
     "Remover termo",
     "Eliminar grupo de dados"
+  ],
+  "Remove the link": [
+    "Remover a ligação",
+    "Quitar el vínculo"
   ],
   "Remove this add-on and delete its files from data/? This cannot be undone.": [
     "Remover este complemento e excluir seus arquivos de data/? Esta ação não pode ser desfeita.",
@@ -17654,6 +18138,10 @@
   "Respond to light": [
     "Reagir à luz",
     "Reaccionar a la luz"
+  ],
+  "Rest": [
+    "Descanso",
+    "Descanso"
   ],
   "Restart": [
     "Reinício",
@@ -17919,6 +18407,10 @@
     "Rolar dados · /roll 2d6+1",
     "· /roll 2d6+1"
   ],
+  "Roll encounter": [
+    "Rolar encontro",
+    "Tirar encuentro"
+  ],
   "Roll for NPCs": [
     "Rolar para NPCs",
     "Tirar por los PNJ"
@@ -17970,6 +18462,10 @@
   "Roll table": [
     "Tabela de rolagem",
     "Tabla de tiradas"
+  ],
+  "Roll table not found.": [
+    "Tabela de rolagem não encontrada.",
+    "Tabla de tiradas no encontrada."
   ],
   "Roll the missing ones": [
     "Rolar iniciativas pendentes",
@@ -18138,6 +18634,10 @@
   "Rounds": [
     "Rodadas",
     "Rondas"
+  ],
+  "Route": [
+    "Rota",
+    "Ruta"
   ],
   "Route avoids walls": [
     "A rota contorna paredes",
@@ -18310,6 +18810,10 @@
   "Safety point": [
     "Ponto de segurança",
     "Punto de seguridad"
+  ],
+  "Sale": [
+    "Venda",
+    "Venta"
   ],
   "Sample": [
     "Conta-gotas",
@@ -18851,6 +19355,10 @@
     "Pesquisar itens",
     "Buscar objetos"
   ],
+  "Search items and compendiums": [
+    "Buscar em itens e compêndios",
+    "Buscar en objetos y compendios"
+  ],
   "Search journals": [
     "Pesquisar diários",
     "Buscar diarios"
@@ -19163,6 +19671,10 @@
     "Próprio objeto",
     "Propio objeto"
   ],
+  "Sell": [
+    "Vender",
+    "Vender"
+  ],
   "Send": [
     "Enviar",
     "Enviar"
@@ -19202,6 +19714,10 @@
   "Send to game layer": [
     "Enviar para a camada de jogo",
     "Enviar a la capa de juego"
+  ],
+  "Separate from the larger map": [
+    "Separar do mapa maior",
+    "Separar del mapa mayor"
   ],
   "Sequence": [
     "Sequência",
@@ -19479,6 +19995,10 @@
     "Compartilhamento, fornecedores e venda de dados",
     "Destinatarios, proveedores y venta de datos"
   ],
+  "Sheet": [
+    "Ficha",
+    "Ficha"
+  ],
   "Sheet diagnostics": [
     "Diagnóstico das fichas",
     "Diagnóstico de fichas"
@@ -19631,6 +20151,10 @@
     "Mostrar luzes",
     "Mostrar luces"
   ],
+  "Show map contents": [
+    "Mostrar conteúdo do mapa",
+    "Mostrar contenido del mapa"
+  ],
   "Show message": [
     "Mostrar mensagem",
     "Mostrar mensaje"
@@ -19638,6 +20162,10 @@
   "Show more images": [
     "Mostrar mais imagens",
     "Mostrar más imágenes"
+  ],
+  "Show name to players": [
+    "Mostrar nome aos jogadores",
+    "Mostrar nombre a los jugadores"
   ],
   "Show objects": [
     "Mostrar objetos",
@@ -19739,6 +20267,14 @@
     "Painéis laterais",
     "Paneles laterales"
   ],
+  "Sight range in cells": [
+    "Alcance da visão em células",
+    "Alcance de la visión en celdas"
+  ],
+  "Sighted": [
+    "Avistada",
+    "Avistada"
+  ],
   "Sign in": [
     "Entrar",
     "Iniciar sesión"
@@ -19818,6 +20354,10 @@
   "Size": [
     "Tamanho",
     "Tamaño"
+  ],
+  "Size (cells)": [
+    "Tamanho (células)",
+    "Tamaño (celdas)"
   ],
   "Size variation (%)": [
     "Variação de tamanho (%)",
@@ -19950,6 +20490,14 @@
   "Solar Star": [
     "Estrela solar",
     "Estrella solar"
+  ],
+  "Sold out": [
+    "Esgotado",
+    "Agotado"
+  ],
+  "Sold {0} × {1} for {2}.": [
+    "Vendeu {0} × {1} por {2}.",
+    "Vendiste {0} × {1} por {2}."
   ],
   "Solid floor": [
     "Chão liso",
@@ -20111,6 +20659,10 @@
     "Anel em espiral com superfície interna turbulenta.",
     "Anillo espiral con una superficie interior turbulenta."
   ],
+  "Split among {0}: {1} each.": [
+    "Dividido entre {0}: {1} para cada.",
+    "Repartido entre {0}: {1} para cada uno."
+  ],
   "Split here": [
     "Dividir aqui",
     "Dividir aquí"
@@ -20118,6 +20670,10 @@
   "Split your notes into parts that are quick to consult during play.": [
     "Divida suas notas em partes fáceis de consultar durante o jogo.",
     "Divida sus notas en partes que son rápidas de consultar durante el juego."
+  ],
+  "Split: {0} × {1}": [
+    "Dividir: {0} × {1}",
+    "Repartir: {0} × {1}"
   ],
   "Spores": [
     "Esporos",
@@ -20286,6 +20842,10 @@
   "Stop a playing campaign sound or change its volume.": [
     "Parar um som da campanha em reprodução ou mudar seu volume.",
     "Detener un sonido de la campaña en reproducción o cambiar su volumen."
+  ],
+  "Stop at encounters": [
+    "Parar nos encontros",
+    "Parar en los encuentros"
   ],
   "Stop composition": [
     "Parar composição",
@@ -20615,6 +21175,10 @@
     "Tags",
     "Etiquetas"
   ],
+  "Take": [
+    "Pegar",
+    "Tomar"
+  ],
   "Take a seat at the table and await the first contract.": [
     "Sente-se à mesa e aguarde o primeiro contrato.",
     "Toma asiento en la mesa y espera el primer contrato."
@@ -20730,6 +21294,14 @@
   "Terrain": [
     "Terreno",
     "Terreno"
+  ],
+  "Terrain not found.": [
+    "Terreno não encontrado.",
+    "Terreno no encontrado."
+  ],
+  "Terrain type": [
+    "Tipo de terreno",
+    "Tipo de terreno"
   ],
   "Test": [
     "Teste",
@@ -21387,9 +21959,17 @@
     "A medição mudou. Atualize antes de editar.",
     "La medición cambió. Actualiza antes de editar."
   ],
+  "The merchant does not have enough money.": [
+    "O mercador não tem dinheiro suficiente.",
+    "El mercader no tiene suficiente dinero."
+  ],
   "The module pack returned invalid asset metadata.": [
     "O pacote de módulo retornou metadados de imagens inválidos.",
     "El paquete de módulo devolvió metadatos de imágenes no válidos."
+  ],
+  "The money in this sheet is not a number.": [
+    "O dinheiro desta ficha não é um número.",
+    "El dinero de esta ficha no es un número."
   ],
   "The most cells on each side of a Map Builder project.": [
     "O máximo de células em cada lado de um projeto do Map Builder.",
@@ -21483,6 +22063,18 @@
     "Não foi possível importar o pacote.",
     "El paquete no pudo importarse."
   ],
+  "The party does not fit in this cell.": [
+    "O grupo não cabe nesta célula.",
+    "El grupo no cabe en esta celda."
+  ],
+  "The party is not on this map.": [
+    "O grupo não está neste mapa.",
+    "El grupo no está en este mapa."
+  ],
+  "The party moved. Draw the route again.": [
+    "O grupo se moveu. Desenhe a rota de novo.",
+    "El grupo se movió. Dibuja la ruta de nuevo."
+  ],
   "The pasted code does not contain void main(). Copy the complete shader, including its main function.": [
     "O código colado não contém void main(). Copie o shader completo, incluindo sua função principal.",
     "El código pegado no contiene void main(). Copiar el shader completo, incluyendo su función principal."
@@ -21494,6 +22086,10 @@
   "The presentation expired or is unavailable.": [
     "A apresentação expirou ou não está disponível.",
     "La presentación expiró o no está disponible."
+  ],
+  "The price changed.": [
+    "O preço mudou.",
+    "El precio cambió."
   ],
   "The privacy policy has not been configured by the administrator.": [
     "A política de privacidade não foi configurada pelo administrador.",
@@ -21715,6 +22311,10 @@
     "O shader está vazio.",
     "El shader está vacío."
   ],
+  "The shares changed.": [
+    "As partes mudaram.",
+    "Las partes cambiaron."
+  ],
   "The shot allocation contains an invalid target or does not match the selected rate of fire.": [
     "A alocação do tiro contém um alvo inválido ou não corresponde à cadência de tiro selecionada.",
     "La asignación de disparo contiene un objetivo no válido o no coincide con la tasa de fuego seleccionada."
@@ -21762,6 +22362,10 @@
   "The template operation failed.": [
     "Não foi possível concluir a operação com o modelo.",
     "No se pudo completar la operación con la plantilla."
+  ],
+  "The terrain is still loading.": [
+    "O terreno ainda está carregando.",
+    "El terreno aún se está cargando."
   ],
   "The theme was applied, but this browser could not save your choice.": [
     "O tema foi aplicado, mas o navegador não conseguiu salvar sua escolha.",
@@ -21831,6 +22435,10 @@
     "Não há cartas suficientes neste baralho.",
     "No hay suficientes cartas en este mazo."
   ],
+  "There are not enough left.": [
+    "Não resta o suficiente.",
+    "No quedan suficientes."
+  ],
   "There is already a door in this part of the wall.": [
     "Já existe uma porta nesta parte da parede.",
     "Ya hay una puerta en esta parte de la pared."
@@ -21842,6 +22450,22 @@
   "There is no floor to sample on the active layer.": [
     "Não há chão para capturar na camada ativa.",
     "No hay suelo en la capa activa para tomar su material."
+  ],
+  "There is no way to this cell.": [
+    "Não há caminho até esta célula.",
+    "No hay camino hasta esta celda."
+  ],
+  "There is not enough money left.": [
+    "Não resta dinheiro suficiente.",
+    "No queda suficiente dinero."
+  ],
+  "There is not enough money to split.": [
+    "Não há dinheiro suficiente para dividir.",
+    "No hay suficiente dinero para repartir."
+  ],
+  "There is room for at most {limit} items.": [
+    "Cabem no máximo {limit} itens.",
+    "Caben como máximo {limit} objetos."
   ],
   "These pages await your tale.": [
     "Essas páginas aguardam seu conto.",
@@ -21943,6 +22567,10 @@
     "Esse complemento não declara o recurso de configurações.",
     "Este complemento no declara la capacidad de configuración."
   ],
+  "This amount cannot be paid exactly with the coins of this sheet.": [
+    "Este valor não pode ser pago exatamente com as moedas desta ficha.",
+    "Este importe no se puede pagar exactamente con las monedas de esta ficha."
+  ],
   "This asset is already used by another brush. Upload a separate copy to use a different type.": [
     "Este asset já é usado por outro pincel. Envie uma cópia separada para usar outro tipo.",
     "Este recurso ya se usa con otro pincel. Sube una copia separada para usar otro tipo."
@@ -21975,6 +22603,10 @@
     "Isso não pode ser desfeito.",
     "Esto no se puede deshacer."
   ],
+  "This cell changed. Reopen it and try again.": [
+    "Esta célula mudou. Abra-a novamente e tente de novo.",
+    "Esta celda cambió. Vuelve a abrirla e inténtalo de nuevo."
+  ],
   "This change cannot be undone.": [
     "Esta mudança não pode ser desfeita.",
     "Este cambio no se puede deshacer."
@@ -21994,6 +22626,14 @@
   "This character cannot be selected.": [
     "Esse personagem não pode ser selecionado.",
     "Este personaje no se puede seleccionar."
+  ],
+  "This character cannot trade.": [
+    "Este personagem não pode negociar.",
+    "Este personaje no puede comerciar."
+  ],
+  "This character does not have enough money.": [
+    "Este personagem não tem dinheiro suficiente.",
+    "Este personaje no tiene suficiente dinero."
   ],
   "This checklist tracks table setup without blocking your work. Progress updates automatically.": [
     "Esta lista acompanha a preparação da mesa sem interromper seu trabalho. O progresso é atualizado automaticamente.",
@@ -22183,6 +22823,22 @@
     "Esse convite já foi respondido.",
     "Esta invitación ya ha sido contestada."
   ],
+  "This item does not fit this sheet.": [
+    "Este item não serve para esta ficha.",
+    "Este objeto no sirve para esta ficha."
+  ],
+  "This item has no price.": [
+    "Este item não tem preço.",
+    "Este objeto no tiene precio."
+  ],
+  "This item is no longer here.": [
+    "Este item não está mais aqui.",
+    "Este objeto ya no está aquí."
+  ],
+  "This item is no longer in the sheet.": [
+    "Este item não está mais na ficha.",
+    "Este objeto ya no está en la ficha."
+  ],
   "This journal already has 64 pages.": [
     "Este diário já tem 64 páginas.",
     "Este diario ya tiene 64 páginas."
@@ -22198,6 +22854,10 @@
   "This journal has no pages yet.": [
     "Este diário ainda não tem páginas.",
     "Este diario aún no tiene páginas."
+  ],
+  "This map does not use travel.": [
+    "Este mapa não usa a viagem.",
+    "Este mapa no usa el viaje."
   ],
   "This map exceeds the Pillow pixel limit of 64 million pixels. Install libvips (the vips extra) to prepare larger maps.": [
     "Este mapa passa do limite de 64 milhões de pixels do Pillow. Instale a libvips (o extra vips) para preparar mapas maiores.",
@@ -22230,6 +22890,14 @@
   "This marker changed. Reopen it and try again.": [
     "Este marcador mudou. Abra-o novamente e tente de novo.",
     "Este marcador cambió. Vuelve a abrirlo e inténtalo de nuevo."
+  ],
+  "This merchant does not buy items.": [
+    "Este mercador não compra itens.",
+    "Este mercader no compra objetos."
+  ],
+  "This merchant or chest changed. Reopen it and try again.": [
+    "Este mercador ou baú mudou. Abra-o novamente e tente de novo.",
+    "Este mercader o cofre cambió. Vuelve a abrirlo e inténtalo de nuevo."
   ],
   "This mind map changed. Your draft is preserved. Close and reopen to review the saved version.": [
     "Este mapa mental mudou. Seu rascunho foi preservado. Feche e reabra para revisar a versão salva.",
@@ -22319,6 +22987,10 @@
     "Isso remove permanentemente esse ponto de restauração.",
     "Esto elimina permanentemente esta instantánea."
   ],
+  "This place has no encounter table.": [
+    "Este lugar não tem tabela de encontros.",
+    "Este lugar no tiene tabla de encuentros."
+  ],
   "This preference applies to your account throughout the VTT.": [
     "Esta preferência se aplica à sua conta em todo o VTT.",
     "Esta preferencia se aplica a tu cuenta en todo el VTT."
@@ -22343,6 +23015,10 @@
     "Este trecho já possui uma amostra. Remova-a antes de reclassificar.",
     "Esta región ya tiene una muestra. Elimínala antes de reclasificar."
   ],
+  "This region changed. Reopen it and try again.": [
+    "Esta região mudou. Abra-a novamente e tente de novo.",
+    "Esta región cambió. Vuelve a abrirla e inténtalo de nuevo."
+  ],
   "This release is no longer in the catalog. Refresh to see available releases.": [
     "Esta versão não está mais no catálogo. Atualize para ver as versões disponíveis.",
     "Esta versión ya no está en el catálogo. Actualizar para ver versiones disponibles."
@@ -22366,6 +23042,10 @@
   "This role cannot be changed.": [
     "Essa função não pode ser alterada.",
     "Este rol no se puede cambiar."
+  ],
+  "This route crosses terrain that cannot be crossed.": [
+    "Esta rota passa por um terreno que não pode ser atravessado.",
+    "Esta ruta pasa por un terreno que no se puede atravesar."
   ],
   "This ruleset is not compatible with this Gravewright version.": [
     "Este sistema de regras não é compatível com esta versão Gravewright.",
@@ -22411,6 +23091,10 @@
     "Este plano de sessão mudou. Seu rascunho foi preservado. Descarte-o para revisar a versão atual antes de salvar novamente.",
     "Este plan de sesión cambió. Tu borrador se conserva. Descártalo para revisar la versión actual antes de volver a guardar."
   ],
+  "This sheet already has drops.": [
+    "Esta ficha já tem drops.",
+    "Esta ficha ya tiene botín."
+  ],
   "This sheet was changed in another window.": [
     "Esta ficha foi alterada em outra janela.",
     "Esta hoja se modificó en otra ventana."
@@ -22435,6 +23119,14 @@
     "Esta etapa pode levar alguns minutos. Mantenha o Runner aberto; verificar a conexão não inicia outra atualização.",
     "Este paso puede tardar unos minutos. Mantén el Runner abierto; comprobar la conexión no inicia otra actualización."
   ],
+  "This stretch has too many notes.": [
+    "Este trecho tem notas demais.",
+    "Este tramo tiene demasiadas notas."
+  ],
+  "This stretch is no longer in the log.": [
+    "Este trecho não está mais no registro.",
+    "Este tramo ya no está en el registro."
+  ],
   "This stroke is too long. Paint shorter strokes.": [
     "Este traço é muito longo. Pinte com traços mais curtos.",
     "Este trazo es demasiado largo. Pinta con trazos más cortos."
@@ -22442,6 +23134,10 @@
   "This system does not roll initiative.": [
     "Este sistema não usa rolagens de iniciativa.",
     "Este sistema no tira iniciativa."
+  ],
+  "This system does not trade with its sheets.": [
+    "Este sistema não negocia com as fichas.",
+    "Este sistema no comercia con sus fichas."
   ],
   "This system is not active in the campaign.": [
     "Este sistema não está ativo na campanha.",
@@ -22506,6 +23202,10 @@
   "This will be the first account in the system and will receive the OWNER title.": [
     "Esta será a primeira conta do sistema e receberá a função de proprietário.",
     "Esta será la primera cuenta del sistema y recibirá el título de OWNER."
+  ],
+  "This would leave the region “{name}” without cells.": [
+    "Isso deixaria a região “{name}” sem células.",
+    "Esto dejaría la región “{name}” sin celdas."
   ],
   "This zone changed. Refresh before editing.": [
     "Esta zona mudou. Atualize antes de editar.",
@@ -22775,6 +23475,14 @@
     "Rolagens demais. Aguarde um momento.",
     "Demasiadas tiradas. Espera un momento."
   ],
+  "Took {0} × {1}.": [
+    "Pegou {0} × {1}.",
+    "Tomaste {0} × {1}."
+  ],
+  "Took {0}.": [
+    "Pegou {0}.",
+    "Tomaste {0}."
+  ],
   "Tool control location": [
     "Posição dos controles da ferramenta",
     "Posición de los controles de la herramienta"
@@ -22939,9 +23647,37 @@
     "Lixeira",
     "Papelera"
   ],
+  "Travel": [
+    "Viagem",
+    "Viaje"
+  ],
+  "Travel cost": [
+    "Custo de viagem",
+    "Coste de viaje"
+  ],
+  "Travel log": [
+    "Registro de viagem",
+    "Registro de viaje"
+  ],
+  "Travel on this map": [
+    "Viajar neste mapa",
+    "Viajar en este mapa"
+  ],
+  "Travel one turn": [
+    "Viajar um turno",
+    "Viajar un turno"
+  ],
+  "Travel to the end": [
+    "Viajar até o fim",
+    "Viajar hasta el final"
+  ],
   "Tray mode": [
     "Modo da bandeja",
     "Modo bandeja"
+  ],
+  "Treasure": [
+    "Tesouro",
+    "Tesoro"
   ],
   "Treasury": [
     "Tesouraria",
@@ -23043,6 +23779,14 @@
     "Turnos",
     "Turnos"
   ],
+  "Turns per day": [
+    "Turnos por dia",
+    "Turnos por día"
+  ],
+  "Turns: {count}": [
+    "Turnos: {count}",
+    "Turnos: {count}"
+  ],
   "Twice as many traps.": [
     "O dobro de armadilhas.",
     "El doble de trampas."
@@ -23139,6 +23883,10 @@
     "UVTT não inclui tokens, regiões, cartas, marcadores ou permissões de documentos.",
     "UVTT no incluye tokens, regiones, cartas, marcadores ni permisos de documentos."
   ],
+  "UVTT does not include tokens, regions, cards, markers, merchants or journal permissions.": [
+    "O UVTT não inclui tokens, regiões, cartas, marcadores, mercadores nem permissões de diários.",
+    "UVTT no incluye tokens, regiones, cartas, marcadores, mercaderes ni permisos de diarios."
+  ],
   "UVTT does not preserve locks, secret doors, height or separate barrier channels.": [
     "UVTT não preserva trancas, portas secretas, altura ou canais de barreira separados.",
     "UVTT no conserva cerraduras, puertas secretas, altura ni canales de barrera separados."
@@ -23158,6 +23906,10 @@
   "UVTT light ranges above 200 cells are clamped.": [
     "Alcances de luz UVTT acima de 200 células são limitados a 200.",
     "Los alcances de luz UVTT superiores a 200 celdas se limitan a 200."
+  ],
+  "UVTT only describes square grids; the hexagonal grid is not included.": [
+    "O UVTT só descreve grades quadradas; a grade hexagonal não foi incluída.",
+    "UVTT solo describe cuadrículas cuadradas; la cuadrícula hexagonal no se incluye."
   ],
   "UVTT portals are imported as doors; window behavior may need adjustment.": [
     "Portais UVTT são importados como portas; o comportamento das janelas pode precisar de ajustes.",
@@ -23274,6 +24026,14 @@
   "Unexpected token at position {position}": [
     "Trecho inesperado na posição {position}",
     "Elemento inesperado en la posición {position}"
+  ],
+  "Unexplored": [
+    "Inexplorada",
+    "Inexplorada"
+  ],
+  "Unexplored cells": [
+    "Células não exploradas",
+    "Celdas sin explorar"
   ],
   "Ungroup chapter": [
     "Desagrupar capítulo",
@@ -23795,6 +24555,10 @@
     "Use um nome com 1 a {limit} caracteres.",
     "Usa un nombre de entre 1 y {limit} caracteres."
   ],
+  "Use a name with at most 120 characters.": [
+    "Use um nome com no máximo 120 caracteres.",
+    "Usa un nombre de 120 caracteres como máximo."
+  ],
   "Use a new request identifier for a different operation.": [
     "Use um novo identificador de requisição para outra operação.",
     "Usa un nuevo identificador de solicitud para otra operación."
@@ -23870,6 +24634,26 @@
   "Use at most 80 characters.": [
     "Use no máximo 80 caracteres.",
     "Usa como máximo 80 caracteres."
+  ],
+  "Use at most {limit} cells with notes.": [
+    "Use no máximo {limit} células com notas.",
+    "Usa como máximo {limit} celdas con notas."
+  ],
+  "Use at most {limit} cells.": [
+    "Use no máximo {limit} células.",
+    "Usa como máximo {limit} celdas."
+  ],
+  "Use at most {limit} characters in the notes.": [
+    "Use no máximo {limit} caracteres nas notas.",
+    "Usa como máximo {limit} caracteres en las notas."
+  ],
+  "Use at most {limit} points of interest.": [
+    "Use no máximo {limit} pontos de interesse.",
+    "Usa como máximo {limit} puntos de interés."
+  ],
+  "Use at most {limit} regions.": [
+    "Use no máximo {limit} regiões.",
+    "Usa como máximo {limit} regiones."
   ],
   "Use between 1 and 32 map layers.": [
     "Use entre 1 e 32 camadas no mapa.",
@@ -24159,6 +24943,10 @@
     "A versão {version} está instalada. Remova-a antes de instalar a {target}.",
     "La versión {version} está instalada. Elimínala antes de instalar la {target}."
   ],
+  "Vertical hexagons": [
+    "Hexágonos verticais",
+    "Hexágonos verticales"
+  ],
   "Vestry": [
     "Sacristia",
     "Sacristía"
@@ -24258,6 +25046,10 @@
   "Visible tokens": [
     "Tokens visíveis",
     "Fichas visibles"
+  ],
+  "Visible while closed": [
+    "Visível enquanto fechado",
+    "Visible mientras está cerrado"
   ],
   "Vision": [
     "Visão",
@@ -24575,6 +25367,10 @@
     "Quem pode visualizar e editar",
     "Quién puede ver y editar"
   ],
+  "Whole map": [
+    "Mapa inteiro",
+    "Mapa entero"
+  ],
   "Whole mind map": [
     "Mapa mental inteiro",
     "Mapa mental completo"
@@ -24642,6 +25438,10 @@
   "With replacement": [
     "Com repetição",
     "Con reemplazo"
+  ],
+  "Withdraw": [
+    "Retirar",
+    "Retirar"
   ],
   "Without an input, compares the current state.": [
     "Sem entrada, compara o estado atual.",
@@ -25362,6 +26162,10 @@
   "optional": [
     "opcional",
     "opcional"
+  ],
+  "pack of {0}": [
+    "pacote de {0}",
+    "paquete de {0}"
   ],
   "participants ready": [
     "participantes prontos",

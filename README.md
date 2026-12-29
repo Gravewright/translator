@@ -1,7 +1,7 @@
-# Translator 0.1.8
+# Translator 0.2.0
 
 Translator supplies language catalogs for Gravewright VTT.
-English is the source language; version 0.1.8 contains 6,446 catalog
+English is the source language; version 0.2.0 contains 6,647 catalog
 entries for Brazilian Portuguese and Spanish. Users choose their personal interface language
 inside a table's **Settings → Preferences**. The choice is saved to their account;
 switching language reloads the page while preserving the table URL.
@@ -11,6 +11,16 @@ enable it in each table’s module settings. Installed catalogs also translate t
 Inside pages. Reload open pages after activation
 or deactivation. No external translation service, API key or model download is
 required at runtime.
+
+## Changes in 0.2.0
+
+The catalogs add 201 entries per language for Gravewright VTT 0.5.0: hexagonal
+grids, regions and points of interest, exploration, travel, encounters, automatic
+terrain, maps inside maps, merchants, treasure chests and creature drops. They
+include the errors people can cause in these tools; errors that only a malformed
+request produces remain in English. No existing translation changed.
+
+The new controls belong to VTT 0.5.0. This version also works with earlier hosts.
 
 ## Changes in 0.1.8
 

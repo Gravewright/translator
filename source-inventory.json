@@ -170,6 +170,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "A campaign can have at most {limit} merchants and chests.": [
+    "gravewright/trade/services.py"
+  ],
   "A campaign is required for this add-on setting.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -286,6 +289,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "A map cannot be a layer of itself.": [
+    "gravewright/maps/hexcrawl.py",
+    "gravewright/maps/layers.py"
+  ],
   "A mapped field has invalid page bounds: {0}.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -352,6 +359,9 @@
   "A region lies outside the map.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "A region needs one or more cells.": [
+    "gravewright/maps/hexcrawl.py"
   ],
   "A required package dependency is not active in this campaign.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -867,6 +877,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Add cells": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Add character": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -961,6 +974,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Add items": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
+  "Add journal": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Add layer": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -975,6 +994,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/resource-links.js"
+  ],
+  "Add map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Add member": [
     "gravewright/modules/locale_overrides/es.json",
@@ -996,6 +1018,9 @@
   "Add one d{faces}": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Add point of interest": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Add quest": [
     "gravewright/table/tool_messages.json"
@@ -1072,6 +1097,9 @@
     "gravewright/maps/static/gravewright_maps/builder/wall-controls.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Add {0}": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
   ],
   "Add-on": [
     "gravewright/table/tool_messages.json"
@@ -2329,6 +2357,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Automatic terrain": [
+    "gravewright/maps/jinja2/gravewright_maps/builder.html"
+  ],
   "Automatic uses libvips when installed and Pillow otherwise.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -2918,6 +2949,9 @@
     "gravewright/journals/static/gravewright_journals/types.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Bought {0} × {1} for {2}.": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
   "Branch {0}": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -3144,8 +3178,20 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Buy": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
+  "Buys at (%)": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "By URL": [
     "gravewright/web/inside_messages.json"
+  ],
+  "By map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "By terrain": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "C": [
     "scripts/reviewed.json"
@@ -3427,6 +3473,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Cannot be crossed": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js",
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Cannot create the assistant folder {path}: {error}.": [
     "gravewright/assistant/cli.py"
   ],
@@ -3583,11 +3633,20 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Cell {q}, {r}": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Cells": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Cells: {count}": [
+    "gravewright/maps/frontend/features/tokens/model/token-camera.test.js",
+    "gravewright/maps/frontend/features/tokens/model/token-interaction.test.js",
+    "gravewright/maps/frontend/features/tokens/model/token-vision.test.js",
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Cellular automata · flood fill": [
     "gravewright/modules/locale_overrides/es.json",
@@ -3670,6 +3729,9 @@
   "Change color": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Change image": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
   ],
   "Change interface layout": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -3876,6 +3938,9 @@
   "Chat result": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Check": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Check connection": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
@@ -4183,6 +4248,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose a journal or a quest.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Choose a lever.": [
     "gravewright/maps/objects.py"
   ],
@@ -4198,6 +4266,9 @@
   ],
   "Choose a location to place the token on the map": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Choose a map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Choose a map image before uploading.": [
     "gravewright/table/tool_messages.json"
@@ -4419,6 +4490,9 @@
   "Choose a torch.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose a type of terrain.": [
+    "gravewright/maps/terrain.py"
   ],
   "Choose a valid Universal VTT 0.2 file.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -4643,6 +4717,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose another map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Choose at least one die from the available types.": [
     "gravewright/dice/static/gravewright_dice/preferences.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -4738,6 +4815,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Choose one or more cells.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
   "Choose region filters from this campaign and scene.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -4764,6 +4844,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose the party's token.": [
+    "gravewright/maps/travel.py"
   ],
   "Choose the ruleset used by this campaign.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -5376,6 +5459,13 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Closed chest": [
+    "gravewright/trade/static/gravewright_trade/looter.js",
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
+  "Closed to players": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "Clue": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
     "gravewright/maps/static/gravewright_maps/builder/blueprint-templates.js",
@@ -5858,6 +5948,9 @@
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Confirm?": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Confirming update": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
@@ -6482,6 +6575,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Could not load the journey.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Could not load the map contents.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/workspace.js"
+  ],
   "Could not load tokens.": [
     "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
@@ -7014,6 +7113,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Create map inside": [
+    "gravewright/maps/jinja2/gravewright_maps/hexcrawl.html",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "Create my account": [
     "gravewright/accounts/messages.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -7162,6 +7265,9 @@
   ],
   "Cuentas": [
     "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
+  "Currency": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
   ],
   "Current": [
     "gravewright/table/tool_messages.json"
@@ -7335,9 +7441,26 @@
   "Database counts and recent administrative operations for this host.": [
     "scripts/reviewed.json"
   ],
+  "Day": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Day {day}": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js",
+    "gravewright/maps/travel.py",
+    "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "Day {day}, turn {turn}": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Days": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Days of administrative history": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Days: {count}": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Deactivate": [
     "gravewright/modules/locale_overrides/es.json",
@@ -7663,6 +7786,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Delete chest": [
+    "gravewright/trade/static/gravewright_trade/stocks.js"
+  ],
   "Delete clock": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -7733,6 +7859,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Delete merchant": [
+    "gravewright/trade/static/gravewright_trade/stocks.js"
+  ],
   "Delete message": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -7772,10 +7901,16 @@
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Delete point of interest": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Delete preset {name}": [
     "gravewright/dice/static/gravewright_dice/tray.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Delete region": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Delete scenes": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -8738,6 +8873,13 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Draw a route first.": [
+    "gravewright/maps/travel.py"
+  ],
+  "Draw a route of 1 to {limit} cells.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js",
+    "gravewright/maps/travel.py"
+  ],
   "Draw and reveal in chat": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -8957,6 +9099,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Each cell": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Each die equal to or above the difficulty counts as a success.": [
     "scripts/reviewed.json"
   ],
@@ -8996,6 +9141,9 @@
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Each turn": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Each visit counts once. Reached stays active after the target is met.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -9422,6 +9570,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "Encounter chance": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/window.js"
+  ],
+  "Encounter table": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/window.js"
   ],
   "Encounters": [
     "gravewright/modules/locale_overrides/es.json",
@@ -10050,6 +10204,15 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Explore all": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
+  "Explore this map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
+  "Explored": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Export JSON": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -11350,6 +11513,11 @@
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
   ],
+  "Grid type": [
+    "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/jinja2/gravewright_maps/forms.html",
+    "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
+  ],
   "Grid view": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/inside_messages.json",
@@ -11707,6 +11875,11 @@
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/table/static/gravewright_table/menubar.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
+  ],
+  "Horizontal hexagons": [
+    "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/jinja2/gravewright_maps/forms.html",
+    "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
   ],
   "Host controls": [
     "gravewright/web/jinja2/gravewright_web/inside/administration.html"
@@ -12574,6 +12747,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid amount.": [
+    "gravewright/trade/services.py"
+  ],
   "Invalid artwork visibility.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -12948,6 +13124,9 @@
   "Invalid condition duration.": [
     "gravewright/combat/conditions.py"
   ],
+  "Invalid day.": [
+    "gravewright/maps/travel.py"
+  ],
   "Invalid dice expression.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -13024,6 +13203,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid encounter chance.": [
+    "gravewright/maps/encounters.py"
+  ],
   "Invalid field name.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13058,6 +13240,11 @@
   ],
   "Invalid folder nesting.": [
     "gravewright/actors/services.py"
+  ],
+  "Invalid grid type.": [
+    "gravewright/maps/builder_services.py",
+    "gravewright/maps/services.py",
+    "gravewright/maps/static/gravewright_maps/builder/model.js"
   ],
   "Invalid grid visibility.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13190,6 +13377,9 @@
   "Invalid module archive": [
     "gravewright/modules/packages.py"
   ],
+  "Invalid movement per turn.": [
+    "gravewright/maps/travel.py"
+  ],
   "Invalid native map presentation history.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13239,6 +13429,9 @@
   "Invalid public map command.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid quantity.": [
+    "gravewright/trade/services.py"
   ],
   "Invalid region enabled state.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13302,6 +13495,12 @@
   "Invalid sheet types": [
     "gravewright/modules/static/gravewright_modules/module-runtime.js"
   ],
+  "Invalid sight range.": [
+    "gravewright/maps/exploration.py"
+  ],
+  "Invalid size.": [
+    "gravewright/trade/pins.py"
+  ],
   "Invalid system API operation.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13313,6 +13512,10 @@
   "Invalid system API registration.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid terrain settings.": [
+    "gravewright/maps/builder_services.py",
+    "gravewright/maps/dungeons/recipe.py"
   ],
   "Invalid test position.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13345,6 +13548,15 @@
   "Invalid torch.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid travel cost.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
+  "Invalid turn.": [
+    "gravewright/maps/travel.py"
+  ],
+  "Invalid turns per day.": [
+    "gravewright/maps/travel.py"
   ],
   "Invalid value for this add-on setting.": [
     "gravewright/table/tool_messages.json"
@@ -14460,6 +14672,11 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Loot": [
+    "gravewright/chat/jinja2/gravewright_chat/message.html",
+    "gravewright/trade/static/gravewright_trade/loot-markers.js",
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "Low": [
     "gravewright/table/tool_messages.json"
   ],
@@ -14707,6 +14924,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Map contents": [
+    "gravewright/maps/jinja2/gravewright_maps/hexcrawl.html",
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Map dimensions exceed the configured limit.": [
     "gravewright/maps/tiling.py"
   ],
@@ -14757,6 +14978,10 @@
   "Map layer identifiers must be unique.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Map layers": [
+    "gravewright/maps/jinja2/gravewright_maps/workspace.html",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Map name": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -14892,6 +15117,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Maps support at most {limit} layers.": [
+    "gravewright/maps/layers.py",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "Marcar como derrotado": [
     "gravewright/table/static/gravewright_table/combat-panel.js"
   ],
@@ -14909,6 +15138,9 @@
     "gravewright/maps/frontend/calibration.js",
     "gravewright/maps/static/gravewright_maps/calibration-model.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mark as": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Mark as dead": [
     "gravewright/tokens/static/gravewright_tokens/workspace.js"
@@ -14932,6 +15164,9 @@
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mark cells": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Mark defeated": [
     "gravewright/modules/locale_overrides/es.json",
@@ -14958,6 +15193,10 @@
     "gravewright/maps/frontend/calibration.js",
     "gravewright/maps/static/gravewright_maps/calibration-model.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Mark the last cell farther from the first.": [
+    "gravewright/maps/frontend/calibration.js",
+    "gravewright/maps/static/gravewright_maps/calibration-model.js"
   ],
   "Mark three complete cells.": [
     "gravewright/maps/frontend/calibration.js",
@@ -15140,6 +15379,19 @@
   "Members, invitations, chat, user permissions and module data are excluded. The source stays intact.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/jinja2/gravewright_web/inside/administration.html"
+  ],
+  "Merchant or chest not found.": [
+    "gravewright/trade/pins.py",
+    "gravewright/trade/services.py"
+  ],
+  "Merchants": [
+    "gravewright/table/jinja2/gravewright_table/dock.html",
+    "gravewright/trade/static/gravewright_trade/stocks.js",
+    "gravewright/trade/static/gravewright_trade/trader.js",
+    "gravewright/web/jinja2/gravewright_web/inside/administration.html"
+  ],
+  "Merchants and chests": [
+    "gravewright/table/resource_links.py"
   ],
   "Mercury": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
@@ -15419,6 +15671,13 @@
   "Modules run JavaScript in the browser. Install only versions reviewed by your configured marketplace. Deactivation stops the module, but cannot recall data already shared or downloaded.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Money": [
+    "gravewright/trade/static/gravewright_trade/looter.js",
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
+  "Money split": [
+    "gravewright/chat/jinja2/gravewright_chat/message.html"
+  ],
   "Monospace": [
     "gravewright/maps/frontend/features/drawing/ui/text-editor.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/text-editor.js",
@@ -15546,6 +15805,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/progress-hud-layout.js"
+  ],
+  "Move into another map": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Move later": [
     "gravewright/modules/locale_overrides/es.json",
@@ -15711,6 +15973,9 @@
     "gravewright/maps/static/gravewright_maps/builder/player-test.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/static/gravewright_tokens/controller.js"
+  ],
+  "Movement per turn": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Mover para baixo": [
     "gravewright/table/static/gravewright_table/combat-panel.js"
@@ -16012,6 +16277,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "New chest": [
+    "gravewright/trade/static/gravewright_trade/stocks.js"
+  ],
   "New clock": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -16060,6 +16328,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "New merchant": [
+    "gravewright/trade/static/gravewright_trade/stocks.js"
+  ],
   "New mind map": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -16104,6 +16375,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
+  ],
+  "New region": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
+  "New region…": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "New role": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -16310,6 +16587,9 @@
   "No campaigns have been created yet.": [
     "gravewright/table/tool_messages.json"
   ],
+  "No cell selected.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "No change": [
     "gravewright/journals/static/gravewright_journals/presentation.js",
     "gravewright/table/static/gravewright_table/permissions.js"
@@ -16337,6 +16617,12 @@
   ],
   "No characters found.": [
     "gravewright/table/messages.json"
+  ],
+  "No characters.": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
+  "No chests.": [
+    "gravewright/trade/static/gravewright_trade/stocks.js"
   ],
   "No clocks visible.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16521,6 +16807,9 @@
   "No images in this folder.": [
     "gravewright/table/tool_messages.json"
   ],
+  "No images.": [
+    "gravewright/trade/static/gravewright_trade/image-picker.js"
+  ],
   "No installed module is affected.": [
     "gravewright/web/static/gravewright_web/inside/update-impact.js"
   ],
@@ -16534,6 +16823,10 @@
   ],
   "No items yet.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "No items.": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js",
+    "gravewright/trade/static/gravewright_trade/trader.js"
   ],
   "No journal entries are available. Add an entry in the journal first.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16566,6 +16859,9 @@
   ],
   "No map has been drawn, no hero has answered the call. There is only the hush before the first line. Begin with the scenes or the characters: every legend needed a first stroke.": [
     "gravewright/table/messages.json"
+  ],
+  "No map is open.": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
   ],
   "No mapping problems found.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -16613,6 +16909,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No merchants.": [
+    "gravewright/trade/static/gravewright_trade/stocks.js"
   ],
   "No messages have been sent yet.": [
     "gravewright/table/tool_messages.json"
@@ -16706,6 +17005,9 @@
   "No previous turn.": [
     "gravewright/combat/services.py"
   ],
+  "No price": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
   "No problems in the recent runs.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -16754,6 +17056,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No region": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "No registered user was found with this email.": [
     "gravewright/table/tool_messages.json"
@@ -16840,6 +17145,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "No sheet": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "No sheet problems found.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -16871,6 +17179,9 @@
   "No system selected": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No table": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "No tables available": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -17052,6 +17363,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
+  ],
+  "Nothing here.": [
+    "gravewright/trade/static/gravewright_trade/looter.js"
   ],
   "Nothing is available to add.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -17483,6 +17797,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Only items can be sold.": [
+    "gravewright/trade/services.py"
+  ],
   "Only levers can have a blueprint.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -17502,6 +17819,9 @@
   ],
   "Only the GM can change death markers.": [
     "gravewright/tokens/death_markers.py"
+  ],
+  "Only the GM can change merchants and chests.": [
+    "gravewright/trade/services.py"
   ],
   "Only the GM can change the combat.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -17624,6 +17944,9 @@
   "Only the GM can present a journal.": [
     "gravewright/journals/presentations.py"
   ],
+  "Only the GM can read what the party met.": [
+    "gravewright/maps/services.py"
+  ],
   "Only the GM can remove chat messages.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
@@ -17703,6 +18026,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "scripts/reviewed.json"
+  ],
+  "Only who drew this route can withdraw it.": [
+    "gravewright/maps/travel.py"
+  ],
+  "Only world maps can use hexagons.": [
+    "gravewright/maps/dungeons/recipe.py"
   ],
   "Only you and the GM see the result": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -17817,6 +18146,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
   ],
+  "Open chest": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "Open document": [
     "gravewright/journals/static/gravewright_journals/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -17855,6 +18187,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/resource-links.js"
+  ],
+  "Open map: {name}": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/workspace.js"
   ],
   "Open mind map": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -17915,6 +18250,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "Open to players": [
+    "gravewright/trade/static/gravewright_trade/map-pins.js",
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
   ],
   "Open {name}": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -18511,10 +18850,19 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Party token": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Pass": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Pass day": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Pass turn": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Passages": [
     "gravewright/modules/locale_overrides/es.json",
@@ -19172,6 +19520,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Place on map": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "Place particles": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -19347,6 +19698,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Players can navigate to this map": [
+    "gravewright/maps/jinja2/gravewright_maps/forms.html",
+    "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
+  ],
   "Players can view an allowed scene while it is active and visible to players.": [
     "gravewright/table/static/gravewright_table/permissions.js"
   ],
@@ -19354,6 +19709,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Players explore as they move": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Players may lock or unlock": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -19431,6 +19789,13 @@
   ],
   "Plus": [
     "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Point of interest not found.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
+  "Points of interest": [
+    "gravewright/maps/jinja2/gravewright_maps/hexcrawl.html",
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Poison": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
@@ -19829,6 +20194,10 @@
   "Previous version restored": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
   ],
+  "Price": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js",
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
   "Print the address without opening a browser.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -19975,6 +20344,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Propose route": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Props and furniture": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -20053,6 +20425,9 @@
     "gravewright/maps/static/gravewright_maps/sources/sources.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Purchase": [
+    "gravewright/chat/jinja2/gravewright_chat/message.html"
   ],
   "Purple": [
     "gravewright/table/tool_messages.json"
@@ -20642,6 +21017,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Refuse": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Refused before any graph ran.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -20671,6 +21049,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Region not found.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
   "Region occupancy": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -20680,6 +21061,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Regions": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Regions do not have state images.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -20788,6 +21172,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Remove cells": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Remove character": [
     "gravewright/actors/static/gravewright_actors/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -20841,6 +21228,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Remove from log": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Remove from map": [
+    "gravewright/trade/static/gravewright_trade/map-pins.js"
   ],
   "Remove from scene": [
     "gravewright/maps/frontend/features/images/ui/ImageWorkspace.native.js",
@@ -20962,6 +21355,9 @@
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Remove the link": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Remove this add-on and delete its files from data/? This cannot be undone.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -21265,6 +21661,9 @@
     "gravewright/maps/static/gravewright_maps/builder/native-controls.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Rest": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Restart": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
@@ -21612,6 +22011,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/realtime.js"
   ],
+  "Roll encounter": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Roll for NPCs": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/combat-panel.js",
@@ -21686,6 +22088,9 @@
     "gravewright/table/tool_messages.json",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
+  ],
+  "Roll table not found.": [
+    "gravewright/maps/encounters.py"
   ],
   "Roll the missing ones": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -21899,6 +22304,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
   ],
+  "Route": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Route avoids walls": [
     "gravewright/tokens/static/gravewright_tokens/workspace.js"
   ],
@@ -22091,6 +22499,9 @@
   ],
   "Safety point": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Sale": [
+    "gravewright/chat/jinja2/gravewright_chat/message.html"
   ],
   "Salvando banco e arquivos": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -22729,6 +23140,9 @@
     "gravewright/table/static/gravewright_table/directories.js",
     "gravewright/table/tool_messages.json"
   ],
+  "Search items and compendiums": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "Search journals": [
     "gravewright/journals/jinja2/gravewright_journals/workspace.html",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -23092,6 +23506,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/maps/static/gravewright_maps/builder/blueprint-templates.js"
   ],
+  "Sell": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
   "Sem pasta": [
     "gravewright/table/static/gravewright_table/directories.js"
   ],
@@ -23138,6 +23555,9 @@
   "Send to game layer": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Separate from the larger map": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Sequence": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -23475,6 +23895,9 @@
   "Sharing, providers and sale of data": [
     "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
   ],
+  "Sheet": [
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
+  ],
   "Sheet diagnostics": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -23655,6 +24078,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Show map contents": [
+    "gravewright/maps/jinja2/gravewright_maps/hexcrawl.html"
+  ],
   "Show message": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -23665,6 +24091,9 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Show name to players": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
   ],
   "Show objects": [
     "gravewright/modules/locale_overrides/es.json",
@@ -23775,6 +24204,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Sight range in cells": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
+  "Sighted": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Sign in": [
     "gravewright/table/tool_messages.json"
   ],
@@ -23869,6 +24304,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Size (cells)": [
+    "gravewright/trade/static/gravewright_trade/map-pins.js"
   ],
   "Size variation (%)": [
     "gravewright/maps/static/gravewright_maps/builder/productivity.js",
@@ -24033,6 +24471,12 @@
     "gravewright/maps/static/gravewright_maps/sources/sources.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Sold out": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
+  "Sold {0} × {1} for {2}.": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
   ],
   "Solid floor": [
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
@@ -24240,6 +24684,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Split among {0}: {1} each.": [
+    "gravewright/trade/static/gravewright_trade/looter.js"
+  ],
   "Split here": [
     "gravewright/maps/static/gravewright_maps/layers.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -24247,6 +24694,9 @@
   "Split your notes into parts that are quick to consult during play.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Split: {0} × {1}": [
+    "gravewright/trade/static/gravewright_trade/looter.js"
   ],
   "Spores": [
     "gravewright/maps/frontend/features/scene-layers/lib/shader-presets.js",
@@ -24458,6 +24908,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Stop at encounters": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Stop composition": [
     "gravewright/modules/locale_overrides/es.json",
@@ -24839,6 +25292,9 @@
   "Tags": [
     "gravewright/table/tool_messages.json"
   ],
+  "Take": [
+    "gravewright/trade/static/gravewright_trade/looter.js"
+  ],
   "Take a seat at the table and await the first contract.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/inside_messages.json"
@@ -24995,6 +25451,12 @@
   "Terrain": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Terrain not found.": [
+    "gravewright/maps/travel.py"
+  ],
+  "Terrain type": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Test": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -25683,10 +26145,17 @@
   "The measurement changed. Refresh before editing.": [
     "gravewright/maps/markers.py"
   ],
+  "The merchant does not have enough money.": [
+    "gravewright/trade/services.py",
+    "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
   "The module pack returned invalid asset metadata.": [
     "gravewright/maps/static/gravewright_maps/builder/module-assets.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The money in this sheet is not a number.": [
+    "gravewright/trade/sheets.py"
   ],
   "The most cells on each side of a Map Builder project.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -25778,6 +26247,15 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "The party does not fit in this cell.": [
+    "gravewright/maps/travel.py"
+  ],
+  "The party is not on this map.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "The party moved. Draw the route again.": [
+    "gravewright/maps/travel.py"
+  ],
   "The pasted code does not contain void main(). Copy the complete shader, including its main function.": [
     "gravewright/maps/frontend/features/effects/model/shader-source.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/shader-source.js",
@@ -25788,6 +26266,9 @@
   ],
   "The presentation expired or is unavailable.": [
     "scripts/reviewed.json"
+  ],
+  "The price changed.": [
+    "gravewright/trade/services.py"
   ],
   "The privacy policy has not been configured by the administrator.": [
     "gravewright/table/tool_messages.json"
@@ -26009,6 +26490,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The shares changed.": [
+    "gravewright/trade/services.py"
+  ],
   "The shot allocation contains an invalid target or does not match the selected rate of fire.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -26054,6 +26538,9 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-templates.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "The terrain is still loading.": [
+    "gravewright/maps/static/gravewright_maps/builder/floor-painter.js"
   ],
   "The theme was applied, but this browser could not save your choice.": [
     "gravewright/web/jinja2/gravewright_web/inside/theme.html"
@@ -26116,6 +26603,9 @@
   "There are not enough cards in this deck.": [
     "gravewright/cards/services.py"
   ],
+  "There are not enough left.": [
+    "gravewright/trade/services.py"
+  ],
   "There is already a door in this part of the wall.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -26127,6 +26617,18 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "There is no way to this cell.": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "There is not enough money left.": [
+    "gravewright/trade/services.py"
+  ],
+  "There is not enough money to split.": [
+    "gravewright/trade/services.py"
+  ],
+  "There is room for at most {limit} items.": [
+    "gravewright/trade/services.py"
   ],
   "These pages await your tale.": [
     "gravewright/journals/jinja2/gravewright_journals/workspace.html"
@@ -26230,6 +26732,9 @@
   "This add-on does not declare the settings capability.": [
     "gravewright/table/tool_messages.json"
   ],
+  "This amount cannot be paid exactly with the coins of this sheet.": [
+    "gravewright/trade/sheets.py"
+  ],
   "This asset is already used by another brush. Upload a separate copy to use a different type.": [
     "gravewright/maps/static/gravewright_maps/builder/workspace-import.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
@@ -26263,6 +26768,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "This cell changed. Reopen it and try again.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
   "This change cannot be undone.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -26284,6 +26792,12 @@
   ],
   "This character cannot be selected.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "This character cannot trade.": [
+    "gravewright/trade/services.py"
+  ],
+  "This character does not have enough money.": [
+    "gravewright/trade/sheets.py"
   ],
   "This checklist tracks table setup without blocking your work. Progress updates automatically.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26499,6 +27013,19 @@
   "This invitation has already been answered.": [
     "gravewright/table/tool_messages.json"
   ],
+  "This item does not fit this sheet.": [
+    "gravewright/trade/services.py",
+    "gravewright/trade/sheets.py"
+  ],
+  "This item has no price.": [
+    "gravewright/trade/services.py"
+  ],
+  "This item is no longer here.": [
+    "gravewright/trade/services.py"
+  ],
+  "This item is no longer in the sheet.": [
+    "gravewright/trade/services.py"
+  ],
   "This journal already has 64 pages.": [
     "gravewright/journals/services.py"
   ],
@@ -26513,6 +27040,9 @@
     "gravewright/journals/static/gravewright_journals/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This map does not use travel.": [
+    "gravewright/maps/travel.py"
   ],
   "This map exceeds the Pillow pixel limit of 64 million pixels. Install libvips (the vips extra) to prepare larger maps.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26549,6 +27079,12 @@
   ],
   "This marker changed. Reopen it and try again.": [
     "gravewright/maps/journal_pins.py"
+  ],
+  "This merchant does not buy items.": [
+    "gravewright/trade/services.py"
+  ],
+  "This merchant or chest changed. Reopen it and try again.": [
+    "gravewright/trade/pins.py"
   ],
   "This mind map changed. Your draft is preserved. Close and reopen to review the saved version.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26638,6 +27174,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "This place has no encounter table.": [
+    "gravewright/maps/encounters.py"
+  ],
   "This preference applies to your account throughout the VTT.": [
     "scripts/reviewed.json"
   ],
@@ -26660,6 +27199,9 @@
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This region changed. Reopen it and try again.": [
+    "gravewright/maps/hexcrawl.py"
   ],
   "This release is no longer in the catalog. Refresh to see available releases.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26686,6 +27228,9 @@
   ],
   "This role cannot be changed.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "This route crosses terrain that cannot be crossed.": [
+    "gravewright/maps/travel.py"
   ],
   "This ruleset is not compatible with this Gravewright version.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26731,6 +27276,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "This sheet already has drops.": [
+    "gravewright/trade/services.py"
+  ],
   "This sheet was changed in another window.": [
     "gravewright/actors/services.py"
   ],
@@ -26757,6 +27305,12 @@
   "This step can take a few minutes. Keep the Runner open; checking the connection does not start another update.": [
     "gravewright/web/static/gravewright_web/inside/update-progress.js"
   ],
+  "This stretch has too many notes.": [
+    "gravewright/maps/travel.py"
+  ],
+  "This stretch is no longer in the log.": [
+    "gravewright/maps/travel.py"
+  ],
   "This stroke is too long. Paint shorter strokes.": [
     "gravewright/maps/static/gravewright_maps/wall-training.js",
     "gravewright/maps/wall_training_messages.json",
@@ -26766,6 +27320,9 @@
   "This system does not roll initiative.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "This system does not trade with its sheets.": [
+    "gravewright/trade/services.py"
   ],
   "This system is not active in the campaign.": [
     "gravewright/tokens/death_markers.py"
@@ -26828,6 +27385,9 @@
   "This will be the first account in the system and will receive the OWNER title.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "This would leave the region “{name}” without cells.": [
+    "gravewright/maps/hexcrawl.py"
   ],
   "This zone changed. Refresh before editing.": [
     "gravewright/maps/zones.py"
@@ -27151,6 +27711,12 @@
     "gravewright/journals/types.py",
     "gravewright/realtime/consumers.py"
   ],
+  "Took {0} × {1}.": [
+    "gravewright/trade/static/gravewright_trade/looter.js"
+  ],
+  "Took {0}.": [
+    "gravewright/trade/static/gravewright_trade/looter.js"
+  ],
   "Tool control location": [
     "gravewright/maps/static/gravewright_maps/builder/tool-options.js"
   ],
@@ -27357,10 +27923,34 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Travel": [
+    "gravewright/maps/jinja2/gravewright_maps/hexcrawl.html",
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Travel cost": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js",
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Travel log": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Travel on this map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Travel one turn": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Travel to the end": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Tray mode": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Treasure": [
+    "gravewright/table/jinja2/gravewright_table/dock.html",
+    "gravewright/trade/static/gravewright_trade/stocks.js"
   ],
   "Treasury": [
     "gravewright/modules/locale_overrides/es.json",
@@ -27500,6 +28090,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/tokens/static/gravewright_tokens/quick-controls.js"
   ],
+  "Turns per day": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
+  "Turns: {count}": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
+  ],
   "Twice as many traps.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27604,6 +28200,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "UVTT does not include tokens, regions, cards, markers, merchants or journal permissions.": [
+    "gravewright/maps/universal_vtt.py"
+  ],
   "UVTT does not preserve locks, secret doors, height or separate barrier channels.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -27623,6 +28222,9 @@
   "UVTT light ranges above 200 cells are clamped.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "UVTT only describes square grids; the hexagonal grid is not included.": [
+    "gravewright/maps/universal_vtt.py"
   ],
   "UVTT portals are imported as doors; window behavior may need adjustment.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -27761,6 +28363,12 @@
   ],
   "Unexpected token at position {position}": [
     "gravewright/dice/grammar/parser.py"
+  ],
+  "Unexplored": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
+  "Unexplored cells": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Ungroup chapter": [
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -28347,6 +28955,9 @@
     "gravewright/maps/services.py",
     "gravewright/maps/element_names.py"
   ],
+  "Use a name with at most 120 characters.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
   "Use a new request identifier for a different operation.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -28430,6 +29041,37 @@
   "Use at most 80 characters.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Use at most {limit} cells with notes.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
+  "Use at most {limit} cells.": [
+    "gravewright/maps/exploration.py",
+    "gravewright/maps/hexcrawl.py",
+    "gravewright/pdf_system/calculated_fields.py",
+    "gravewright/pdf_system/field_actions.py",
+    "gravewright/pdf_system/frontend/controller.js",
+    "gravewright/pdf_system/frontend/layout-history.js",
+    "gravewright/pdf_system/manual_fields.py",
+    "gravewright/pdf_system/static/gravewright_pdf_system/controller.js",
+    "gravewright/pdf_system/templates.py"
+  ],
+  "Use at most {limit} characters in the notes.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
+  "Use at most {limit} points of interest.": [
+    "gravewright/maps/hexcrawl.py"
+  ],
+  "Use at most {limit} regions.": [
+    "gravewright/maps/exploration.py",
+    "gravewright/maps/hexcrawl.py",
+    "gravewright/pdf_system/calculated_fields.py",
+    "gravewright/pdf_system/field_actions.py",
+    "gravewright/pdf_system/frontend/controller.js",
+    "gravewright/pdf_system/frontend/layout-history.js",
+    "gravewright/pdf_system/manual_fields.py",
+    "gravewright/pdf_system/static/gravewright_pdf_system/controller.js",
+    "gravewright/pdf_system/templates.py"
   ],
   "Use between 1 and 32 map layers.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -28746,6 +29388,11 @@
     "gravewright/modules/lifecycle.py",
     "gravewright/maps/dungeons/recipe.py"
   ],
+  "Vertical hexagons": [
+    "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/jinja2/gravewright_maps/forms.html",
+    "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
+  ],
   "Vestry": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -28877,6 +29524,10 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Visible while closed": [
+    "gravewright/trade/static/gravewright_trade/map-pins.js",
+    "gravewright/trade/static/gravewright_trade/stock-window.js"
   ],
   "Vision": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -29265,6 +29916,9 @@
   "Who can view and edit": [
     "gravewright/table/tool_messages.json"
   ],
+  "Whole map": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
   "Whole mind map": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -29354,6 +30008,9 @@
   "With replacement": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Withdraw": [
+    "gravewright/maps/static/gravewright_maps/hexcrawl/travel.js"
   ],
   "Without an input, compares the current state.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -30206,6 +30863,9 @@
   ],
   "ownership-dialog journal-presentation-modal": [
     "gravewright/journals/static/gravewright_journals/presentation.js"
+  ],
+  "pack of {0}": [
+    "gravewright/trade/static/gravewright_trade/trader.js"
   ],
   "participants ready": [
     "gravewright/modules/locale_overrides/pt-BR.json",
