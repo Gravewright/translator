@@ -1,5 +1,18 @@
 # Histórico
 
+## 0.2.1 — 2027-01-01
+
+- 6.789 entradas por idioma, com 142 mensagens novas para andares, aberturas,
+  escadas automáticas, alinhamento, transferências, conversão e validações.
+- Estados da API atual de módulos, falhas ao iniciar e remoção de dados traduzidos.
+- Revisões de espanhol da versão 0.2.0 preservadas; ajuste gramatical em uma mensagem
+  de carregamento de cena em português.
+- Entrada e exemplos atualizados para `setup(api)`, `api.t` e `api.i18n`; sem
+  registro de superfícies ou contextos da API anterior.
+- As novas ferramentas pertencem ao VTT 0.6.1. O Translator fornece idiomas e não
+  instala essas ferramentas nem atualiza o host.
+
+
 ## 0.2.0
 
 - 201 novas entradas por idioma, totalizando 6.647.

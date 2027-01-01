@@ -335,6 +335,10 @@
     "Um mapa procedural não pode ter mais objetos que um projeto.",
     "Un mapa procedural no puede tener más objetos que un proyecto."
   ],
+  "A projected presentation needs an overlay layer.": [
+    "Uma apresentação projetada exige uma camada de sobreposição.",
+    "Una presentación proyectada necesita una capa de superposición."
+  ],
   "A quest cannot require itself.": [
     "Uma missão não pode depender de si mesma.",
     "Una misión no puede depender de sí misma."
@@ -879,6 +883,10 @@
     "Adicionar campo",
     "Añadir campo"
   ],
+  "Add floor": [
+    "Adicionar andar",
+    "Añadir piso"
+  ],
   "Add folder to scene": [
     "Adicionar pasta à cena",
     "Añadir carpeta a la escena"
@@ -926,6 +934,10 @@
   "Add one d{faces}": [
     "Adicionar um d{faces}",
     "Añadir un d{faces}"
+  ],
+  "Add opening": [
+    "Adicionar abertura",
+    "Añadir abertura"
   ],
   "Add point of interest": [
     "Adicionar ponto de interesse",
@@ -998,6 +1010,10 @@
   "Add track": [
     "Adicionar faixa",
     "Añadir pista"
+  ],
+  "Add vertex": [
+    "Adicionar vértice",
+    "Añadir vértice"
   ],
   "Add wall node": [
     "Adicionar nó à parede",
@@ -1166,6 +1182,14 @@
   "Alignment": [
     "Alinhamento",
     "Alineación"
+  ],
+  "Alignment X (base map px)": [
+    "Alinhamento X (px do mapa base)",
+    "Alineación X (px del mapa base)"
+  ],
+  "Alignment Y (base map px)": [
+    "Alinhamento Y (px do mapa base)",
+    "Alineación Y (px del mapa base)"
   ],
   "All": [
     "Todos",
@@ -1751,6 +1775,10 @@
     "Árido",
     "Árido"
   ],
+  "Arrival region": [
+    "Região de chegada",
+    "Región de llegada"
+  ],
   "Arrow": [
     "Seta",
     "Flecha"
@@ -1975,6 +2003,10 @@
     "Tamanho automático",
     "Tamaño automático"
   ],
+  "Automatic stairs": [
+    "Escadas automáticas",
+    "Escaleras automáticas"
+  ],
   "Automatic terrain": [
     "Terreno automático",
     "Terreno automático"
@@ -1982,6 +2014,10 @@
   "Automatic uses libvips when installed and Pillow otherwise.": [
     "Automático usa a libvips quando instalada e o Pillow nos demais casos.",
     "Automático usa libvips si está instalada y Pillow en otro caso."
+  ],
+  "Automatic wall detection is available on the base level only.": [
+    "A detecção automática de paredes está disponível somente no andar base.",
+    "La detección automática de paredes solo está disponible en el piso base."
   ],
   "Automation": [
     "Automação",
@@ -2211,6 +2247,14 @@
     "Somente piso básico",
     "Solo suelo básico"
   ],
+  "Base level": [
+    "Andar base",
+    "Nivel base"
+  ],
+  "Base map": [
+    "Mapa base",
+    "Mapa base"
+  ],
   "Basic": [
     "Básico",
     "Básico"
@@ -2222,6 +2266,10 @@
   "Beaches": [
     "Praias",
     "Playas"
+  ],
+  "Before area enter": [
+    "Antes de entrar na área",
+    "Antes de entrar en el área"
   ],
   "Before opening a table, activate the module on it: click Manage table, then Packages, and choose Activate.": [
     "Antes de abrir a mesa, ative o módulo nela: clique em Gerenciar mesa, depois em Pacotes e selecione Ativar.",
@@ -2371,6 +2419,14 @@
     "Limite de nós do Blueprint atingido.",
     "Se alcanzó el límite de nodos del Blueprint."
   ],
+  "Blueprint subgraph expansion limit reached.": [
+    "Limite de expansão de subgrafos de blueprint atingido.",
+    "Se alcanzó el límite de expansión de subgrafos de blueprint."
+  ],
+  "Blueprint subgraphs cannot contain a cycle.": [
+    "Subgrafos de blueprint não podem conter ciclos.",
+    "Los subgrafos de blueprint no pueden contener ciclos."
+  ],
   "Blueprint template library limit reached.": [
     "Limite da biblioteca de modelos de Blueprint atingido.",
     "Se alcanzó el límite de la biblioteca de plantillas de Blueprint."
@@ -2411,9 +2467,17 @@
     "BookOpenText",
     "BookOpenText"
   ],
+  "Both directions": [
+    "Nos dois sentidos",
+    "En ambos sentidos"
+  ],
   "Bought {0} × {1} for {2}.": [
     "Comprou {0} × {1} por {2}.",
     "Compraste {0} × {1} por {2}."
+  ],
+  "Boundary": [
+    "Contorno",
+    "Contorno"
   ],
   "Branch {0}": [
     "Caminho {0}",
@@ -2955,6 +3019,10 @@
     "Cavernas",
     "Cavernas"
   ],
+  "Ceiling": [
+    "Teto",
+    "Techo"
+  ],
   "Cell": [
     "Célula",
     "Celda"
@@ -3438,6 +3506,14 @@
   "Choose a decorative object without torch components.": [
     "Escolha um objeto decorativo sem componentes de tocha.",
     "Elige un objeto decorativo sin componentes de antorcha."
+  ],
+  "Choose a destination floor in this building.": [
+    "Escolha um andar de destino neste edifício.",
+    "Elige un piso de destino en este edificio."
+  ],
+  "Choose a destination presence region on that floor.": [
+    "Escolha uma região de presença de destino nesse andar.",
+    "Elige una región de presencia de destino en ese piso."
   ],
   "Choose a document": [
     "Escolha um documento",
@@ -4895,6 +4971,10 @@
     "Configure primeiro uma fórmula de iniciativa.",
     "Configura primero una fórmula de iniciativa."
   ],
+  "Configure as floor": [
+    "Configurar como andar",
+    "Configurar como piso"
+  ],
   "Configure door": [
     "Configurar porta",
     "Configurar puerta"
@@ -5071,6 +5151,10 @@
     "Conteúdo",
     "Contenido"
   ],
+  "Content drawn by": [
+    "Conteúdo exibido por",
+    "Contenido mostrado por"
+  ],
   "Content entry not found.": [
     "Entrada de conteúdo não encontrada.",
     "No se encontró la entrada de contenido."
@@ -5166,6 +5250,14 @@
   "Controls resolution, effects, animation rate, and memory use on this device.": [
     "Controla a resolução, os efeitos, a taxa de animação e o uso da memória nesse dispositivo.",
     "Controla la resolución, los efectos, la velocidad de animación y el uso de memoria en este dispositivo."
+  ],
+  "Convert": [
+    "Converter",
+    "Convertir"
+  ],
+  "Convert existing levels to maps": [
+    "Converter andares existentes em mapas",
+    "Convertir niveles existentes en mapas"
   ],
   "Cookies and browser storage": [
     "Cookies e armazenamento no navegador",
@@ -5460,7 +5552,7 @@
     "No se pudo cargar la red de la escena."
   ],
   "Could not load scene.": [
-    "Não foi possível carregar cena.",
+    "Não foi possível carregar a cena.",
     "No se pudo cargar la escena."
   ],
   "Could not load templates.": [
@@ -5566,6 +5658,10 @@
   "Could not read the settings file {path}: {error}": [
     "Não foi possível ler o arquivo de configurações {path}: {error}",
     "No se pudo leer el archivo de configuración {path}: {error}"
+  ],
+  "Could not read the table modules.": [
+    "Não foi possível carregar os módulos da mesa.",
+    "No se pudieron cargar los módulos de la mesa."
   ],
   "Could not remove the image.": [
     "Não foi possível remover a imagem.",
@@ -5682,6 +5778,10 @@
   "Could not start {command}: {error}.": [
     "Não foi possível iniciar {command}: {error}.",
     "No se pudo iniciar {command}: {error}."
+  ],
+  "Could not start.": [
+    "Não foi possível iniciar.",
+    "No se pudo iniciar."
   ],
   "Could not update playback.": [
     "Não foi possível atualizar a reprodução.",
@@ -5887,6 +5987,10 @@
     "Criar e iniciar",
     "Crear e iniciar"
   ],
+  "Create another level first.": [
+    "Crie outro andar primeiro.",
+    "Crea otro nivel primero."
+  ],
   "Create block": [
     "Criar bloco",
     "Crear bloque"
@@ -5923,6 +6027,14 @@
     "Criar diário",
     "Crear un diario"
   ],
+  "Create floor map": [
+    "Criar mapa de andar",
+    "Crear mapa de piso"
+  ],
+  "Create floor surface": [
+    "Criar superfície de piso",
+    "Crear superficie de piso"
+  ],
   "Create folder": [
     "Criar pasta",
     "Crear carpeta"
@@ -5938,6 +6050,10 @@
   "Create journal": [
     "Criar diário",
     "Crear diario"
+  ],
+  "Create level": [
+    "Criar andar",
+    "Crear nivel"
   ],
   "Create map": [
     "Criar mapa",
@@ -5982,6 +6098,10 @@
   "Create snapshot": [
     "Criar ponto de restauração",
     "Crear instantánea"
+  ],
+  "Create stairs": [
+    "Criar escada",
+    "Crear escalera"
   ],
   "Create streamer link": [
     "Criar link para transmissão",
@@ -6575,6 +6695,10 @@
     "Excluir mapa mental",
     "Eliminar mapa mental"
   ],
+  "Delete module data": [
+    "Excluir dados do módulo",
+    "Eliminar datos del módulo"
+  ],
   "Delete node": [
     "Excluir nó",
     "Eliminar nodo"
@@ -6731,6 +6855,10 @@
     "Densidade",
     "Densidad"
   ],
+  "Departure region": [
+    "Região de partida",
+    "Región de partida"
+  ],
   "Describe actual practices and the laws applicable to your operation. This form does not certify legal compliance.": [
     "Descreva as práticas reais e as leis aplicáveis à sua operação. Este formulário não certifica conformidade legal.",
     "Describe las prácticas reales y las leyes aplicables a tu operación. Este formulario no certifica el cumplimiento legal."
@@ -6782,6 +6910,14 @@
   "Destination folder": [
     "Pasta de destino",
     "Carpeta de destino"
+  ],
+  "Destination level": [
+    "Andar de destino",
+    "Nivel de destino"
+  ],
+  "Destination map": [
+    "Mapa de destino",
+    "Mapa de destino"
   ],
   "Destination must be reachable": [
     "O destino deve ser acessível",
@@ -7082,6 +7218,10 @@
   "Django apps are activated for the installation.": [
     "Apps Django são ativados para a instalação inteira.",
     "Las apps Django se activan para toda la instalación."
+  ],
+  "Django modules are not accepted.": [
+    "Módulos Django não são aceitos.",
+    "No se admiten módulos Django."
   ],
   "Django · Server": [
     "Django · Servidor",
@@ -7539,6 +7679,10 @@
     "Duplicar na camada ativa",
     "Duplicar en la capa activa"
   ],
+  "Duplicate presentation sound.": [
+    "Som da apresentação duplicado.",
+    "Sonido de presentación duplicado."
+  ],
   "Duration": [
     "Duração",
     "Duración"
@@ -7594,6 +7738,10 @@
   "Each die equal to or above the difficulty counts as a success.": [
     "Cada dado igual ou acima da dificuldade conta como um sucesso.",
     "Cada muerte igual o superior a la dificultad cuenta como un éxito."
+  ],
+  "Each existing level becomes a map inside this scene. Objects, tokens, cards and environment settings are preserved. The old level entries are removed.": [
+    "Cada andar existente se torna um mapa dentro desta cena. Objetos, tokens, cartas e configurações de ambiente são preservados. Os registros antigos dos andares são removidos.",
+    "Cada nivel existente se convierte en un mapa dentro de esta escena. Se conservan los objetos, las fichas, las cartas y los ajustes del entorno. Se eliminan los registros antiguos de los niveles."
   ],
   "Each generation creates a new private scene. Your project stays editable.": [
     "Cada geração cria uma nova cena reservada ao mestre. O projeto continua editável.",
@@ -7679,9 +7827,17 @@
     "Editar evento",
     "Editar evento"
   ],
+  "Edit floor surface": [
+    "Editar superfície de piso",
+    "Editar superficie de piso"
+  ],
   "Edit folder": [
     "Editar pasta",
     "Editar carpeta"
+  ],
+  "Edit level": [
+    "Editar andar",
+    "Editar nivel"
   ],
   "Edit map with Map Builder": [
     "Editar mapa com map builder",
@@ -7714,6 +7870,10 @@
   "Edit source": [
     "Editar fonte",
     "Editar fuente"
+  ],
+  "Edit stairs region": [
+    "Editar região da escada",
+    "Editar región de la escalera"
   ],
   "Edit table": [
     "Editar mesa",
@@ -8327,6 +8487,10 @@
     "Exclusão",
     "Exclusión"
   ],
+  "Existing map": [
+    "Mapa existente",
+    "Mapa existente"
+  ],
   "Expand tools": [
     "Expandir ferramentas",
     "Expandir herramientas"
@@ -8811,6 +8975,10 @@
     "Pincel de chão (F)",
     "Pincel de suelo (F)"
   ],
+  "Floor height ranges cannot overlap.": [
+    "Os intervalos de altura dos andares não podem se sobrepor.",
+    "Los intervalos de altura de los pisos no pueden superponerse."
+  ],
   "Floor layer": [
     "Camada de chão",
     "Capa de suelo"
@@ -8819,13 +8987,33 @@
     "Material do chão",
     "Material del suelo"
   ],
+  "Floor openings": [
+    "Aberturas entre andares",
+    "Aberturas entre pisos"
+  ],
   "Floor rotation must use quarter turns.": [
     "A rotação do chão deve usar giros de 90 graus.",
     "La rotación del suelo debe usar giros de 90 grados."
   ],
+  "Floor settings": [
+    "Configurações do andar",
+    "Configuración del piso"
+  ],
+  "Floor surface": [
+    "Superfície de piso",
+    "Superficie de piso"
+  ],
+  "Floor {bottom}–{top}": [
+    "Andar {bottom}–{top}",
+    "Piso {bottom}–{top}"
+  ],
   "Floors": [
     "Pisos",
     "Suelos"
+  ],
+  "Floors must belong directly to a base map.": [
+    "Os andares devem pertencer diretamente a um mapa base.",
+    "Los pisos deben pertenecer directamente a un mapa base."
   ],
   "Floors, walls, doors and objects per project": [
     "Pisos, paredes, portas e objetos por projeto",
@@ -8918,6 +9106,10 @@
   "Folders cannot contain themselves.": [
     "Uma pasta não pode conter a si mesma.",
     "Una carpeta no puede contenerse a sí misma."
+  ],
+  "Follow the controlling player": [
+    "Levar o jogador que controla o token",
+    "Llevar al jugador que controla la ficha"
   ],
   "Font": [
     "Fonte",
@@ -9446,6 +9638,14 @@
   "Grid": [
     "Grade",
     "Cuadrícula"
+  ],
+  "Grid X": [
+    "X da grade",
+    "X de la cuadrícula"
+  ],
+  "Grid Y": [
+    "Y da grade",
+    "Y de la cuadrícula"
   ],
   "Grid and scale": [
     "Grade e escala",
@@ -10723,6 +10923,10 @@
     "Estado de blueprint inválido.",
     "Estado de blueprint no válido."
   ],
+  "Invalid blueprint subgraph.": [
+    "Subgrafo de blueprint inválido.",
+    "Subgrafo de blueprint no válido."
+  ],
   "Invalid blueprint switch case.": [
     "Caso de escolha de caminho do Blueprint inválido.",
     "Caso de selección de ruta del Blueprint no válido."
@@ -10814,6 +11018,10 @@
   "Invalid blueprint visibility.": [
     "Visibilidade do Blueprint inválida.",
     "Visibilidad del Blueprint no válida."
+  ],
+  "Invalid boolean value.": [
+    "Valor booleano inválido.",
+    "Valor booleano no válido."
   ],
   "Invalid calculated PDF field.": [
     "Campo calculado do PDF inválido.",
@@ -10951,9 +11159,17 @@
     "Pintura de chão inválida.",
     "Pintura de suelo no válida."
   ],
+  "Invalid floor placement.": [
+    "Posicionamento de andar inválido.",
+    "Posición de piso no válida."
+  ],
   "Invalid floor shape.": [
     "Forma de chão inválida.",
     "Forma de suelo no válida."
+  ],
+  "Invalid floor transition.": [
+    "Transição entre andares inválida.",
+    "Transición entre pisos no válida."
   ],
   "Invalid folder nesting.": [
     "Esta pasta não pode ficar dentro da outra.",
@@ -11123,6 +11339,14 @@
     "Região de presença inválida.",
     "Región de presencia no válida."
   ],
+  "Invalid presentation clock sample.": [
+    "Amostra de relógio da apresentação inválida.",
+    "Muestra de reloj de la presentación no válida."
+  ],
+  "Invalid presentation coverage.": [
+    "Cobertura da apresentação inválida.",
+    "Cobertura de presentación no válida."
+  ],
   "Invalid progress clock action.": [
     "Ação de relógio de progresso inválida.",
     "Acción de reloj de progreso no válida."
@@ -11155,6 +11379,18 @@
     "Filtros de região inválidos.",
     "Filtros de región no válidos."
   ],
+  "Invalid renderer mask or filter.": [
+    "Máscara ou filtro do renderer inválido.",
+    "Máscara o filtro del renderer no válido."
+  ],
+  "Invalid renderer media source.": [
+    "Fonte de mídia do renderer inválida.",
+    "Fuente multimedia del renderer no válida."
+  ],
+  "Invalid renderer timeline.": [
+    "Timeline do renderer inválida.",
+    "Timeline del renderer no válida."
+  ],
   "Invalid resource reference.": [
     "Referência de recurso inválida.",
     "Referencia de recurso no válida."
@@ -11171,9 +11407,17 @@
     "Ativação de cena inválida.",
     "Activación de escena no válida."
   ],
+  "Invalid scene command.": [
+    "Comando de cena inválido.",
+    "Comando de escena no válido."
+  ],
   "Invalid scene control command.": [
     "Comando de controle da cena inválido.",
     "Comando de control de escena no válido."
+  ],
+  "Invalid scene coordinate or value.": [
+    "Coordenada ou valor da cena inválido.",
+    "Coordenada o valor de la escena no válido."
   ],
   "Invalid scene dimensions.": [
     "Dimensões da cena inválidas.",
@@ -11182,6 +11426,10 @@
   "Invalid scene network command.": [
     "Comando da rede da cena inválido.",
     "Comando de la red de la escena no válido."
+  ],
+  "Invalid scene option.": [
+    "Opção da cena inválida.",
+    "Opción de la escena no válida."
   ],
   "Invalid settings.": [
     "Configurações inválidas.",
@@ -11235,6 +11483,10 @@
     "Barra do token inválida.",
     "Barra del token no válida."
   ],
+  "Invalid token command.": [
+    "Comando de token inválido.",
+    "Comando de ficha no válido."
+  ],
   "Invalid token mapping.": [
     "Mapeamento do token inválido.",
     "Mapeo del token no válido."
@@ -11242,6 +11494,10 @@
   "Invalid token name.": [
     "Nome do token inválido.",
     "Nombre del token no válido."
+  ],
+  "Invalid token selection.": [
+    "Seleção de tokens inválida.",
+    "Selección de fichas no válida."
   ],
   "Invalid token size.": [
     "Tamanho do token inválido.",
@@ -11583,6 +11839,10 @@
     "Mantenha as dimensões e o tamanho da célula ao atualizar uma cena com conteúdo inserido manualmente.",
     "Mantén las dimensiones y el tamaño de celda al actualizar una escena con contenido colocado manualmente."
   ],
+  "Keep this map and its contents as an ordinary submap?": [
+    "Manter este mapa e seu conteúdo como um submapa comum?",
+    "¿Mantener este mapa y su contenido como un submapa normal?"
+  ],
   "Keep this window open. Press Ctrl+C to stop the Runner.": [
     "Mantenha esta janela aberta. Pressione Ctrl+C para encerrar o Runner.",
     "Mantén esta ventana abierta. Pulsa Ctrl+C para detener Runner."
@@ -11622,6 +11882,10 @@
   "Land": [
     "Terra",
     "Tierra"
+  ],
+  "Landing region": [
+    "Região de chegada",
+    "Región de llegada"
   ],
   "Language": [
     "Idioma",
@@ -11794,6 +12058,10 @@
   "Less than or equal": [
     "Menor ou igual a",
     "Menor o igual que"
+  ],
+  "Level list": [
+    "Lista de andares",
+    "Lista de niveles"
   ],
   "Lever": [
     "Alavanca",
@@ -12059,6 +12327,10 @@
     "Carregando predefinições…",
     "Cargando presets..."
   ],
+  "Loading regions...": [
+    "Carregando regiões...",
+    "Cargando regiones..."
+  ],
   "Loading resource...": [
     "Carregando recurso...",
     "Cargando recurso..."
@@ -12070,6 +12342,10 @@
   "Loading scene network...": [
     "Carregando rede da cena...",
     "Cargando la red de la escena..."
+  ],
+  "Loading scenes...": [
+    "Carregando cenas...",
+    "Cargando escenas..."
   ],
   "Loading tokens...": [
     "Carregando tokens...",
@@ -12198,6 +12474,10 @@
   "Low mist with suspended ice crystals.": [
     "Névoa rasteira com cristais de gelo suspensos.",
     "Niebla baja con cristales de hielo suspendidos."
+  ],
+  "Lower elevation": [
+    "Elevação inferior",
+    "Elevación inferior"
   ],
   "Lower height": [
     "Altura inferior",
@@ -12446,6 +12726,10 @@
   "Map fields": [
     "Mapear campos",
     "Mapear campos"
+  ],
+  "Map geometry preview": [
+    "Prévia da geometria do mapa",
+    "Vista previa de la geometría del mapa"
   ],
   "Map grid": [
     "Grade do mapa",
@@ -12859,6 +13143,10 @@
     "Mensagem",
     "Mensaje"
   ],
+  "Message actions": [
+    "Ações da mensagem",
+    "Acciones del mensaje"
+  ],
   "Message cannot be empty.": [
     "A mensagem não pode estar vazia.",
     "El mensaje no puede estar vacío."
@@ -13026,6 +13314,10 @@
   "Module cleanup timed out": [
     "O tempo limite para encerrar o módulo foi excedido",
     "El cierre del módulo tardó demasiado"
+  ],
+  "Module data deleted": [
+    "Dados do módulo excluídos",
+    "Datos del módulo eliminados"
   ],
   "Module image packs": [
     "Pacotes de imagens de módulos",
@@ -13234,6 +13526,14 @@
   "Move text": [
     "Mover texto",
     "Mover texto"
+  ],
+  "Move the controlling player to the destination": [
+    "Levar o jogador que controla o token ao destino",
+    "Llevar al jugador que controla la ficha al destino"
+  ],
+  "Move this level’s objects and tokens to the destination and discard its fog, lighting, drawings and exploration?": [
+    "Mover os objetos e tokens deste andar para o destino e descartar sua neblina, iluminação, desenhos e exploração?",
+    "¿Mover los objetos y fichas de este nivel al destino y descartar su niebla, iluminación, dibujos y exploración?"
   ],
   "Move to GM image layer": [
     "Mover para a camada de imagens do mestre",
@@ -13827,6 +14127,10 @@
     "Não alterar exibe o documento temporariamente. Escolha um nível de acesso para também conceder acesso permanente. Permissões superiores serão mantidas.",
     "Sin cambios muestra el documento temporalmente. Elige un nivel de acceso para conceder también acceso permanente. Se conservarán los permisos superiores."
   ],
+  "No changes saved.": [
+    "Nenhuma alteração salva.",
+    "No se guardaron cambios."
+  ],
   "No changes were predicted.": [
     "Nenhuma alteração foi prevista.",
     "No se predijeron cambios."
@@ -13971,6 +14275,10 @@
     "Nenhum evento corresponde aos filtros.",
     "Ningún evento coincide con los filtros."
   ],
+  "No existing levels to convert.": [
+    "Não há andares existentes para converter.",
+    "No hay niveles existentes para convertir."
+  ],
   "No extension installed yet. Modules dropped into the project appear here.": [
     "Nenhuma extensão instalada ainda. Os módulos adicionados ao projeto aparecem aqui.",
     "No hay extensión instalada todavía. Los módulos caídos en el proyecto aparecen aquí."
@@ -13998,6 +14306,10 @@
   "No files found.": [
     "Nenhum arquivo encontrado.",
     "No se encontraron archivos."
+  ],
+  "No floor surfaces.": [
+    "Nenhuma superfície de piso.",
+    "No hay superficies de piso."
   ],
   "No folder": [
     "Nenhuma pasta",
@@ -14159,6 +14471,10 @@
     "Nenhuma imagem de objeto disponível. Adicione uma imagem de objeto a este projeto primeiro.",
     "No hay imágenes de objetos disponibles. Añade primero una imagen de objeto a este proyecto."
   ],
+  "No objects or tokens on this level.": [
+    "Nenhum objeto ou token neste andar.",
+    "No hay objetos ni fichas en este nivel."
+  ],
   "No optional package is globally enabled.": [
     "Nenhum pacote opcional está ativado globalmente.",
     "Ningún paquete opcional está habilitado globalmente."
@@ -14210,6 +14526,10 @@
   "No players in this table.": [
     "Nenhum jogador nesta mesa.",
     "No hay jugadores en esta mesa."
+  ],
+  "No presence regions on this map.": [
+    "Nenhuma região de presença neste mapa.",
+    "No hay regiones de presencia en este mapa."
   ],
   "No preset found.": [
     "Nenhuma predefinição encontrada.",
@@ -14375,6 +14695,10 @@
     "Nenhuma trilha sonora selecionada.",
     "No hay ninguna banda sonora seleccionada."
   ],
+  "No stairs or landing regions.": [
+    "Nenhuma escada ou região de chegada.",
+    "No hay escaleras ni regiones de llegada."
+  ],
   "No stored variables in this scene.": [
     "Nenhuma variável armazenada nesta cena.",
     "No hay variables guardadas en esta escena."
@@ -14410,6 +14734,10 @@
   "No timeline events yet.": [
     "Ainda não há eventos na cronologia.",
     "Aún no hay eventos en la cronología."
+  ],
+  "No tokens available on this level.": [
+    "Nenhum token disponível neste andar.",
+    "No hay fichas disponibles en este nivel."
   ],
   "No tokens in this scene.": [
     "Nenhum token nesta cena.",
@@ -14466,6 +14794,10 @@
   "Not a member of this table.": [
     "Você não participa desta mesa.",
     "No perteneces a esta mesa."
+  ],
+  "Not accepted": [
+    "Não aceito",
+    "No admitido"
   ],
   "Not active in any table.": [
     "Não está ativo em nenhuma mesa.",
@@ -14683,6 +15015,10 @@
     "Objetos",
     "Objetos"
   ],
+  "Objects and tokens": [
+    "Objetos e tokens",
+    "Objetos y fichas"
+  ],
   "Objects per procedural map": [
     "Objetos por mapa procedural",
     "Objetos por mapa procedural"
@@ -14779,6 +15115,10 @@
     "No quadro de missões",
     "En el tablero de misiones"
   ],
+  "On scene activation": [
+    "Ao ativar a cena",
+    "Al activar la escena"
+  ],
   "On signal": [
     "Ao receber sinal",
     "Al recibir señal"
@@ -14786,6 +15126,10 @@
   "On state change": [
     "Ao mudar estado",
     "Al cambiar de estado"
+  ],
+  "On token configuration": [
+    "Ao configurar o token",
+    "Al configurar el token"
   ],
   "On token entering": [
     "Ao entrar um token",
@@ -15371,6 +15715,10 @@
     "Abertura ÷ espessura: {ratio}:1. Use essa proporção na imagem.",
     "Abertura ÷ grosor: {ratio}:1. Usa esta proporción en la imagen."
   ],
+  "Openings": [
+    "Aberturas",
+    "Aberturas"
+  ],
   "Operation": [
     "Operação",
     "Operación"
@@ -15410,6 +15758,10 @@
   "Organic lights wandering and blinking out of phase.": [
     "Luzes orgânicas que vagam e piscam fora de sincronia.",
     "Luces orgánicas que deambulan y parpadean a distintos ritmos."
+  ],
+  "Organize level contents": [
+    "Organizar conteúdo do andar",
+    "Organizar contenido del nivel"
   ],
   "Organize published quests and pin those that deserve attention.": [
     "Organize as missões publicadas e fixe as que merecem destaque.",
@@ -16375,6 +16727,10 @@
     "Posicionar shader",
     "Colocar shader"
   ],
+  "Place the stairs inside their maps.": [
+    "Posicione as escadas dentro dos respectivos mapas.",
+    "Coloca las escaleras dentro de sus respectivos mapas."
+  ],
   "Place this before effects that must run only once. The GM can reset it in Automation.": [
     "Coloque antes dos efeitos que devem executar uma única vez. O mestre pode redefinir em Automação.",
     "Colócalo antes de los efectos que deban ejecutarse una sola vez. El director puede restablecerlo en Automatización."
@@ -16530,6 +16886,10 @@
   "Players explore as they move": [
     "Os jogadores exploram ao se mover",
     "Los jugadores exploran al moverse"
+  ],
+  "Players following the transfer": [
+    "Jogadores que acompanham a transferência",
+    "Jugadores que acompañan la transferencia"
   ],
   "Players may lock or unlock": [
     "Jogadores podem trancar ou destrancar",
@@ -16798,6 +17158,18 @@
   "Presentation and teleport actions are previewed only. No player window, camera or token changes.": [
     "Ações de apresentação e teletransporte são apenas simuladas. As janelas dos jogadores, a câmera e os tokens permanecem como estão.",
     "Las acciones de presentación y teletransporte solo se simulan. Las ventanas de los jugadores, la cámara y las fichas permanecen como están."
+  ],
+  "Presentation audio could not be decoded.": [
+    "Não foi possível decodificar o áudio da apresentação.",
+    "No se pudo decodificar el audio de la presentación."
+  ],
+  "Presentation audio was disposed.": [
+    "O áudio da apresentação foi encerrado.",
+    "El audio de la presentación se cerró."
+  ],
+  "Presentation preparation timed out.": [
+    "O tempo de preparação da apresentação expirou.",
+    "Se agotó el tiempo de preparación de la presentación."
   ],
   "Preset": [
     "Predefinição",
@@ -17747,6 +18119,14 @@
     "Remover entrada",
     "Quitar entrada"
   ],
+  "Remove floor relationship": [
+    "Remover vínculo de andar",
+    "Quitar vínculo de piso"
+  ],
+  "Remove floor surface": [
+    "Remover superfície de piso",
+    "Eliminar superficie de piso"
+  ],
   "Remove from board": [
     "Remover do quadro",
     "Eliminar del tablero"
@@ -17791,6 +18171,10 @@
     "Deseja remover mesmo assim?",
     "¿Eliminar de todos modos?"
   ],
+  "Remove level": [
+    "Remover andar",
+    "Eliminar nivel"
+  ],
   "Remove link": [
     "Remover vínculo",
     "Quitar vínculo"
@@ -17815,6 +18199,10 @@
     "Remover um d{faces}",
     "Quitar un d{faces}"
   ],
+  "Remove opening": [
+    "Remover abertura",
+    "Eliminar abertura"
+  ],
   "Remove page": [
     "Remover página",
     "Eliminar página"
@@ -17822,6 +18210,10 @@
   "Remove participant": [
     "Remover participante",
     "Eliminar participante"
+  ],
+  "Remove relationship": [
+    "Remover vínculo",
+    "Quitar vínculo"
   ],
   "Remove reward": [
     "Remover recompensa",
@@ -17859,6 +18251,14 @@
     "Remover ficha",
     "Eliminar hoja"
   ],
+  "Remove stair connection": [
+    "Remover conexão da escada",
+    "Eliminar conexión de la escalera"
+  ],
+  "Remove stairs region": [
+    "Remover região da escada",
+    "Eliminar región de la escalera"
+  ],
   "Remove step": [
     "Remover etapa",
     "Quitar paso"
@@ -17883,6 +18283,10 @@
     "Remover este complemento e excluir seus arquivos de data/? Esta ação não pode ser desfeita.",
     "Eliminar este complemento y eliminar sus archivos de data/? Esto no se puede deshacer."
   ],
+  "Remove this map's combatants from the shared encounter before changing its floor relationship.": [
+    "Remova os combatentes deste mapa do encontro compartilhado antes de alterar seu vínculo de andar.",
+    "Retira a los combatientes de este mapa del encuentro compartido antes de cambiar su vínculo de piso."
+  ],
   "Remove this participant from the campaign?": [
     "Remover este participante da campanha?",
     "¿Eliminar a este participante de la campaña?"
@@ -17906,6 +18310,10 @@
   "Remove track": [
     "Remover faixa",
     "Quitar pista"
+  ],
+  "Remove vertex": [
+    "Remover vértice",
+    "Eliminar vértice"
   ],
   "Remove your {0} drawings from this layer? Other players’ drawings will stay. You can undo this action.": [
     "Limpar seus desenhos desta camada ({0})? Os desenhos dos outros jogadores serão mantidos. Você pode desfazer esta ação.",
@@ -18026,6 +18434,10 @@
   "Request to the assistant": [
     "Pedido ao assistente",
     "Petición al asistente"
+  ],
+  "Requires module API {range}.": [
+    "Requer API de módulos {range}.",
+    "Requiere la API de módulos {range}."
   ],
   "Reroll modifier requires a condition at position {position}": [
     "A nova rolagem exige uma condição (posição {position})",
@@ -19079,6 +19491,10 @@
     "Efeito de cena: não emite luz.",
     "Efecto escena: no emite luz."
   ],
+  "Scene floor": [
+    "Andar",
+    "Piso"
+  ],
   "Scene folders": [
     "Pastas de cenas",
     "Carpetas de escenas"
@@ -19106,6 +19522,14 @@
   "Scene imported. It is available in Scenes and has not been activated for players.": [
     "Cena importada. Ela está disponível em Cenas e não foi ativada para os jogadores.",
     "Escena importada. Está disponible en Escenas y no se ha activado para los jugadores."
+  ],
+  "Scene level": [
+    "Andar",
+    "Nivel de escena"
+  ],
+  "Scene levels": [
+    "Andares",
+    "Niveles de escena"
   ],
   "Scene light": [
     "Luz da cena",
@@ -19559,6 +19983,10 @@
     "Selecionar e mover",
     "Seleccionar y mover"
   ],
+  "Select every component of the composed object.": [
+    "Selecione todos os componentes do objeto composto.",
+    "Selecciona todos los componentes del objeto compuesto."
+  ],
   "Select fields": [
     "Selecionar campos",
     "Seleccionar campos"
@@ -19591,6 +20019,10 @@
     "Selecione um token que você controla.",
     "Selecciona un token que controles."
   ],
+  "Select one or more objects.": [
+    "Selecione um ou mais objetos.",
+    "Selecciona uno o más objetos."
+  ],
   "Select one or more players.": [
     "Selecione um ou mais jogadores.",
     "Selecciona uno o más jugadores."
@@ -19610,6 +20042,10 @@
   "Select scene": [
     "Selecionar cena",
     "Seleccionar escena"
+  ],
+  "Select the base level before configuring floor connections.": [
+    "Selecione o nível base antes de configurar as conexões entre andares.",
+    "Selecciona el nivel base antes de configurar las conexiones entre pisos."
   ],
   "Select up to 100 objects.": [
     "Selecione até 100 objetos.",
@@ -20703,6 +21139,14 @@
     "Estábulos",
     "Establos"
   ],
+  "Stairs": [
+    "Escadas",
+    "Escaleras"
+  ],
+  "Stairs linked to this region will stop transferring tokens.": [
+    "Escadas ligadas a esta região deixarão de transferir tokens.",
+    "Las escaleras conectadas a esta región dejarán de transferir fichas."
+  ],
   "Stairs to map edge": [
     "Escadaria até a borda do mapa",
     "Escalera hasta el borde del mapa"
@@ -20851,6 +21295,10 @@
     "Parar composição",
     "Detener composición"
   ],
+  "Stop movement": [
+    "Parar movimento",
+    "Detener movimiento"
+  ],
   "Stop timer": [
     "Parar temporizador",
     "Detener temporizador"
@@ -20990,6 +21438,10 @@
   "Sun temple": [
     "Templo do sol",
     "Templo del sol"
+  ],
+  "Surface": [
+    "Superfície",
+    "Superficie"
   ],
   "Surfaces": [
     "Superfícies",
@@ -21543,6 +21995,10 @@
     "O comando de teste de automação é muito grande.",
     "El comando de prueba de automatización es demasiado grande."
   ],
+  "The base map has reached its floor limit.": [
+    "O mapa base atingiu seu limite de andares.",
+    "El mapa base ha alcanzado su límite de pisos."
+  ],
   "The bell rings.": [
     "O sino toca.",
     "La campana suena."
@@ -21767,6 +22223,10 @@
     "O primeiro token ativa a região; o último a sair a libera. Os contornos são visíveis apenas ao mestre.",
     "El primer token activa la región; el último en salir la libera. Los contornos solo son visibles para el director de juego."
   ],
+  "The floors use different measurement units.": [
+    "Os andares usam unidades de medida diferentes.",
+    "Los pisos usan unidades de medida diferentes."
+  ],
   "The generated cave is too detailed. Use a smaller map or another seed.": [
     "A caverna gerada ficou detalhada demais. Use um mapa menor ou outra semente.",
     "La cueva generada es demasiado detallada. Usa un mapa más pequeño u otra semilla."
@@ -21959,6 +22419,10 @@
     "A medição mudou. Atualize antes de editar.",
     "La medición cambió. Actualiza antes de editar."
   ],
+  "The media could not be decoded.": [
+    "Não foi possível decodificar a mídia.",
+    "No se pudo decodificar el archivo multimedia."
+  ],
   "The merchant does not have enough money.": [
     "O mercador não tem dinheiro suficiente.",
     "El mercader no tiene suficiente dinero."
@@ -22087,6 +22551,18 @@
     "A apresentação expirou ou não está disponível.",
     "La presentación expiró o no está disponible."
   ],
+  "The presentation layer is unavailable.": [
+    "A camada da apresentação não está disponível.",
+    "La capa de presentación no está disponible."
+  ],
+  "The presentation preparation deadline passed.": [
+    "O prazo de preparação da apresentação terminou.",
+    "El plazo de preparación de la presentación terminó."
+  ],
+  "The presentation projection is unavailable.": [
+    "A projeção da apresentação não está disponível.",
+    "La proyección de la presentación no está disponible."
+  ],
   "The price changed.": [
     "O preço mudou.",
     "El precio cambió."
@@ -22106,6 +22582,10 @@
   "The request could not be completed.": [
     "A solicitação não pôde ser concluída.",
     "La solicitud no pudo completarse."
+  ],
+  "The request identifier belongs to another operation.": [
+    "O identificador da solicitação pertence a outra operação.",
+    "El identificador de la solicitud pertenece a otra operación."
   ],
   "The reset link is invalid or expired.": [
     "O link de redefinição de senha é inválido ou expirou.",
@@ -22171,6 +22651,10 @@
     "Os objetos salvos não cabem aqui. Escolha uma camada visível e desbloqueada e verifique os limites de objetos.",
     "Los objetos guardados no caben aquí. Elige una capa visible y desbloqueada y revisa los límites de objetos."
   ],
+  "The scene changed. Reload it and try again.": [
+    "A cena mudou. Recarregue-a e tente novamente.",
+    "La escena ha cambiado. Vuelve a cargarla e inténtalo de nuevo."
+  ],
   "The scene changed. Reload the project before updating it.": [
     "A cena mudou. Recarregue o projeto antes de atualizá-la.",
     "La escena ha cambiado. Recarga el proyecto antes de actualizarla."
@@ -22214,6 +22698,10 @@
   "The scene is no longer available.": [
     "A cena não está mais disponível.",
     "La escena ya no está disponible."
+  ],
+  "The scene level changed. Open the action again.": [
+    "O andar da cena mudou. Abra a ação novamente.",
+    "El nivel de la escena cambió. Abre la acción de nuevo."
   ],
   "The scene raster is incomplete.": [
     "A imagem base da cena está incompleta.",
@@ -22319,6 +22807,14 @@
     "A alocação do tiro contém um alvo inválido ou não corresponde à cadência de tiro selecionada.",
     "La asignación de disparo contiene un objetivo no válido o no coincide con la tasa de fuego seleccionada."
   ],
+  "The stairs changed. Try moving again.": [
+    "A escada mudou. Tente mover novamente.",
+    "La escalera cambió. Intenta moverte de nuevo."
+  ],
+  "The stairs destination is unavailable.": [
+    "O destino da escada está indisponível.",
+    "El destino de la escalera no está disponible."
+  ],
   "The state changed. Refresh before trying again.": [
     "Os dados foram alterados. Atualize antes de tentar novamente.",
     "El estado cambió, refresca antes de intentarlo de nuevo."
@@ -22395,6 +22891,10 @@
     "Não foi possível ler a imagem de mapa enviada.",
     "La imagen de mapa cargada no se pudo leer."
   ],
+  "The upper elevation must be greater than the lower elevation.": [
+    "A elevação superior deve ser maior que a inferior.",
+    "La elevación superior debe ser mayor que la inferior."
+  ],
   "The wall segment is invalid.": [
     "O segmento da parede é inválido.",
     "El segmento de pared no es válido."
@@ -22422,6 +22922,10 @@
   "The world is still unwritten": [
     "O mundo ainda não foi escrito",
     "El mundo aún no está escrito"
+  ],
+  "The {count} records of {table} are deleted.": [
+    "Os {count} registros de {table} foram excluídos.",
+    "Se eliminaron los {count} registros de {table}."
   ],
   "Theme": [
     "Tema",
@@ -22578,6 +23082,10 @@
   "This behavior changed elsewhere. Reopen it before continuing.": [
     "Este comportamento foi alterado em outro lugar. Reabra-o antes de continuar.",
     "Este comportamiento cambió en otro lugar. Vuelve a abrirlo antes de continuar."
+  ],
+  "This building has more than one encounter. Finish or clear the other encounters first.": [
+    "Esta construção tem mais de um encontro. Encerre ou remova os outros encontros primeiro.",
+    "Este edificio tiene más de un encuentro. Finaliza o elimina los otros encuentros primero."
   ],
   "This campaign already has {limit} session plans.": [
     "Esta campanha já tem {limit} planos de sessão.",
@@ -22766,6 +23274,10 @@
   "This element no longer exists; actions using it are skipped.": [
     "Este elemento não existe mais; as ações que o usam são puladas.",
     "Este elemento ya no existe; las acciones que lo usan se omiten."
+  ],
+  "This elevation range overlaps another level.": [
+    "Este intervalo de elevação se sobrepõe a outro andar.",
+    "Este intervalo de elevación se superpone con otro nivel."
   ],
   "This encounter changed. Refresh before rolling.": [
     "Este encontro mudou. Atualize antes de rolar.",
@@ -22982,6 +23494,10 @@
   "This page is GM-only. Make it public before sharing access.": [
     "Esta página é exclusiva do mestre. Torne-a pública antes de compartilhar o acesso.",
     "Esta página es exclusiva del director de juego. Hazla pública antes de compartir el acceso."
+  ],
+  "This participant already acknowledged preparation.": [
+    "Este participante já confirmou a preparação.",
+    "Este participante ya confirmó la preparación."
   ],
   "This permanently removes this snapshot.": [
     "Isso remove permanentemente esse ponto de restauração.",
@@ -23475,6 +23991,10 @@
     "Rolagens demais. Aguarde um momento.",
     "Demasiadas tiradas. Espera un momento."
   ],
+  "Too many selected objects.": [
+    "Muitos objetos selecionados.",
+    "Demasiados objetos seleccionados."
+  ],
   "Took {0} × {1}.": [
     "Pegou {0} × {1}.",
     "Tomaste {0} × {1}."
@@ -23606,6 +24126,14 @@
   "Training: {0} wall / {1} not wall. Evaluation: {2} wall / {3} not wall.": [
     "Treinamento: {0} parede / {1} não parede. Avaliação: {2} parede / {3} não parede.",
     "Entrenamiento: {0} pared / {1} no pared. Evaluación: {2} pared / {3} no pared."
+  ],
+  "Transfer tokens": [
+    "Transferir tokens",
+    "Transferir fichas"
+  ],
+  "Transfer tokens here": [
+    "Transferir tokens para cá",
+    "Transferir fichas aquí"
   ],
   "Transition (seconds)": [
     "Transição (segundos)",
@@ -23890,6 +24418,10 @@
   "UVTT does not preserve locks, secret doors, height or separate barrier channels.": [
     "UVTT não preserva trancas, portas secretas, altura ou canais de barreira separados.",
     "UVTT no conserva cerraduras, puertas secretas, altura ni canales de barrera separados."
+  ],
+  "UVTT exports only the selected level. Use a campaign archive to preserve all levels.": [
+    "UVTT exporta somente o andar selecionado. Use um arquivo de campanha para preservar todos os andares.",
+    "UVTT exporta solo el piso seleccionado. Usa un archivo de campaña para conservar todos los pisos."
   ],
   "UVTT flattens scene images and dynamic surfaces into one raster.": [
     "UVTT reúne as imagens da cena e superfícies dinâmicas em uma única imagem.",
@@ -24471,6 +25003,10 @@
     "Envios",
     "Subidas"
   ],
+  "Upper elevation": [
+    "Elevação superior",
+    "Elevación superior"
+  ],
   "Upper height": [
     "Altura superior",
     "Altura superior"
@@ -24674,6 +25210,10 @@
   "Use exactly one event node in each blueprint graph.": [
     "Use exatamente um nó de evento em cada grafo do Blueprint.",
     "Usa exactamente un nodo de evento en cada grafo del Blueprint."
+  ],
+  "Use existing map": [
+    "Usar mapa existente",
+    "Usar mapa existente"
   ],
   "Use image": [
     "Usar imagem",
@@ -24951,6 +25491,10 @@
     "Sacristia",
     "Sacristía"
   ],
+  "Video playback is unavailable.": [
+    "A reprodução de vídeo está indisponível.",
+    "La reproducción de vídeo no está disponible."
+  ],
   "View": [
     "Visualização",
     "Vista"
@@ -24978,6 +25522,10 @@
   "View combat": [
     "Ver combate",
     "Ver combate"
+  ],
+  "View existing floor": [
+    "Ver andar existente",
+    "Ver piso existente"
   ],
   "View grid": [
     "Ver grade",
@@ -25026,6 +25574,10 @@
   "Visibility": [
     "Visibilidade",
     "Visibilidad"
+  ],
+  "Visibility through openings between maps is not available yet.": [
+    "A visão através de aberturas entre mapas ainda não está disponível.",
+    "La visibilidad a través de aberturas entre mapas aún no está disponible."
   ],
   "Visible": [
     "Visível",
@@ -25491,9 +26043,17 @@
     "Salvando blocos…",
     "Escribiendo bloques…"
   ],
+  "Written for the previous module API.": [
+    "Criado para a API de módulos anterior.",
+    "Creado para la API de módulos anterior."
+  ],
   "X": [
     "X",
     "X"
+  ],
+  "X (px)": [
+    "X (px)",
+    "X (px)"
   ],
   "X-CSRF-Token": [
     "X-CSRF-Token",
@@ -25506,6 +26066,10 @@
   "Y": [
     "Y",
     "Y"
+  ],
+  "Y (px)": [
+    "Y (px)",
+    "Y (px)"
   ],
   "Yellow": [
     "Amarelo",
@@ -26526,6 +27090,10 @@
   "{locks} locked doors, {secrets} secret doors and {traps} traps.": [
     "{locks} portas trancadas, {secrets} portas secretas e {traps} armadilhas.",
     "{locks} puertas cerradas, {secrets} puertas secretas y {traps} trampas."
+  ],
+  "{name} (not installed)": [
+    "{name} (não instalado)",
+    "{name} (no instalado)"
   ],
   "{name} copy": [
     "{name} (cópia)",

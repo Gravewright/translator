@@ -1,5 +1,31 @@
 # Validation
 
+## 0.2.1 — release validation, 2027-01-01
+
+- All 12 Python authoring tests passed, including byte-identical builds,
+  version alignment, packaged documentation, floor messages and placeholders.
+- `node --test tests/example.test.mjs` passed: the package exports `setup`, the
+  example uses the public sheet API, authored names remain text, and the language
+  listener is disposed when the section closes.
+- All three catalogs contain 6,789 matching keys, 142 more than 0.2.0. The merge
+  retains the published Spanish reviews and corrects the grammar of one existing
+  Portuguese scene-loading error.
+- The host's `scripts/audit_translations.py` reported zero catalog errors and
+  zero missing explicit native translation calls against VTT 0.6.1 preparation.
+- `tests/browser_catalogs.py` installed the candidate ZIP in an isolated host.
+  All packaged translations matched the host adapter in English, Brazilian
+  Portuguese and Spanish, with no page errors. Package management at 1280px and
+  update progress at 390px passed; Portuguese desktop and Spanish mobile
+  screenshots were inspected.
+- The host's floor-spatial acceptance covered openings and stairs in English,
+  Portuguese and Spanish before release preparation, including mobile layouts.
+- Local ZIP SHA-256:
+  `e162af368d6e9fa18b90bff37949a7fe1d47f659004dc9c3ae1b5811283093e9`.
+
+Official publication uses the Marketplace workflow and its protected signing
+step. The signed catalog and provenance identify the final archive and source
+commit; the browser checks above validate the reviewed local candidate.
+
 ## 0.2.0 — release validation, 2026-12-28
 
 - All 11 authoring tests passed, including byte-identical builds, matching

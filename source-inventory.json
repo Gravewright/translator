@@ -345,6 +345,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "A projected presentation needs an overlay layer.": [
+    "gravewright/maps/frontend/widgets/game-board/lib/module-graphics.js"
+  ],
   "A quest cannot require itself.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -970,6 +973,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
   ],
+  "Add floor": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "Add folder to scene": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -1018,6 +1025,9 @@
   "Add one d{faces}": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Add opening": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
   ],
   "Add point of interest": [
     "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
@@ -1092,6 +1102,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Add vertex": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js"
   ],
   "Add wall node": [
     "gravewright/maps/static/gravewright_maps/builder/wall-controls.js",
@@ -1299,6 +1312,12 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/text-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Alignment X (base map px)": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
+  "Alignment Y (base map px)": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "All": [
     "gravewright/dice/jinja2/gravewright_dice/tray.html",
@@ -1995,6 +2014,9 @@
   "Arquivada": [
     "gravewright/journals/static/gravewright_journals/quest-board.js"
   ],
+  "Arrival region": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Arrow": [
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/frontend/features/tokens/ui/controller.js",
@@ -2330,6 +2352,7 @@
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
   "Audio sources": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "scripts/reviewed.json"
   ],
   "Audio tracks": [
@@ -2357,12 +2380,18 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Automatic stairs": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Automatic terrain": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html"
   ],
   "Automatic uses libvips when installed and Pillow otherwise.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Automatic wall detection is available on the base level only.": [
+    "gravewright/maps/wall_training.py"
   ],
   "Automation": [
     "gravewright/maps/jinja2/gravewright_maps/automation_log.html",
@@ -2696,6 +2725,13 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Base level": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
+  "Base map": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Basic": [
     "gravewright/table/tool_messages.json"
   ],
@@ -2707,6 +2743,10 @@
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Before area enter": [
+    "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
+    "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js"
   ],
   "Before opening a table, activate the module on it: click Manage table, then Packages, and choose Activate.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -2802,6 +2842,7 @@
   "Block": [
     "gravewright/maps/jinja2/gravewright_maps/wall_editor.html",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
@@ -2904,6 +2945,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Blueprint subgraph expansion limit reached.": [
+    "gravewright/maps/blueprint_subgraphs.py"
+  ],
+  "Blueprint subgraphs cannot contain a cycle.": [
+    "gravewright/maps/blueprint_subgraphs.py"
+  ],
   "Blueprint template library limit reached.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -2949,8 +2996,14 @@
     "gravewright/journals/static/gravewright_journals/types.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Both directions": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Bought {0} × {1} for {2}.": [
     "gravewright/trade/static/gravewright_trade/trader.js"
+  ],
+  "Boundary": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
   ],
   "Branch {0}": [
     "gravewright/modules/locale_overrides/es.json",
@@ -3199,6 +3252,7 @@
   "CANVAS": [
     "gravewright/maps/frontend/native/widget.js",
     "gravewright/maps/static/gravewright_maps/runtime/native/widget.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/table/static/gravewright_table/media-workspace.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
   ],
@@ -3570,7 +3624,8 @@
     "gravewright/table/tool_messages.json"
   ],
   "CaretRight": [
-    "gravewright/journals/static/gravewright_journals/workspace.js"
+    "gravewright/journals/static/gravewright_journals/workspace.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Carregando…": [
     "gravewright/table/static/gravewright_table/compendiums.js"
@@ -3622,6 +3677,9 @@
   "Caverns": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Ceiling": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
   ],
   "Cell": [
     "gravewright/maps/jinja2/gravewright_maps/calibration.html",
@@ -4173,6 +4231,13 @@
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Choose a destination floor in this building.": [
+    "gravewright/maps/floor_transitions.py"
+  ],
+  "Choose a destination presence region on that floor.": [
+    "gravewright/maps/floor_transitions.py",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Choose a document": [
     "gravewright/modules/locale_overrides/es.json",
@@ -5332,9 +5397,12 @@
     "gravewright/maps/static/gravewright_maps/builder/productivity.js",
     "gravewright/maps/static/gravewright_maps/builder/scene-network.js",
     "gravewright/maps/static/gravewright_maps/layers.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/ui/EffectEditor.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/ui/shader-prompt-dialog.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/lighting/ui/LightEditor.native.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/maps/static/gravewright_maps/universal-vtt.js",
     "gravewright/maps/static/gravewright_maps/visibility-panel.js",
     "gravewright/maps/wall_training_messages.json",
@@ -5866,6 +5934,10 @@
   "Configure an initiative formula first.": [
     "gravewright/combat/services.py"
   ],
+  "Configure as floor": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "Configure door": [
     "gravewright/maps/static/gravewright_maps/wall-editor.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -6055,6 +6127,9 @@
   "Content": [
     "gravewright/table/tool_messages.json"
   ],
+  "Content drawn by": [
+    "gravewright/modules/static/gravewright_modules/workspace.js"
+  ],
   "Content entry not found.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -6175,6 +6250,14 @@
   ],
   "Controls resolution, effects, animation rate, and memory use on this device.": [
     "gravewright/table/tool_messages.json"
+  ],
+  "Convert": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Convert existing levels to maps": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Cookies and browser storage": [
     "gravewright/web/jinja2/gravewright_web/inside/privacy-fields.html"
@@ -6543,6 +6626,10 @@
   ],
   "Could not load scene.": [
     "gravewright/maps/static/gravewright_maps/layers.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Could not load templates.": [
@@ -6663,6 +6750,9 @@
   ],
   "Could not read the settings file {path}: {error}": [
     "gravewright/administration/configuration.py"
+  ],
+  "Could not read the table modules.": [
+    "gravewright/modules/static/gravewright_modules/workspace.js"
   ],
   "Could not remove the image.": [
     "gravewright/maps/frontend/features/images/ui/ImageWorkspace.native.js",
@@ -6812,6 +6902,9 @@
   ],
   "Could not start {command}: {error}.": [
     "gravewright/assistant/cli.py"
+  ],
+  "Could not start.": [
+    "gravewright/modules/static/gravewright_modules/workspace.js"
   ],
   "Could not update playback.": [
     "gravewright/maps/frontend/features/audio/ui/SoundtrackPanel.native.js",
@@ -7050,6 +7143,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Create another level first.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
   "Create block": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
@@ -7086,6 +7182,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Create floor map": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Create floor surface": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
+  ],
   "Create folder": [
     "gravewright/actors/static/gravewright_actors/workspace.js",
     "gravewright/maps/jinja2/gravewright_maps/workspace.html",
@@ -7109,7 +7211,13 @@
     "gravewright/journals/static/gravewright_journals/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Create level": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/table/dock.json"
+  ],
   "Create map": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -7150,6 +7258,9 @@
   "Create snapshot": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "Create stairs": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Create streamer link": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -7874,6 +7985,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/mindmaps.js"
   ],
+  "Delete module data": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
   "Delete node": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -8045,6 +8159,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Departure region": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Desactivar idiomas": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
@@ -8133,10 +8250,17 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
   ],
+  "Destination level": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
+  "Destination map": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Destination must be reachable": [
     "scripts/reviewed.json"
   ],
   "Destination region": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -8373,6 +8497,8 @@
   "Disabled": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -8500,6 +8626,9 @@
   "Django apps are activated for the installation.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Django modules are not accepted.": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
   ],
   "Django · Server": [
     "gravewright/modules/locale_overrides/es.json",
@@ -9040,6 +9169,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Duplicate presentation sound.": [
+    "gravewright/modules/static/gravewright_modules/presentation-audio.js"
+  ],
   "Duration": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -9105,6 +9237,9 @@
   "Each die equal to or above the difficulty counts as a success.": [
     "scripts/reviewed.json"
   ],
+  "Each existing level becomes a map inside this scene. Objects, tokens, cards and environment settings are preserved. The old level entries are removed.": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Each generation creates a new private scene. Your project stays editable.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -9165,6 +9300,8 @@
     "gravewright/maps/frontend/features/selection/ui/selection-workspace.js",
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/selection/ui/selection-workspace.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json",
@@ -9173,6 +9310,7 @@
     "gravewright/web/inside_messages.json"
   ],
   "Edit Scene": [
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -9209,6 +9347,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Edit floor surface": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
+  ],
   "Edit folder": [
     "gravewright/actors/static/gravewright_actors/workspace.js",
     "gravewright/journals/static/gravewright_journals/workspace.js",
@@ -9216,6 +9357,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/directories.js",
     "gravewright/table/tool_messages.json"
+  ],
+  "Edit level": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/table/dock.json"
   ],
   "Edit map with Map Builder": [
     "gravewright/modules/locale_overrides/es.json",
@@ -9253,6 +9398,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Edit stairs region": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Edit table": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -9559,6 +9707,8 @@
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/maps/static/gravewright_maps/builder/shader-control.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -10136,6 +10286,9 @@
   ],
   "Exibir para os jogadores": [
     "gravewright/journals/static/gravewright_journals/presentation.js"
+  ],
+  "Existing map": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "Expand tools": [
     "gravewright/modules/locale_overrides/es.json",
@@ -10752,10 +10905,14 @@
   "Floor": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/legacy_floors.py",
+    "gravewright/maps/scene_floors.py",
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace-import.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -10763,6 +10920,9 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Floor height ranges cannot overlap.": [
+    "gravewright/maps/scene_floors.py"
   ],
   "Floor layer": [
     "gravewright/modules/locale_overrides/es.json",
@@ -10772,13 +10932,30 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Floor openings": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "Floor rotation must use quarter turns.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Floor settings": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Floor surface": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
+  ],
+  "Floor {bottom}–{top}": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "Floors": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Floors must belong directly to a base map.": [
+    "gravewright/maps/scene_floors.py"
   ],
   "Floors, walls, doors and objects per project": [
     "gravewright/modules/locale_overrides/es.json",
@@ -10836,6 +11013,7 @@
   ],
   "Folder and all contents": [
     "gravewright/maps/jinja2/gravewright_maps/workspace.html",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Folder color": [
@@ -10860,7 +11038,8 @@
     "gravewright/table/tool_messages.json"
   ],
   "Folder only": [
-    "gravewright/maps/jinja2/gravewright_maps/workspace.html"
+    "gravewright/maps/jinja2/gravewright_maps/workspace.html",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Folder permissions": [
     "gravewright/modules/locale_overrides/es.json",
@@ -10876,6 +11055,9 @@
   ],
   "Folders cannot contain themselves.": [
     "gravewright/items/services.py"
+  ],
+  "Follow the controlling player": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Font": [
     "gravewright/maps/frontend/features/drawing/ui/text-editor.js",
@@ -11037,6 +11219,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "GM": [
+    "gravewright/combat/scene_context.py",
     "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -11087,6 +11270,7 @@
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -11479,6 +11663,14 @@
   "Grid": [
     "gravewright/table/tool_messages.json"
   ],
+  "Grid X": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
+  "Grid Y": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Grid and scale": [
     "scripts/reviewed.json"
   ],
@@ -11703,6 +11895,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Height (px)": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -11898,7 +12092,8 @@
     "gravewright/table/tool_messages.json"
   ],
   "How do you want to remove it?": [
-    "gravewright/maps/jinja2/gravewright_maps/workspace.html"
+    "gravewright/maps/jinja2/gravewright_maps/workspace.html",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "How players connect": [
     "gravewright/web/jinja2/gravewright_web/inside/configuration.html"
@@ -12045,6 +12240,7 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -12985,6 +13181,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid blueprint subgraph.": [
+    "gravewright/maps/blueprint_subgraphs.py"
+  ],
   "Invalid blueprint switch case.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13089,6 +13288,10 @@
   "Invalid blueprint visibility.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid boolean value.": [
+    "gravewright/maps/objects.py",
+    "gravewright/maps/surfaces.py"
   ],
   "Invalid calculated PDF field.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13234,9 +13437,15 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid floor placement.": [
+    "gravewright/maps/scene_floors.py"
+  ],
   "Invalid floor shape.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid floor transition.": [
+    "gravewright/maps/floor_transitions.py"
   ],
   "Invalid folder nesting.": [
     "gravewright/actors/services.py"
@@ -13407,6 +13616,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid presentation clock sample.": [
+    "gravewright/modules/static/gravewright_modules/synchronized-presentations.js"
+  ],
+  "Invalid presentation coverage.": [
+    "gravewright/modules/static/gravewright_modules/renderer.js"
+  ],
   "Invalid progress clock action.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13442,6 +13657,15 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid renderer mask or filter.": [
+    "gravewright/modules/static/gravewright_modules/render-effects.js"
+  ],
+  "Invalid renderer media source.": [
+    "gravewright/modules/static/gravewright_modules/render-media.js"
+  ],
+  "Invalid renderer timeline.": [
+    "gravewright/modules/static/gravewright_modules/render-timeline.js"
+  ],
   "Invalid resource reference.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -13458,9 +13682,17 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid scene command.": [
+    "gravewright/maps/legacy_floors.py",
+    "gravewright/maps/services.py"
+  ],
   "Invalid scene control command.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid scene coordinate or value.": [
+    "gravewright/maps/objects.py",
+    "gravewright/maps/surfaces.py"
   ],
   "Invalid scene dimensions.": [
     "gravewright/compendiums/catalog.py"
@@ -13468,6 +13700,10 @@
   "Invalid scene network command.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid scene option.": [
+    "gravewright/maps/objects.py",
+    "gravewright/maps/surfaces.py"
   ],
   "Invalid settings.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13531,6 +13767,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Invalid token command.": [
+    "gravewright/maps/scene_floor_geometry.py",
+    "gravewright/tokens/transfer.py"
+  ],
   "Invalid token mapping.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -13540,6 +13780,9 @@
   "Invalid token name.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Invalid token selection.": [
+    "gravewright/tokens/transfer.py"
   ],
   "Invalid token size.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -13929,6 +14172,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Keep this map and its contents as an ordinary submap?": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Keep this window open. Press Ctrl+C to stop the Runner.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -13971,6 +14217,9 @@
   "Land": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Landing region": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Language": [
     "gravewright/table/tool_messages.json"
@@ -14036,6 +14285,7 @@
   ],
   "Layer 1": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -14173,6 +14423,10 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Level list": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/table/dock.json"
+  ],
   "Lever": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
@@ -14233,6 +14487,7 @@
     "gravewright/maps/static/gravewright_maps/builder/scene-network.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/selection/model/objects.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -14354,6 +14609,7 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/builder/native-controls.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/ui/SceneSourcesWorkspace.native.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -14526,6 +14782,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/legacy-labels.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Loading regions...": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Loading resource...": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -14539,6 +14798,9 @@
     "gravewright/maps/static/gravewright_maps/builder/scene-network.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Loading scenes...": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Loading tokens...": [
     "gravewright/maps/frontend/features/regions/ui/region-editor.js",
@@ -14686,6 +14948,11 @@
     "gravewright/maps/static/gravewright_maps/sources/sources.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Lower elevation": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "Lower height": [
     "gravewright/maps/jinja2/gravewright_maps/wall_editor.html",
@@ -14866,6 +15133,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Map": [
+    "gravewright/combat/scene_context.py",
+    "gravewright/maps/legacy_floors.py",
+    "gravewright/maps/scene_floor_geometry.py",
+    "gravewright/maps/scene_floors.py",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -14946,6 +15219,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html",
     "gravewright/pdf_system/static/gravewright_pdf_system/sheet.js"
+  ],
+  "Map geometry preview": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js"
   ],
   "Map grid": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -15116,6 +15392,12 @@
   "Maps": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Maps inside {name}": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Maps support at most {count} layers.": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Maps support at most {limit} layers.": [
     "gravewright/maps/layers.py",
@@ -15429,6 +15711,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Message actions": [
+    "gravewright/modules/static/gravewright_modules/workspace.js"
+  ],
   "Message cannot be empty.": [
     "gravewright/table/tool_messages.json"
   ],
@@ -15641,6 +15926,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/lifetime.js"
   ],
+  "Module data deleted": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
+  ],
   "Module image packs": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -15747,6 +16035,7 @@
   ],
   "Move": [
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
   ],
   "Move a token you control within one cell of the door.": [
@@ -15874,6 +16163,12 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Move the controlling player to the destination": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
+  "Move this level’s objects and tokens to the destination and discard its fog, lighting, drawings and exploration?": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
   "Move to GM image layer": [
     "gravewright/maps/frontend/features/images/ui/ImageWorkspace.native.js",
     "gravewright/maps/frontend/features/selection/ui/selection-workspace.js",
@@ -15965,6 +16260,7 @@
   ],
   "Movement": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -16094,6 +16390,9 @@
     "gravewright/journals/jinja2/gravewright_journals/workspace.html",
     "gravewright/journals/static/gravewright_journals/quest-board.js",
     "gravewright/maps/jinja2/gravewright_maps/workspace.html",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html",
@@ -16597,6 +16896,9 @@
   "No change shows the document temporarily. Choose an access level to also grant permanent access. Higher permissions are preserved.": [
     "gravewright/journals/static/gravewright_journals/presentation.js"
   ],
+  "No changes saved.": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "No changes were predicted.": [
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -16747,6 +17049,9 @@
   "No events match these filters.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
   ],
+  "No existing levels to convert.": [
+    "gravewright/maps/legacy_floors.py"
+  ],
   "No extension installed yet. Modules dropped into the project appear here.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/messages.json"
@@ -16775,6 +17080,9 @@
   "No files found.": [
     "gravewright/maps/static/gravewright_maps/runtime/features/table-library/ui/AssetUploadLibrary.native.js",
     "gravewright/web/static/gravewright_web/campaign-manager/library.js"
+  ],
+  "No floor surfaces.": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
   ],
   "No folder": [
     "gravewright/table/static/gravewright_table/directories.js",
@@ -16939,6 +17247,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "No objects or tokens on this level.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
   "No optional package is globally enabled.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -16995,6 +17306,9 @@
   ],
   "No players in this table.": [
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No presence regions on this map.": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "No preset found.": [
     "gravewright/maps/frontend/features/effects/model/legacy-labels.js",
@@ -17171,6 +17485,9 @@
   "No soundtrack selected.": [
     "gravewright/audio/soundtrack.py"
   ],
+  "No stairs or landing regions.": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "No stored variables in this scene.": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -17206,6 +17523,10 @@
   "No timeline events yet.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "No tokens available on this level.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "No tokens in this scene.": [
     "gravewright/maps/frontend/features/regions/ui/region-editor.js",
@@ -17260,6 +17581,7 @@
   "None": [
     "gravewright/journals/static/gravewright_journals/presentation.js",
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/permissions.js",
@@ -17285,6 +17607,9 @@
   ],
   "Not a member of this table.": [
     "gravewright/dice/preferences.py"
+  ],
+  "Not accepted": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
   ],
   "Not active in any table.": [
     "gravewright/web/static/gravewright_web/inside/update-impact.js"
@@ -17540,6 +17865,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Objects and tokens": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
   "Objects per procedural map": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -17664,6 +17992,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "On scene activation": [
+    "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js"
+  ],
   "On signal": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js",
@@ -17673,6 +18004,9 @@
   "On state change": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "On token configuration": [
+    "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js"
   ],
   "On token entering": [
     "gravewright/modules/locale_overrides/es.json",
@@ -18267,6 +18601,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Opening": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/table/tool_messages.json"
   ],
   "Opening a handout never grants new reading permissions.": [
@@ -18291,6 +18626,9 @@
     "gravewright/maps/static/gravewright_maps/builder/door-artwork-preview.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Openings": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
   ],
   "Operation": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
@@ -18337,6 +18675,10 @@
     "gravewright/maps/static/gravewright_maps/sources/sources.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Organize level contents": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/table/dock.json"
   ],
   "Organize published quests and pin those that deserve attention.": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
@@ -18832,6 +19174,7 @@
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/legacy-labels.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/ui/EffectPicker.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/lib/shader-presets.js",
@@ -18855,6 +19198,7 @@
   ],
   "Pass": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -19533,6 +19877,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Place the stairs inside their maps.": [
+    "gravewright/maps/floor_transitions.py"
+  ],
   "Place this before effects that must run only once. The GM can reset it in Automation.": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -19676,6 +20023,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "Players": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json",
@@ -19712,6 +20060,10 @@
   ],
   "Players explore as they move": [
     "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+  ],
+  "Players following the transfer": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "Players may lock or unlock": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -19816,6 +20168,7 @@
   ],
   "Polygon": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -20022,6 +20375,15 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Presentation audio could not be decoded.": [
+    "gravewright/modules/static/gravewright_modules/presentation-audio.js"
+  ],
+  "Presentation audio was disposed.": [
+    "gravewright/modules/static/gravewright_modules/presentation-audio.js"
+  ],
+  "Presentation preparation timed out.": [
+    "gravewright/modules/static/gravewright_modules/synchronized-presentations.js"
   ],
   "Preset": [
     "gravewright/maps/frontend/features/audio/ui/SoundtrackPanel.native.js",
@@ -20872,6 +21234,7 @@
     "gravewright/maps/frontend/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -21063,7 +21426,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Regions": [
-    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js"
+    "gravewright/maps/static/gravewright_maps/hexcrawl/panel.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
   ],
   "Regions do not have state images.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -21133,6 +21497,7 @@
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/lighting/ui/LightEditor.native.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/scene-layers/ui/SceneSourcesWorkspace.native.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/modules/static/gravewright_modules/package-actions.js",
@@ -21209,6 +21574,13 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
+  "Remove floor relationship": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Remove floor surface": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
+  ],
   "Remove from board": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -21258,6 +21630,10 @@
   "Remove it anyway?": [
     "gravewright/modules/static/gravewright_modules/package-actions.js"
   ],
+  "Remove level": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/table/dock.json"
+  ],
   "Remove link": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -21285,6 +21661,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Remove opening": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
+  ],
   "Remove page": [
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -21293,6 +21672,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/campaign-controls.js",
     "gravewright/web/static/gravewright_web/campaign-manager/manager.js"
+  ],
+  "Remove relationship": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "Remove reward": [
     "gravewright/journals/jinja2/gravewright_journals/types.html",
@@ -21308,6 +21690,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Remove scene": [
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -21337,6 +21720,12 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Remove stair connection": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
+  "Remove stairs region": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Remove step": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -21363,6 +21752,9 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Remove this map's combatants from the shared encounter before changing its floor relationship.": [
+    "gravewright/combat/scene_context.py"
+  ],
   "Remove this participant from the campaign?": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -21377,6 +21769,7 @@
     "gravewright/table/tool_messages.json"
   ],
   "Remove this scene? The original map, tiles and chunks will be permanently deleted.": [
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
@@ -21388,6 +21781,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
+  ],
+  "Remove vertex": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js"
   ],
   "Remove your {0} drawings from this layer? Other players’ drawings will stay. You can undo this action.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -21535,6 +21931,9 @@
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Requires module API {range}.": [
+    "gravewright/modules/static/gravewright_modules/workspace.js"
   ],
   "Reroll modifier requires a condition at position {position}": [
     "gravewright/dice/grammar/parser.py"
@@ -22577,6 +22976,8 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace-import.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/legacy-labels.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/lighting/ui/LightEditor.native.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/pdf_system/static/gravewright_pdf_system/field-actions-editor.js",
@@ -22792,9 +23193,14 @@
   ],
   "Scene": [
     "gravewright/assistant/static/gravewright_assistant/assistant.js",
+    "gravewright/maps/legacy_floors.py",
+    "gravewright/maps/scene_floor_geometry.py",
+    "gravewright/maps/scene_floors.py",
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js",
@@ -22843,6 +23249,9 @@
   "Scene effect: does not emit light.": [
     "scripts/reviewed.json"
   ],
+  "Scene floor": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Scene folders": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -22868,6 +23277,13 @@
     "gravewright/maps/static/gravewright_maps/universal-vtt.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Scene level": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
+  "Scene levels": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/table/dock.json"
   ],
   "Scene light": [
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -22905,18 +23321,25 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Scene not found or access denied.": [
+    "gravewright/journals/types.py",
+    "gravewright/maps/floor_transitions.py",
+    "gravewright/maps/scene_floors.py",
     "gravewright/maps/services.py",
-    "gravewright/journals/types.py"
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/tokens/transfer.py"
   ],
   "Scene not found.": [
     "gravewright/maps/wall_training.py"
   ],
   "Scene object limit reached.": [
-    "gravewright/maps/torches.py",
+    "gravewright/maps/building_raster.py",
+    "gravewright/maps/building_visibility.py",
     "gravewright/maps/extra_objects.py",
-    "gravewright/maps/wall_training.py",
-    "gravewright/maps/objects.py",
     "gravewright/maps/journal_pins.py",
+    "gravewright/maps/objects.py",
+    "gravewright/maps/surfaces.py",
+    "gravewright/maps/torches.py",
+    "gravewright/maps/wall_training.py",
     "gravewright/maps/zones.py"
   ],
   "Scene object not found.": [
@@ -22961,6 +23384,7 @@
     "gravewright/table/static/gravewright_table/mindmaps.js"
   ],
   "Scene settings": [
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "scripts/reviewed.json"
   ],
   "Scene shader": [
@@ -23380,6 +23804,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/drawing/ui/DrawingWorkspace.native.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Select every component of the composed object.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
   "Select fields": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -23418,6 +23845,10 @@
   "Select one controlled token.": [
     "gravewright/tokens/services.py"
   ],
+  "Select one or more objects.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Select one or more players.": [
     "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -23438,6 +23869,9 @@
   "Select scene": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Select the base level before configuring floor connections.": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js"
   ],
   "Select up to 100 objects.": [
     "gravewright/maps/static/gravewright_maps/builder/productivity-model.js",
@@ -23831,6 +24265,7 @@
     "gravewright/maps/frontend/features/effects/model/legacy-labels.js",
     "gravewright/maps/static/gravewright_maps/builder/native-controls.js",
     "gravewright/maps/static/gravewright_maps/builder/workspace-library.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/model/legacy-labels.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -23865,6 +24300,7 @@
   ],
   "Shape": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -24521,6 +24957,7 @@
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
     "gravewright/maps/static/gravewright_maps/builder/scene-network.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -24733,6 +25170,13 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Stairs": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
+  "Stairs linked to this region will stop transferring tokens.": [
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
+  ],
   "Stairs to map edge": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -24917,6 +25361,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
+  "Stop movement": [
+    "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
+    "gravewright/maps/static/gravewright_maps/builder/blueprint-model.js"
+  ],
   "Stop timer": [
     "gravewright/maps/static/gravewright_maps/automation-log.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -25075,11 +25523,15 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Surface": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js"
+  ],
   "Surface artwork load cancelled.": [
     "gravewright/maps/static/gravewright_maps/runtime/widgets/game-board/model/scene-surface-art.js"
   ],
   "Surfaces": [
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -25734,6 +26186,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The base map has reached its floor limit.": [
+    "gravewright/maps/scene_floors.py"
+  ],
   "The bell rings.": [
     "gravewright/maps/static/gravewright_maps/builder/interactive-presets.js",
     "gravewright/modules/locale_overrides/es.json",
@@ -25953,6 +26408,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "The floors use different measurement units.": [
+    "gravewright/maps/scene_floor_geometry.py"
+  ],
   "The generated cave is too detailed. Use a smaller map or another seed.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -26145,6 +26603,9 @@
   "The measurement changed. Refresh before editing.": [
     "gravewright/maps/markers.py"
   ],
+  "The media could not be decoded.": [
+    "gravewright/modules/static/gravewright_modules/render-media.js"
+  ],
   "The merchant does not have enough money.": [
     "gravewright/trade/services.py",
     "gravewright/trade/static/gravewright_trade/trader.js"
@@ -26267,6 +26728,15 @@
   "The presentation expired or is unavailable.": [
     "scripts/reviewed.json"
   ],
+  "The presentation layer is unavailable.": [
+    "gravewright/modules/static/gravewright_modules/renderer.js"
+  ],
+  "The presentation preparation deadline passed.": [
+    "gravewright/modules/presentations.py"
+  ],
+  "The presentation projection is unavailable.": [
+    "gravewright/modules/static/gravewright_modules/renderer.js"
+  ],
   "The price changed.": [
     "gravewright/trade/services.py"
   ],
@@ -26283,6 +26753,10 @@
   ],
   "The request could not be completed.": [
     "gravewright/accounts/messages.json"
+  ],
+  "The request identifier belongs to another operation.": [
+    "gravewright/maps/services.py",
+    "gravewright/tokens/transfer.py"
   ],
   "The reset link is invalid or expired.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -26357,11 +26831,15 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "scripts/reviewed.json"
   ],
+  "The scene changed. Reload it and try again.": [
+    "gravewright/maps/legacy_floors.py"
+  ],
   "The scene changed. Reload the project before updating it.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "The scene changed. Reopen its settings and try again.": [
+    "gravewright/maps/scene_floors.py",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
@@ -26390,6 +26868,7 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "The scene has too many presence regions.": [
+    "gravewright/maps/floor_transitions.py",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -26398,6 +26877,10 @@
   ],
   "The scene is no longer available.": [
     "gravewright/table/static/gravewright_table/realtime.js"
+  ],
+  "The scene level changed. Open the action again.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "The scene raster is incomplete.": [
     "gravewright/modules/locale_overrides/es.json",
@@ -26496,6 +26979,12 @@
   "The shot allocation contains an invalid target or does not match the selected rate of fire.": [
     "gravewright/table/tool_messages.json"
   ],
+  "The stairs changed. Try moving again.": [
+    "gravewright/maps/floor_transitions.py"
+  ],
+  "The stairs destination is unavailable.": [
+    "gravewright/maps/floor_transitions.py"
+  ],
   "The state changed. Refresh before trying again.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -26551,6 +27040,7 @@
     "gravewright/web/static/gravewright_web/campaign-manager/preparation.js"
   ],
   "The triggering token changed. Try again.": [
+    "gravewright/maps/floor_transitions.py",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -26568,6 +27058,10 @@
   "The uploaded map image could not be read.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
+  ],
+  "The upper elevation must be greater than the lower elevation.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "The wall segment is invalid.": [
     "gravewright/table/tool_messages.json"
@@ -26593,6 +27087,9 @@
   ],
   "The world is still unwritten": [
     "gravewright/table/messages.json"
+  ],
+  "The {count} records of {table} are deleted.": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
   ],
   "Theme": [
     "gravewright/table/tool_messages.json"
@@ -26745,6 +27242,9 @@
   "This behavior changed elsewhere. Reopen it before continuing.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "This building has more than one encounter. Finish or clear the other encounters first.": [
+    "gravewright/combat/scene_context.py"
   ],
   "This campaign already has {limit} session plans.": [
     "gravewright/campaigns/preparation.py"
@@ -26943,6 +27443,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "This elevation range overlaps another level.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
+  ],
   "This encounter changed. Refresh before rolling.": [
     "gravewright/combat/initiative_batch.py"
   ],
@@ -27117,7 +27620,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "This object changed. Reopen it and try again.": [
-    "gravewright/maps/objects.py"
+    "gravewright/maps/objects.py",
+    "gravewright/maps/surfaces.py"
   ],
   "This object has no options in this section.": [
     "gravewright/maps/static/gravewright_maps/builder/inspector-controller.js",
@@ -27169,6 +27673,9 @@
   ],
   "This page is GM-only. Make it public before sharing access.": [
     "gravewright/table/static/gravewright_table/permissions.js"
+  ],
+  "This participant already acknowledged preparation.": [
+    "gravewright/modules/presentations.py"
   ],
   "This permanently removes this snapshot.": [
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -27564,6 +28071,7 @@
   ],
   "Token": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -27573,7 +28081,8 @@
     "gravewright/pdf_system/jinja2/gravewright_pdf_system/sheet.html"
   ],
   "Token creation limit exceeded.": [
-    "gravewright/tokens/services.py"
+    "gravewright/tokens/services.py",
+    "gravewright/tokens/transfer.py"
   ],
   "Token destination": [
     "gravewright/maps/static/gravewright_maps/builder/playtest.js",
@@ -27648,7 +28157,10 @@
   "Tokens": [
     "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/region-filter-ui.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -27710,6 +28222,9 @@
   "Too many rolls. Please wait a moment.": [
     "gravewright/journals/types.py",
     "gravewright/realtime/consumers.py"
+  ],
+  "Too many selected objects.": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js"
   ],
   "Took {0} × {1}.": [
     "gravewright/trade/static/gravewright_trade/looter.js"
@@ -27878,6 +28393,15 @@
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Transfer tokens": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
+    "gravewright/table/dock.json"
+  ],
+  "Transfer tokens here": [
+    "gravewright/maps/static/gravewright_maps/workspace.js"
   ],
   "Transition (seconds)": [
     "gravewright/modules/locale_overrides/es.json",
@@ -28207,6 +28731,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "UVTT exports only the selected level. Use a campaign archive to preserve all levels.": [
+    "gravewright/maps/universal_vtt.py"
+  ],
   "UVTT flattens scene images and dynamic surfaces into one raster.": [
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
@@ -28306,6 +28833,7 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/region-filter-ui.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -28593,6 +29121,7 @@
   ],
   "Untitled map": [
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -28859,6 +29388,11 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Upper elevation": [
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Upper height": [
     "gravewright/maps/jinja2/gravewright_maps/wall_editor.html",
     "gravewright/modules/locale_overrides/es.json",
@@ -29093,6 +29627,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Use existing map": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
+  ],
   "Use image": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
@@ -29240,6 +29777,7 @@
   ],
   "UsersThree": [
     "gravewright/actors/static/gravewright_actors/workspace.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Uses": [
@@ -29397,6 +29935,9 @@
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
+  "Video playback is unavailable.": [
+    "gravewright/modules/static/gravewright_modules/render-media.js"
+  ],
   "View": [
     "gravewright/maps/jinja2/gravewright_maps/automation_log.html",
     "gravewright/maps/static/gravewright_maps/automation-log.js",
@@ -29429,6 +29970,10 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "View existing floor": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
+    "gravewright/maps/static/gravewright_maps/workspace.js"
+  ],
   "View grid": [
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -29444,6 +29989,7 @@
     "gravewright/web/jinja2/gravewright_web/inside/updates.html"
   ],
   "View scene": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js",
     "gravewright/maps/static/gravewright_maps/workspace.js",
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
@@ -29482,6 +30028,7 @@
   "Visibility": [
     "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/maps/static/gravewright_maps/builder/region-filter-ui.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/static/gravewright_maps/lighting.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/regions/ui/region-editor.js",
     "gravewright/maps/static/gravewright_maps/visibility-panel.js",
@@ -29494,6 +30041,9 @@
     "gravewright/tokens/jinja2/gravewright_tokens/workspace.html",
     "gravewright/tokens/static/gravewright_tokens/workspace.js",
     "gravewright/web/static/gravewright_web/campaign-manager/scenes.js"
+  ],
+  "Visibility through openings between maps is not available yet.": [
+    "gravewright/maps/static/gravewright_maps/scene-floors.js"
   ],
   "Visible": [
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js",
@@ -29531,6 +30081,7 @@
   ],
   "Vision": [
     "gravewright/maps/static/gravewright_maps/builder/run-format.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-openings.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -29735,6 +30286,7 @@
     "gravewright/maps/jinja2/gravewright_maps/builder.html",
     "gravewright/maps/jinja2/gravewright_maps/layers.html",
     "gravewright/maps/static/gravewright_maps/builder/dungeon-generator.js",
+    "gravewright/maps/static/gravewright_maps/level-controls.js",
     "gravewright/maps/wall_training_messages.json",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json",
@@ -29965,6 +30517,8 @@
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "Width (px)": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -30061,9 +30615,17 @@
     "gravewright/modules/locale_overrides/pt-BR.json",
     "gravewright/table/tool_messages.json"
   ],
+  "Written for the previous module API.": [
+    "gravewright/modules/static/gravewright_modules/workspace.js"
+  ],
   "X": [
+    "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "X (px)": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "X-CSRF-Token": [
     "gravewright/actors/static/gravewright_actors/workspace.js",
@@ -30083,8 +30645,13 @@
     "gravewright/web/jinja2/gravewright_web/inside/dialog.html"
   ],
   "Y": [
+    "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "Y (px)": [
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js"
   ],
   "Ya hay un marketplace personalizado configurado.": [
     "gravewright/web/static/gravewright_web/inside/management.js"
@@ -30427,6 +30994,7 @@
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
   "actors": [
+    "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
   "actual tile bytes distinguish useful, expired and evicted speculation": [
@@ -30509,6 +31077,7 @@
     "gravewright/table/static/gravewright_table/media-workspace.js"
   ],
   "cells": [
+    "gravewright/maps/building_raster.py",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -31004,6 +31573,9 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/ui/EffectEditor.native.js"
   ],
   "scenes": [
+    "gravewright/maps/building_visibility.py",
+    "gravewright/maps/floor_transitions.py",
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "scripts/reviewed.json"
   ],
   "select": [
@@ -31022,6 +31594,7 @@
     "gravewright/maps/static/gravewright_maps/builder/blueprint-editor.js"
   ],
   "settings": [
+    "gravewright/maps/static/gravewright_maps/workspace.js",
     "scripts/reviewed.json"
   ],
   "shader placement preserves each preset source and parameters": [
@@ -31176,6 +31749,8 @@
     "scripts/reviewed.json"
   ],
   "visible": [
+    "gravewright/maps/building_visibility.py",
+    "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/table/tool_messages.json"
   ],
   "v{version}": [
@@ -31195,8 +31770,12 @@
     "gravewright/maps/static/gravewright_maps/runtime/features/effects/ui/EffectEditor.native.js"
   ],
   "width": [
+    "gravewright/maps/floor_transitions.py",
     "gravewright/maps/frontend/features/measurement/model/measurement.js",
+    "gravewright/maps/frontend/features/regions/ui/region-editor.js",
     "gravewright/maps/static/gravewright_maps/runtime/features/measurement/model/measurement.js",
+    "gravewright/maps/static/gravewright_maps/scene-floor-shapes.js",
+    "gravewright/maps/static/gravewright_maps/scene-stairs.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
   ],
@@ -31401,6 +31980,9 @@
     "gravewright/maps/static/gravewright_maps/builder/workspace.js",
     "gravewright/modules/locale_overrides/es.json",
     "gravewright/modules/locale_overrides/pt-BR.json"
+  ],
+  "{name} (not installed)": [
+    "gravewright/web/static/gravewright_web/inside/management.js"
   ],
   "{name} copy": [
     "gravewright/maps/static/gravewright_maps/builder/layer-controller.js",

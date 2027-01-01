@@ -101,6 +101,10 @@ Teste também as superfícies do módulo em cada idioma e confirme que textos de
 usuários permanecem intactos. A evidência de validação de cada release fica em
 `VALIDATION.md` no repositório; não confunda relatórios antigos com testes novos.
 
+O exemplo da API atual também é executado com `node --test tests/example.test.mjs`
+(Node 24 ou posterior). Ele verifica `setup(api)`, textos autorais e descarte da
+inscrição de idioma ao fechar a seção.
+
 ## Assinar e publicar
 
 O build local não publica nada nem gera uma assinatura confiável. A publicação

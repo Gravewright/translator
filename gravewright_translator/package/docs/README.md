@@ -1,12 +1,16 @@
-# Translator 0.2.0
+# Translator 0.2.1
 
 O Translator fornece os catálogos de idioma do Gravewright VTT. Inglês é o idioma
-de origem; esta versão contém 6.647 entradas por idioma, com português do Brasil
+de origem; esta versão contém 6.789 entradas por idioma, com português do Brasil
 (`pt-BR`) e espanhol (`es`).
 
-Esta versão acrescenta as novidades do VTT 0.5.0: mapas hexagonais, hexcrawl,
-viagem, mapas dentro de mapas, mercadores, baús e drops. A partir do VTT
-0.4.6, o núcleo traz só inglês e todo outro idioma vem de pacotes como este.
+Esta versão acrescenta 142 mensagens para o VTT 0.6.1: mapas de andares,
+alinhamento, aberturas, escadas automáticas, transferências de tokens, conversão
+dos andares antigos e validações. Também cobre os novos estados da API de módulos,
+falhas ao iniciar módulos e remoção de seus dados. As correções de espanhol da
+versão 0.2.0 foram preservadas; uma mensagem de carregamento de cena em português
+recebeu um ajuste gramatical. A partir do VTT 0.4.6, o núcleo traz só inglês;
+os demais idiomas vêm de pacotes como este.
 
 Traduções próprias de extensões continuam nos respectivos sistemas ou módulos,
 integradas à API de idiomas. Documentos autorais, nomes de imagens e avisos legais
@@ -40,12 +44,11 @@ outro pacote fornecendo o idioma escolhido.
 
 O manifesto declara SDK `>=1.0.0 <2.0.0`. Para os catálogos, o host precisa oferecer
 pacotes declarativos de idioma, ativação por mesa e preferência de idioma por conta.
-Para a nova integração de outros módulos, também precisa oferecer
-`context.i18n` / `context.api.i18n`.
+A API atual inicia módulos com `setup(api)` e oferece `api.i18n` e `api.t`.
 
 **A API é implementada pelo host.** Instalar
 somente o ZIP do Translator em um VTT antigo não adiciona a API JavaScript. Autores devem
-verificar a presença de `context.i18n` antes de usá-la; consulte [API.md](API.md).
+seguir o contrato da versão do host usada; consulte [API.md](API.md).
 
 O pacote de Marketplace contém manifesto, entrada JavaScript sem efeitos de mesa,
 catálogos JSON, licença e esta documentação. O aplicativo Django serve para autoria
@@ -74,11 +77,11 @@ idioma, tela e versão do VTT.
 | --- | --- |
 | Seletor de idioma ausente | Confirme a instalação, a ativação nos módulos da mesa e a compatibilidade do host; recarregue a página. |
 | Um módulo continua em inglês | Confirme que ele registra traduções para o idioma selecionado. |
-| `context.i18n` ausente | Atualize o host; o ZIP do Translator sozinho não implementa a API. |
+| `api.i18n` ausente | Atualize o host; o ZIP do Translator sozinho não implementa a API. |
 | Texto mostra `sheet.title` | A chave não foi registrada ou o contexto que possuía o catálogo foi encerrado. |
 | `{name}` aparece no texto | Passe o parâmetro correspondente para `t()`. |
 | Tradução mudou após atualizar | Recarregue páginas antigas para carregar os novos catálogos. |
-| Instalação rejeita o ZIP local | Builds locais não têm assinatura de Marketplace; publique pelo fluxo de assinatura. |
+| Instalação rejeita o ZIP local | Use Instalar de ZIP para um pacote local confiável; a mesma versão não pode ter bytes diferentes. Releases oficiais vêm do Marketplace assinado. |
 
 ## Licença
 

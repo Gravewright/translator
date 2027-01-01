@@ -1,172 +1,124 @@
 # API de tradução para módulos e sistemas
 
-## Disponibilidade
+## Entrada e disponibilidade
 
-Módulos e sistemas recebem um adaptador vinculado ao próprio ID:
+O único contrato de módulos do Gravewright é a API JavaScript recebida por
+`setup(api)`. Use `api.i18n` para registrar catálogos próprios e `api.t` para
+traduzir sua interface. O Translator fornece os idiomas instaláveis; a API é
+implementada pelo VTT. Instalar o pacote de idiomas não atualiza a API do host.
 
-- `context.i18n` no contexto de ativação;
-- `context.api.i18n` no mesmo contexto;
-- `api.i18n` no contexto entregue ao renderizador de uma superfície.
-
-Não importe o `main.js` do Translator nem use globais do host como API de um módulo.
-A implementação pertence ao VTT. Pacotes de idioma fornecem os idiomas que o
-usuário pode escolher; o adaptador fornece registro e consulta de traduções.
-Sem pacotes de idioma ativos, o adaptador de um host compatível usa inglês.
-
-Em hosts antigos, detecte a capacidade e apresente uma mensagem de atualização ou
-use a interface original do seu módulo:
-
-```javascript
-start(context) {
-  if (!context.i18n) {
-    throw new Error('This module requires a Gravewright host with context.i18n.');
-  }
-  context.i18n.register({ en: { title: 'My module' } });
-}
-```
-
-Esse trecho é um método do objeto exportado pelo módulo. Veja o exemplo completo
-em [examples/main.js](examples/main.js).
-
-## Registro e renderização
-
-Registre os catálogos em `start(context)`, para que permaneçam disponíveis durante
-a ativação do módulo. O registro é síncrono e não persiste entre carregamentos.
+Não importe arquivos internos do Translator nem use globais do host como API de
+extensão. Pacotes de módulos e sistemas não executam Python ou Django.
 
 ```javascript
 export default {
-  start({ i18n }) {
-    i18n.register({
-      en: { greeting: 'Welcome, {name}', total: '{0} characters' },
-      'pt-BR': { greeting: 'Boas-vindas, {name}', total: '{0} personagens' },
-      es: { greeting: 'Bienvenido, {name}', total: '{0} personajes' },
+  setup(api) {
+    api.i18n.register({
+      en: { greeting: 'Welcome, {name}' },
+      'pt-BR': { greeting: 'Boas-vindas, {name}' },
+      es: { greeting: 'Bienvenido, {name}' },
     });
-  },
-  register({ register }) {
-    register('actor.directory', ({ root, api }) => {
+    api.sheet.addSection((root, { actor }) => {
       root.setAttribute('translate', 'no');
-      root.textContent = api.i18n.t('greeting', { name: 'Arin' });
+      const render = () => {
+        root.textContent = api.t('greeting', { name: actor?.name || 'Arin' });
+      };
+      render();
+      return api.i18n.onChange(render);
     });
   },
 };
 ```
 
-`actor.directory` é apenas uma superfície de exemplo; escolha a superfície
-apropriada à sua integração. Ao assumir uma superfície, seu módulo também assume
-sua apresentação e comportamento.
+O exemplo adiciona uma seção à ficha usando a API pública. A função retornada
+cancela a inscrição ao fechar a seção. Rótulos passados a botões, janelas e seções
+são exibidos como recebidos: traduza-os antes de registrá-los.
 
-Use `translate="no"` no elemento de interface controlado pelo seu módulo para
-evitar que a tradução automática legada do DOM reinterprete seus textos. Renderize
-com `textContent`; `t()` não escapa HTML e não deve ser inserido em `innerHTML` com
-parâmetros de usuários.
+Use `textContent` para textos com parâmetros dos usuários. `t()` retorna uma
+string e não faz escape de HTML. `translate="no"` protege a interface do módulo
+contra reinterpretar textos ou conteúdo autoral pela tradução legada do DOM.
 
 ## Referência
 
-| Membro | Resultado e comportamento |
+| Membro | Comportamento |
 | --- | --- |
-| `i18n.locale` | String com o idioma atual, por exemplo `pt-BR`. É uma propriedade, não uma função. |
-| `i18n.t(key, params = {})` | String traduzida, com substituição de parâmetros. Se não encontrar a chave, retorna a própria chave. |
-| `i18n.has(key)` | Booleano indicando se há tradução em algum idioma da cadeia de fallback. Não significa tradução específica no idioma atual. |
-| `i18n.number(value, options = {})` | String formatada por `Intl.NumberFormat` no idioma atual, com suas opções usuais. |
-| `i18n.register(catalogs)` | Registra catálogos e retorna `dispose()`, que os remove. |
-| `i18n.onChange(handler)` | Inscreve `handler(locale)` nos eventos de idioma e retorna uma função para cancelar a inscrição. |
+| `api.t(key, params = {})` | Traduz e substitui parâmetros; alias do adaptador do módulo. |
+| `api.i18n.locale` | Propriedade com o idioma atual, como `pt-BR`. |
+| `api.i18n.t(key, params = {})` | Traduz; se a chave não existir, retorna a própria chave. |
+| `api.i18n.has(key)` | Indica tradução em algum idioma da cadeia de fallback. |
+| `api.i18n.number(value, options = {})` | Formata com `Intl.NumberFormat` no idioma atual. |
+| `api.i18n.register(catalogs)` | Registra catálogos e retorna uma função que os remove. |
+| `api.i18n.onChange(handler)` | Inscreve `handler(locale)` e retorna uma função de cancelamento. |
 
 ### Chaves, parâmetros e fallback
 
-Use chaves estáveis como `sheet.title` e `combat.next`. O inglês pode ser o texto
-de fallback, sem exigir que a chave seja uma frase em inglês.
+A busca tenta o idioma exato, o idioma base, o inglês e, por último, a chave:
+`pt-BR → pt → en → key`. Catálogos pertencem ao ID do módulo. Não procuram textos
+privados de outro módulo nem mensagens nativas do host.
 
-A busca tenta o idioma exato, o idioma base, o inglês e, por último, a chave. Para
-`pt-BR`: `pt-BR → pt → en → key`. O adaptador de um módulo não busca textos privados
-de outro módulo nem os catálogos nativos do host.
-
-Parâmetros aceitam nomes (`{name}`, `{actor.name}`) e índices (`{0}`). O nome com
-ponto é uma chave literal do objeto; não há navegação de propriedades. Valores são
-convertidos para string, sem pluralização automática, ICU ou avaliação de código.
-Parâmetros ausentes conservam seu marcador.
+Chaves podem ser IDs estáveis como `sheet.title`. Parâmetros aceitam nomes
+(`{name}`, `{actor.name}`) e índices (`{0}`). Um nome com ponto é uma chave literal
+do objeto; não há navegação de propriedades. Valores viram strings, sem ICU,
+pluralização automática ou avaliação de código. Marcadores ausentes permanecem
+no texto.
 
 ```javascript
-i18n.t('greeting', { name: 'Arin' });
-i18n.t('total', { 0: i18n.number(1200) });
-i18n.number(0.25, { style: 'percent' });
+api.t('greeting', { name: 'Arin' });
+api.t('total', { 0: api.i18n.number(1200) });
+api.i18n.number(0.25, { style: 'percent' });
 ```
 
-### Formato de catálogo e validação
+### Catálogos e arquivos
 
-`register()` recebe um objeto `locale → objeto de mensagens`. `en` é obrigatório;
-outros idiomas podem ser parciais. Cada chave traduzida precisa existir em `en`
-com uma string e exatamente os mesmos marcadores, inclusive suas repetições.
+`register()` recebe um objeto `idioma → mensagens`. `en` é obrigatório; outros
+idiomas podem ser parciais. Cada chave traduzida deve existir em inglês e ter
+exatamente os mesmos marcadores, inclusive as repetições.
 
-Os códigos aceitos começam com 2 ou 3 letras minúsculas e podem ter subtags
-alfanuméricas de 2 a 8 caracteres, como `en`, `pt-BR` e `es`. Use a grafia exata
-do idioma informado pelo host; o registro não normaliza códigos.
+São aceitos códigos com 2 ou 3 letras minúsculas e subtags alfanuméricas de 2 a 8
+caracteres, como `en`, `pt-BR` e `es`. Use a grafia informada pelo host.
 
-Limites por chamada de registro:
-
-- Até 15.000 entradas somando todos os idiomas.
-- Chaves e textos não vazios, com até 12.000 caracteres cada.
-- Mensagens em objetos; arrays e traduções não textuais são rejeitados.
-
-A validação ocorre antes do registro: um catálogo inválido não deixa registro
-parcial. O adaptador copia os dados; mutar o objeto original não muda o catálogo.
-
-### Arquivos JSON
-
-Inclua os catálogos nos arquivos do seu pacote e carregue-os com o leitor de assets:
+Cada registro aceita até 15.000 entradas somadas entre idiomas, com chaves e
+textos não vazios de até 12.000 caracteres. Arrays ou traduções não textuais são
+rejeitados. A validação acontece antes do registro; os dados são copiados.
 
 ```javascript
-async start(context) {
-  const catalogs = await context.assets.json('locales/messages.json');
-  context.i18n.register(catalogs);
-}
+export default {
+  async setup(api) {
+    api.i18n.register(await api.assets.json('locales/messages.json'));
+  },
+};
 ```
 
-O arquivo tem o mesmo formato recebido por `register()`; veja
-[examples/messages.json](examples/messages.json). Copie-o para
-`locales/messages.json` no seu pacote. Esse carregamento não exige permissão de
-HTTP externo. Não confunda esses catálogos privados com `manifest.locales`, que
-declara idiomas de interface instaláveis e usa catálogos nativos por frase-fonte.
+Inclua o JSON no pacote; o leitor de assets não exige HTTP externo. Veja
+[examples/messages.json](examples/messages.json) e o
+[exemplo completo](examples/main.js). Esse catálogo privado é diferente de
+`manifest.locales`, que declara idiomas instaláveis com mensagens por frase-fonte.
 
-### Isolamento e ciclo de vida
+### Ciclo de vida
 
-Os catálogos são isolados por ID de módulo e compartilhados entre seus contextos
-na página. Dois módulos podem usar `sheet.title` com traduções diferentes.
-O adaptador fornecido ao módulo não permite escolher o namespace de outro módulo.
+Registre traduções compartilhadas em `setup(api)`. Elas são removidas quando o
+módulo encerra, junto aos listeners associados à API. A entrada pode ser
+assíncrona e deve concluir em até 15 segundos. O host cancela `api.signal` ao
+encerrar o módulo; use `api.onStop(fn)` para recursos externos à API, como timers.
 
-Vários registros do mesmo módulo podem coexistir. Dentro de cada idioma da cadeia
-de fallback, o registro mais recente tem prioridade. Removê-lo restaura o anterior.
-Uma tradução específica em um registro antigo tem prioridade sobre o inglês de um
-registro recente, pois a escolha do idioma antecede a do registro.
+Vários registros do mesmo módulo podem coexistir. Em cada idioma, o mais recente
+tem prioridade; removê-lo restaura o anterior. Uma tradução específica de idioma
+tem prioridade sobre uma entrada em inglês de registro mais recente.
 
-O encerramento do contexto proprietário remove automaticamente seus catálogos e
-listeners. Um registro feito em uma superfície dura só até o encerramento dela;
-por isso, registre traduções compartilhadas no contexto de ativação. As funções
-de descarte podem ser chamadas antecipadamente e mais de uma vez.
-
-`onChange()` não chama o handler imediatamente. Renderize primeiro e inscreva o
-handler se precisar acompanhar eventos em tempo de execução. A mudança de idioma
-pela interface atualmente recarrega a página; não dependa de um evento antes de
-uma navegação.
-
-```javascript
-const render = () => { root.textContent = api.i18n.t('greeting', { name: 'Arin' }); };
-root.setAttribute('translate', 'no');
-render();
-api.i18n.onChange(render); // Cancelado automaticamente ao encerrar a superfície.
-```
+`onChange()` não executa imediatamente: renderize primeiro e depois inscreva o
+handler. Ao fechar uma seção, devolva sua função de cancelamento. A troca de
+idioma nas preferências recarrega a página; não dependa de evento antes da navegação.
 
 ### Erros
 
-Operações inválidas de registro, chaves não textuais em `t()` ou handlers inválidos
-em `onChange()` geram `GravewrightError` com `error.code === 'invalid_data'`.
-Usar o adaptador após o encerramento do contexto gera `stale_context`.
-`number()` também pode lançar os erros nativos de `Intl.NumberFormat` para opções
-inválidas. Não use a mensagem do erro como identificador; trate `error.code`.
+Trate `error.code`, não o texto de uma mensagem. Registro inválido, chave não
+textual e handler inválido falham com `invalid_data`. Usar o adaptador após o
+encerramento falha com `stale_context`. Opções inválidas de `Intl.NumberFormat`
+podem gerar os erros nativos desse recurso.
 
-## Roteiro de verificação para autores
+## Verificação
 
-Teste inglês, português e espanhol, ausência de uma chave no idioma atual,
-parâmetros faltantes, números, conteúdo de usuário e reabertura de superfícies.
-Verifique também desativação/reativação do módulo, ausência do Translator e a
-presença de outro módulo com as mesmas chaves. Traduza rótulos e mensagens de
-interface; preserve nomes, textos de ficha e outros dados dos usuários.
+Teste inglês, português e espanhol, chaves ausentes, marcadores, números, nomes
+autorais, reabertura de seções e desativação do módulo. Verifique a interface sem
+Translator e com outro módulo usando as mesmas chaves. Traduza a interface;
+preserve documentos, regras, nomes e outros conteúdos dos usuários.

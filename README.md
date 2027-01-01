@@ -1,7 +1,7 @@
-# Translator 0.2.0
+# Translator 0.2.1
 
 Translator supplies language catalogs for Gravewright VTT.
-English is the source language; version 0.2.0 contains 6,647 catalog
+English is the source language; version 0.2.1 contains 6,789 catalog
 entries for Brazilian Portuguese and Spanish. Users choose their personal interface language
 inside a table's **Settings → Preferences**. The choice is saved to their account;
 switching language reloads the page while preserving the table URL.
@@ -11,6 +11,20 @@ enable it in each table’s module settings. Installed catalogs also translate t
 Inside pages. Reload open pages after activation
 or deactivation. No external translation service, API key or model download is
 required at runtime.
+
+## Changes in 0.2.1
+
+The catalogs add 142 entries per language for Gravewright VTT 0.6.1: floor maps,
+alignment, openings, automatic stairs, token transfers, legacy-floor conversion
+and their validation messages. They also cover the current module API status,
+startup failures and module-data removal. Published 0.2.0 translations retain
+their reviewed Spanish corrections; one Portuguese scene-loading message
+receives a grammar correction.
+
+The package entry and integration examples now use the browser's `setup(api)`
+contract. The host still owns language selection, permissions and persistence;
+Translator provides catalogs. Install this release through Marketplace and reload
+open pages to load the new messages.
 
 ## Changes in 0.2.0
 
@@ -123,11 +137,11 @@ example assets:
 
 ## Compatibility
 
-The package declares SDK `>=1.0.0 <2.0.0`. Language catalogs require a host with
-declarative language packages, installation-wide activation and account locale
-preferences. Third-party integrations additionally require the updated host's
-`context.i18n` / `context.api.i18n` adapter. **Installing this ZIP on an older host
-does not add that JavaScript API.** Feature-detect it before using it.
+The package declares SDK `>=1.0.0 <2.0.0`. Catalogs require declarative language
+packages, per-table activation and account language preferences. The current
+browser API starts modules with `setup(api)` and exposes `api.i18n` and `api.t`.
+**Installing Translator does not add or upgrade the host API.** The new native
+controls require VTT 0.6.1; existing source messages remain available to older hosts.
 
 The marketplace ZIP contains JSON catalogs, a manifest, a no-op JavaScript entry,
 license and documentation. The Django app is for authoring/building; Python code
@@ -135,22 +149,24 @@ is never loaded from this marketplace package.
 
 ## Module integration
 
-Register private catalogs in the activation's `start(context)` and translate using
-the adapter supplied to the module or surface:
+Register private catalogs in `setup(api)` and translate labels before giving
+them to the public browser API:
 
 ```javascript
 export default {
-  start({ i18n }) {
-    i18n.register({
+  setup(api) {
+    api.i18n.register({
       en: { greeting: 'Welcome, {name}' },
       'pt-BR': { greeting: 'Boas-vindas, {name}' },
       es: { greeting: 'Bienvenido, {name}' },
     });
-  },
-  register({ register }) {
-    register('actor.directory', ({ root, api }) => {
+    api.sheet.addSection((root, { actor }) => {
       root.setAttribute('translate', 'no');
-      root.textContent = api.i18n.t('greeting', { name: 'Arin' });
+      const render = () => {
+        root.textContent = api.t('greeting', { name: actor?.name || 'Arin' });
+      };
+      render();
+      return api.i18n.onChange(render);
     });
   },
 };

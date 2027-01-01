@@ -1,3 +1,3 @@
-// Language packs are declarative and activated for the whole installation.
-// Gravewright loads their JSON catalogs; this module has no table side effects.
-export default {start() {}, register() {}, stop() {}};
+// Gravewright reads the declared catalogs; table activation selects its languages.
+// The entry follows the browser module API and needs no additional side effects.
+export default { setup() {} };
